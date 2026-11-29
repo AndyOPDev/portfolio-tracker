@@ -1,13 +1,8 @@
 {
   "precios": [
     {
-      "ticker": "IE00BYWYCC39",
-      "precio": 17.73,
-      "moneda": "EUR"
-    },
-    {
       "ticker": "BTC",
-      "precio": 54236.34,
+      "precio": 54229.74,
       "moneda": "EUR"
     },
     {
@@ -18,6 +13,11 @@
     {
       "ticker": "VVSM",
       "precio": 73.44,
+      "moneda": "EUR"
+    },
+    {
+      "ticker": "IE00BYWYCC39",
+      "precio": 17.73,
       "moneda": "EUR"
     }
   ]
