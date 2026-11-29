@@ -3,8 +3,8 @@
     {
       "ticker": "BTC",
       "name": "Bitcoin",
-      "value": 3086.93,
-      "pct": 10.06,
+      "value": 3062.35,
+      "pct": 9.99,
       "sector": "Crypto",
       "location": "Global"
     },
@@ -12,7 +12,7 @@
       "ticker": "AAPL",
       "name": "APPLE",
       "value": 1764.95,
-      "pct": 5.75,
+      "pct": 5.76,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -36,7 +36,7 @@
       "ticker": "AMD",
       "name": "Advanced Micro Devices Inc",
       "value": 1231.18,
-      "pct": 4.01,
+      "pct": 4.02,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -44,7 +44,7 @@
       "ticker": "AVGO",
       "name": "Broadcom Inc",
       "value": 1112.03,
-      "pct": 3.62,
+      "pct": 3.63,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -60,7 +60,7 @@
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Co L",
       "value": 1068.92,
-      "pct": 3.48,
+      "pct": 3.49,
       "sector": "Information Technology",
       "location": "Taiwan"
     },
@@ -68,7 +68,7 @@
       "ticker": "AMZN",
       "name": "AMAZON.COM INC",
       "value": 939.9,
-      "pct": 3.06,
+      "pct": 3.07,
       "sector": "Consumer Discretionary",
       "location": "United States"
     },
@@ -132,7 +132,7 @@
       "ticker": "INTC",
       "name": "Intel Corp",
       "value": 495.05,
-      "pct": 1.61,
+      "pct": 1.62,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -140,7 +140,7 @@
       "ticker": "COST",
       "name": "COSTCO WHOLESALE CORP",
       "value": 476.65,
-      "pct": 1.55,
+      "pct": 1.56,
       "sector": "Consumer Staples",
       "location": "United States"
     },
@@ -8697,6 +8697,6 @@
       "location": "China"
     }
   ],
-  "total_value": 30676.61,
-  "updated": "2026-11-28T11:03:06.597177"
+  "total_value": 30652.03,
+  "updated": "2026-11-29T11:11:18.656717"
 }
