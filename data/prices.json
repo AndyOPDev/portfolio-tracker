@@ -1,23 +1,23 @@
 {
   "precios": [
     {
-      "ticker": "BTC",
-      "precio": 54450.37,
+      "ticker": "IE00BYWYCC39",
+      "precio": 18.16,
       "moneda": "EUR"
     },
     {
       "ticker": "VVSM",
-      "precio": 75.93,
+      "precio": 76.78,
       "moneda": "EUR"
     },
     {
       "ticker": "XNAS",
-      "precio": 57.31,
+      "precio": 57.84,
       "moneda": "EUR"
     },
     {
-      "ticker": "IE00BYWYCC39",
-      "precio": 17.73,
+      "ticker": "BTC",
+      "precio": 54674.57,
       "moneda": "EUR"
     }
   ]
