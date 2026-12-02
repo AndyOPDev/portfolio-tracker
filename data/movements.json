@@ -836,9 +836,36 @@
       "feeAmt": 0.2,
       "feeCur": "EUR",
       "date": "2026-11-25"
+    },
+    {
+      "ticker": "VVSM",
+      "way": "BUY",
+      "baseAmt": 0.036382,
+      "quoteAmt": 2.86,
+      "feeAmt": 0,
+      "feeCur": "EUR",
+      "date": "2026-12-02"
+    },
+    {
+      "ticker": "VVSM",
+      "way": "BUY",
+      "baseAmt": 1.272102,
+      "quoteAmt": 100.0,
+      "feeAmt": 0,
+      "feeCur": "EUR",
+      "date": "2026-12-02"
+    },
+    {
+      "ticker": "XNAS",
+      "way": "BUY",
+      "baseAmt": 5.124692,
+      "quoteAmt": 300.0,
+      "feeAmt": 0,
+      "feeCur": "EUR",
+      "date": "2026-12-02"
     }
   ],
-  "updated": "2026-12-02T10:24:19.548868",
+  "updated": "2026-12-02T16:51:31.593200",
   "source": "google_sheets",
-  "total_movements": 93
+  "total_movements": 96
 }
