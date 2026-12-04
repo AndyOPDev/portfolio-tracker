@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:21:29+00:00",
+  "updated_at": "2026-12-04T23:09:22+00:00",
   "companies": {
     "AAPL": {
       "name": "APPLE",
@@ -1817,6 +1817,924 @@
       "checked_at": "2026-12-04T22:21:29+00:00",
       "updated_at": "2026-12-04T22:21:29+00:00",
       "yahoo_symbol": "ONC"
+    },
+    "000270": {
+      "name": "KIA CORPORATION",
+      "sector": "Consumer Discretionary",
+      "location": "Korea",
+      "description": "Kia Corporation manufactures and sells vehicles in South Korea, North America, and Europe. The company offers cars, SUVs and MPV, commercial, electric, and hybrid vehicles. It sells its products through a network of dealers. The company was formerly known as Kia Motors Corporation and changed its name to Kia Corporation in January 2021. Kia Corporation was founded in 1944 and is headquartered in Seoul, South Korea.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "000270.KS"
+    },
+    "SBIN": {
+      "name": "STATE BANK OF INDIA",
+      "sector": "Financials",
+      "location": "India",
+      "description": "State Bank of India provides banking products and services in India and internationally. The company operates through the Treasury, Corporate/Wholesale Banking, Retail Banking, and Other Banking Business segments. It offers personal banking products and services, including current, savings, salary, and deposit accounts; home, personal, pension, auto, education, and gold loans, as well as loans against insurance property, and securities; debit, business debit, prepaid, and green remit cards; overdrafts; mutual funds, insurance, equity trading, portfolio investment schemes, remittance services; digital lending; and mobile, internet, and digital banking services. The company also provides corporate banking products and services comprising corporate accounts, working capital and project finance, deferred payment guarantees, corporate term loans, structured finance, dealer and channel financing, equipment leasing, loan syndication, construction equipment loans, financing Indian firms' overseas subsidiaries or JVs, and cash management, as well as trade and service products. In addition, it offers NRI services, including accounts, investments, loans, and remittances; agricultural banking services; and international banking services. Further, it provides life and general insurance; estate planning services; merchant banking and advisory; securities broking; trusteeship service; factoring; payment solution; asset management; portfolio and investment management; credit cards; and custody and fund accounting services. State Bank of India was founded in 1806 and is headquartered in Mumbai, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "SID.F"
+    },
+    "034020": {
+      "name": "DOOSAN ENERBILITY LTD",
+      "sector": "Industrials",
+      "location": "Korea",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "068270": {
+      "name": "CELLTRION INC",
+      "sector": "Health Care",
+      "location": "Korea",
+      "description": "Celltrion, Inc., a biopharmaceutical company, engages in the development, production, and sale of development, production, and sale of medicinal products. It offers biosimilars, including Remsima for rheumatoid arthritis and inflammatory bowel disease; Truxima for non-hodgkin's lymphoma and chronic lymphocytic leukemia; Herzuma for metastatic breast and gastric cancer; Remsima SC and Yuflyma for rheumatoid arthritis and inflammatory bowel disease; Vegzelma for metastatic colorectal cancer and non-small cell lung cancer; Omlyclo for Asthma and urticaria; Eydenzelt for diabetic macular edema and wet age-related macular degeneration; Steqeyma for psoriasis and inflammatory bowel disease; Stoboclo/Osenvelt for osteoporosis; Avtozma for rheumatoid arthritis and active systemic juvenile idiopathic arthritis; Zymfentra for inflammatory bowel disease; and Regkirona for COVID-19, as well as CT-G07 for HIV/AIDS and Donerion Patch for Alzheimer's dementia symptoms. The company is also developing biosimilars, which are in Phase 3 clinical trials include CT-P44 for multiple myeloma, CT-P51 for melanoma and lung cancer, CT-P53 for multiple sclerosis, and CT-P55 for psoriasis, as well as CT-G20 for hypertrophic cardiomyopathy. It distributes its products in approximately 100 countries, including the United States and Europe. The company was founded in 2002 and is headquartered in Incheon, South Korea.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "068270.KS"
+    },
+    "2886": {
+      "name": "MEGA FINANCIAL HOLDING LTD",
+      "sector": "Financials",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "012330": {
+      "name": "HYUNDAI MOBIS LTD",
+      "sector": "Consumer Discretionary",
+      "location": "Korea",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "1088": {
+      "name": "CHINA SHENHUA ENERGY LTD H",
+      "sector": "Energy",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "TITAN": {
+      "name": "TITAN COMPANY LTD",
+      "sector": "Consumer Discretionary",
+      "location": "India",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "CEMEXCPO": {
+      "name": "CEMEX CPO",
+      "sector": "Materials",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "EAND": {
+      "name": "EMIRATES TELECOM",
+      "sector": "Communication",
+      "location": "Middle East",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "PBBANK": {
+      "name": "PUBLIC BANK",
+      "sector": "Financials",
+      "location": "Asia",
+      "description": "Public Bank Berhad provides banking products and services. The company operates through Hire Purchase, Retail Operations, Corporate Lending, Treasury and Capital Market Operations, Investment Banking, Fund Management, and General Insurance segments. Its deposit products include savings, current, fixed deposit, foreign currency, and safe deposit box services. The company's loan portfolio comprises home, SWIFT, working capital, SME, and other loans; overdrafts; project and vehicle financing; PB retail negotiable instruments of deposit; and credit guarantee corporation guarantee schemes and BNM funds. The company also offers Islamic banking, shares and securities brokerage, trustee services, nominee services, unit trust funds sales and management, bancassurance, and general insurance products and services. In addition, it offers mobile, internet, and self-service banking services; credit and debit card, and remittance services; investment products and services, such as structured product investment and share trading/margin financing; securities dealing and underwriting services; taxi licenses; and trades in taxi cabs, as well as leases taxis. Further, the company provides insurance products, including single premium investment-linked, family and savings, and credit life insurance products. The company operates through a network of branches and self-service terminals in Malaysia, Hong Kong, the People's Republic of China, Cambodia, Vietnam, Laos, Singapore, and Sri Lanka. It serves retail consumers, and small and medium enterprises. The company was incorporated in 1965 and is headquartered in Kuala Lumpur, Malaysia.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "PBLOF"
+    },
+    "MARUTI": {
+      "name": "MARUTI SUZUKI INDIA LTD",
+      "sector": "Consumer Discretionary",
+      "location": "India",
+      "description": "Maruti Suzuki India Limited manufactures and sells motor vehicles, parts, and accessories in India. The company offers passenger and commercial vehicles, including hatchbacks, sedans, SUVs, MPVs, and vans, as well as light commercial vehicles. It is also involved in the facilitation of pre-owned car sales, fleet management, and car financing activities. In addition, the company offers driving school, insurance, accessories, and financing products and services. It also exports its products to South Africa, Saudi Arabia, Chile, Japan, Mexico, and internationally. The company was formerly known as Maruti Udyog Limited and changed its name to Maruti Suzuki India Limited in September 2007. The company was incorporated in 1981 and is headquartered in New Delhi, India. Maruti Suzuki India Limited operates as a subsidiary of Suzuki Motor Corporation.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "MARUTI.NS"
+    },
+    "1801": {
+      "name": "INNOVENT BIOLOGICS INC",
+      "sector": "Health Care",
+      "location": "China",
+      "description": "Innovent Biologics, Inc., a biopharmaceutical company, engages in the research and development of antibody and protein medicine products in the People's Republic of China, the United States, Europe, and internationally. The company discovers, develops, manufactures, and commercializes monoclonal antibodies and other drugs for the treatment of oncology, ophthalmology, autoimmune, cardiovascular, and metabolic diseases. Its commercial stage product portfolio includes TYVYT (sintilimab injection), BYVASDA (bevacizumab injection), SULINNO (adalimumab injection), HALPRYZA (rituximab injection), PEMAZYRE (pemigatinib), olverembatinib, Cyramza (ramucirumab), Retsevmo (selpercatinib), FUCASO (Equecabtagene Autoleucel), SINTBILO (tafolecimab injection), DUPERT (fulzerasib), DOVBLERON (taletrectinib adipate), Jaypirca (pirtobrutinib), limertinib, SYCUME (teprotumumab N01 injection), mazdutide, PECONDLE (picankibart injection), and TABOSUN(Ipilimumab N01 injection). In addition, it sells and distributes pharmaceutical products; and offers consultation and research and development services. The company was incorporated in 2011 and is headquartered in Suzhou, the People's Republic of China.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "IVBXF"
+    },
+    "BBCA": {
+      "name": "BANK CENTRAL ASIA",
+      "sector": "Financials",
+      "location": "Asia",
+      "description": "PT Bank Central Asia Tbk provides commercial banking and other financial services. The company offers time deposits, e- deposits, spinning, Dana Lander accounts, customer accounts, gold stage; loans, such as business, investment credit, securities collateral, multipurpose business, trade finance, business place loans; credit cards; and investment, including mutual funds, and bond and secondary SBN. The company also provides collection account opening, remittance, trade finance, tresuries and custodians, transaction banking, electronic banking, cash management, bank assurance, credit facilities, bank guarantees, export-import facilities, and foreign exchange facilities. In addition, the company offers investment financing, working capital financing, multipurpose financing, operating leases, and other financing activities; Sharia banking; securities brokerage dealer and underwriter for issuance of securities; general or loss insurance; life insurance; and venture capital services. PT Bank Central Asia Tbk was founded in 1955 and is headquartered in Jakarta, Indonesia. PT Bank Central Asia Tbk is a subsidiary of PT Dwimuria Investama Andalan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "PBCRY"
+    },
+    "028260": {
+      "name": "SAMSUNG C&T CORP",
+      "sector": "Industrials",
+      "location": "Korea",
+      "description": "Samsung C&T Corporation engages in the engineering and construction, trading and investment, fashion, and resort businesses in South Korea, Europe, the Middle East, Africa, and the Americas. Its engineering and construction business cover building, civil infrastructure, plant, housing construction, electrical testing, commissioning, engineering, operations and maintenance, equipment hire, and calibration services. The company trades in chemicals such as polymers, fertilizers, methanol, general chemical, and mining materials; hot and cold-rolled, stainless steel, coated/colored steel, plates, and wire rods products; energy resources comprising renewable energy, biofuel, hydrogen, LNG power plants, and project organizing; and industrial materials, including component and process chemical, equipment, consumables, ore concentrate, electrolytic copper and precious metals, and battery materials. In addition, the company provides men and women clothing under the GALAXY, BEANPOLE, KUHO, LEBEIGE, and 8 Seconds brand names. Further, it engages in theme park, water park, golf club, and landscaping business. The company was formerly known as Cheil Industries Inc. and changed its name to Samsung C&T Corporation in September 2015. Samsung C&T Corporation was founded in 1938 and is headquartered in Seoul, South Korea.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "02826K.KS"
+    },
+    "6669": {
+      "name": "WIWYNN CORPORATION",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "Wiwynn Corporation engages in the research, development, design, testing, and sales of semi products, and peripheral equipment and parts in the United States, Europe, Asia, and internationally. The company also offers computer and peripheral equipment, data storage media products, electric appliances, and software products; and provides management consulting, information software, and data processing services. In addition, it provides multi-node and storage server, storage, open rack, edge/ai platform, multi-purpose server, and rack; accessories, including OCP network mezzanine cards and cards for storage; and software and services. Further, the company is involved in the manufacture and sale of cloud data center equipment; and investment activities. Wiwynn Corporation was incorporated in 2012 and is headquartered in New Taipei City, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "6669.TW"
+    },
+    "VAL": {
+      "name": "VALTERRA PLATINUM LTD",
+      "sector": "Materials",
+      "location": "Africa",
+      "description": "Valterra Platinum Limited engages in the production and supply of platinum group metals, base metals, and precious metals in South Africa, Asia, Europe, North America, and internationally. The company produces platinum, palladium, rhodium, ruthenium, iridium, and osmium; and nickel, copper, cobalt sulphate, and chrome, as well as gold and sodium sulphate. It also provides fuel cell electric vehicles. The company was formerly known as Anglo American Platinum Limited and changed its name to Valterra Platinum Limited in May 2025. The company was incorporated in 1946 and is headquartered in Johannesburg, South Africa.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "VAL.JO"
+    },
+    "2269": {
+      "name": "WUXI BIOLOGICS CAYMAN INC",
+      "sector": "Health Care",
+      "location": "China",
+      "description": "WuXi Biologics (Cayman) Inc., an investment holding company, provides end-to-end solutions and services for biologics discovery, development, and manufacturing for biologics industry in the People's Republic of China, North America, Europe, Singapore, Japan, South Korea, Australia, and Brazil. It operates through two segments: Biologics and XDC. The company provides a suite of solutions for biologic discovery, from concept to IND, that seamlessly transits to CMC and downstream process development through its contract research, development, and manufacturing organization platforms, including WuXiBody, SDArBodY, T cell engager, Tumor Associated Antigens (TAA) mAb Technology, Single B Cell Cloning Technology, WuXia, WuXiUP, WuXiUI, and WuXiHigh. It engages in the provision of consultation services in relation to the biopharmaceutical technology, international sales contracting services, testing and development of testing technologies, sales and marketing services, production and sales of medicals, and biologics clinical and manufacturing services; research and development in relation to biologics; international sales contracting service; vaccine contract development and manufacturing organization (CDMO) and related business; development, production, and distribution of biotechnological products; and engages in investment and material supplier activities. WuXi Biologics (Cayman) Inc. was incorporated in 2014 and is headquartered in Wuxi, China.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "WXXWY"
+    },
+    "MAYBANK": {
+      "name": "MALAYAN BANKING",
+      "sector": "Financials",
+      "location": "Asia",
+      "description": "Malayan Banking Berhad provides commercial banking and related financial products and services. The company operates in three segments: Group Community Financial Services, Group Global Banking, and Group Insurance and Takaful. It offers savings and fixed deposits, and current accounts; and housing and personal loans, project financing, overdrafts, and trade financing, as well as remittance services. The company also provides credit cards; bancassurance products; hire purchase, unit trust, cash management, custodian, and trustee services; and treasury activities and services, including foreign exchange, money market, derivatives, and trading of capital market. In addition, it offers investment banking and securities broking services comprising corporate advisory, bond and equity issuance, syndicated acquisition advisory, debt restructuring advisory, and share and futures dealings; and asset and fund management services, including a range of conventional and Islamic investment solutions. Further, the company underwrites general and life insurance businesses, offshore investment life insurance business, and general and family takaful businesses; and offers offshore and Islamic banking, multi-financing, bureau, corporate finance, property leasing and trading, nominee, property investment, business/economic consultancy and advisory, IT shared and development, financial and investment advisory, research, and leasing and factoring services, as well as business management consultancy/support services. It serves individuals, corporates, financial institutions, government, institution, and commercial customers, as well as micro, small and medium enterprises in Malaysia, Singapore, Indonesia, the Philippines, Brunei Darussalam, the People's Republic of China, Hong Kong SAR, Vietnam, the United Kingdom, the United States of America, Cambodia, Laos, Myanmar, Labuan Offshore, and Thailand. The company was incorporated in 1960 and is headquartered in Kuala Lumpur, Malaysia.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "MLYNF"
+    },
+    "006400": {
+      "name": "SAMSUNG SDI LTD",
+      "sector": "Information Technology",
+      "location": "Korea",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "2412": {
+      "name": "CHUNGHWA TELECOM LTD",
+      "sector": "Communication",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "SCCO": {
+      "name": "SOUTHERN COPPER CORP",
+      "sector": "Materials",
+      "location": "Latin America",
+      "description": "Southern Copper Corporation engages in mining, exploring, smelting, and refining copper and other minerals in Mexico, the United States, Peru, Brazil, Chile, and Other American countries. The company is involved in the mining, milling, and flotation of copper ore to produce copper and molybdenum concentrates; smelting of copper concentrates to produce blister and anode copper; refining of anode copper to produce copper cathodes; production of copper-molybdenum concentrates and sulfuric acid; production of refined silver, gold, and other materials; and mining and processing of copper, molybdenum, zinc, silver, gold and lead. It operates the Toquepala and Cuajone open-pit mines, smelter, and refinery in Peru; La Caridad, an open-pit copper mine, as well as copper ore concentrator; and SX-EW plant, a smelter, refinery, and rod plant in Mexico. The company also operates Buenavista, an open-pit copper mine, as well as copper concentrators and operating SX-EW plants in Mexico. In addition, it operates underground mines that produce zinc, lead, copper, silver, and gold; coal mine; and zinc refinery. The company has interests in 164,805 hectares and 505,788 hectares of concessions in Peru and Mexico; and 98,634 hectares and 28,453 hectares of exploration concessions in Argentina and Chile. Southern Copper Corporation was formerly known as Southern Peru Copper Corp. and changed its name to Southern Copper Corporation in July 1996. The company was incorporated in 1952 and is based in Phoenix, Arizona. Southern Copper Corporation operates as a subsidiary of Americas Mining Corporation.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "SCCO.MX"
+    },
+    "175": {
+      "name": "GEELY AUTOMOBILE HOLDINGS LTD",
+      "sector": "Consumer Discretionary",
+      "location": "China",
+      "description": "Geely Automobile Holdings Limited, an investment holding company, operates as an automobile manufacturer primarily in the People's Republic of China. The company engages in the research and development, production, marketing, and sale of passenger vehicles; automobile parts; and related automobile components, including electric powertrain and battery systems, as well as provides related after-sales and technical services. It also offers electric mobility related products under the ZEEKR brand; automotive design, software systems development, modular development, intelligent electric vehicles virtual engineering, and mobility technology solutions; knockdown kits; export of vehicles; automotive-related integrated vehicle services; and provision of general logistic, packing, and storage services. It operates in Eastern Europe, the Netherlands, Sweden, France, the Asia Pacific, the Middle East, Latin America, Africa, and internationally. Geely Automobile Holdings Limited was incorporated in 1997 and is headquartered in Wan Chai, Hong Kong.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "GRU.F"
+    },
+    "B3SA3": {
+      "name": "B3 BRASIL BOLSA BALCAO SA",
+      "sector": "Financials",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "2884": {
+      "name": "E.SUN FINANCIAL HOLDING LTD",
+      "sector": "Financials",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "TWD": {
+      "name": "TWD CASH",
+      "sector": "Cash",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "3231": {
+      "name": "WISTRON CORP",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "Wistron Corporation, together with its subsidiaries, engages in the design, manufacture, and sale of information technology products in the United States, Europe, China, and internationally. The company develops and produces desktop computers, notebook computers, motherboards, servers, system platforms, multi-CPU computer systems, multimedia computers, network computers, consumer computers, micro-processors, CD-ROMs, PDAs, panel PCs, pocket computers, and interface cards. It also offers professional display systems, industrial PCs, and data storage equipment. The company provides video and internet telephones, video conferencing equipment, telecommunication equipment, VoIP systems, wireless receiver products including mobile phones, wireless LAN cards, and Bluetooth communication modules, as well as networking and communication products. Its consumer electronics offerings include digital satellite TV receivers, set-top boxes, digital video decoders, multimedia appliance products, LCD TVs, electronic audio and visual products, digital cameras, and CD-ROM and DVD-ROM drives. The company also manufactures, processes, and sells automotive electronics and telematics products. In addition, the company designs and merchandises computer software and programs; recycles electronic waste; and offers in vitro diagnostic devices, therapeutic equipment, intelligent assistive devices, diagnostic x-ray units, physiological signal diagnostic devices, and medical data systems. Further, it is involved in the maintenance and cleaning of electronics products; import and export trade business; sale and maintenance of computer products and related parts and components, data storage equipment, and digital monitoring systems; internet platform development; provision and sale of application services and consultation; and repair of electronic products. Wistron Corporation was incorporated in 2001 and is headquartered in Taipei, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "3231.TW"
+    },
+    "ITSA4": {
+      "name": "ITAUSA INVESTIMENTOS ITAU PREF SA",
+      "sector": "Financials",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "NTPC": {
+      "name": "NTPC LTD",
+      "sector": "Utilities",
+      "location": "India",
+      "description": "NTPC Limited operates as an integrated power company in India and Mauritius. It operates through two segments: Generation and Others. The company generates power from fossil fuels, hydro, solar, wind, nuclear, and renewable energy sources. It also engages in the coal mining and energy trading business. NTPC Limited was incorporated in 1975 and is based in New Delhi, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "NTPC.NS"
+    },
+    "032830": {
+      "name": "SAMSUNG LIFE LTD",
+      "sector": "Financials",
+      "location": "Korea",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "ICT": {
+      "name": "INTERNATIONAL CONTAINER TERMINAL S",
+      "sector": "Industrials",
+      "location": "Asia",
+      "description": "International Container Terminal Services, Inc., together with its subsidiaries, acquires, develops, manages, and operates container ports and terminals for container shipping industry in Asia, Europe, the Middle East, Africa, and the Americas. It provides ancillary services, including storage, container packing and unpacking, inspection, weighing, and services for refrigerated containers or reefers, as well as roll-on/roll-off and anchorage services to non-containerized or general cargoes. The company also handles containerized cargoes, which comprise cargoes shipped in containers for international import or export. As of March 4, 2026, it had 34 terminal operations, including concessions and port development projects in 20 countries worldwide. International Container Terminal Services, Inc. was incorporated in 1987 and is based in Manila, the Philippines.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "P9I.F"
+    },
+    "EMIRATESNBD": {
+      "name": "EMIRATES NBD",
+      "sector": "Financials",
+      "location": "Middle East",
+      "description": "Emirates NBD Bank PJSC, together with its subsidiaries, engages in the provision of corporate, institutional, retail, treasury, and Islamic banking services. The company offers current and savings accounts, customer deposits, overdrafts, trade finance and term loans for government, corporate customers, investment banking, and Islamic products, as well as structured financing services. It also provides retail loans and deposits, private banking and wealth management, equity broking services, asset management, and consumer financing services. In addition, the company offers call center management; real estate management; and trust administration services, as well as engages in medium term borrowing and money market transactions. The company was founded in 1963 and is headquartered in Dubai, the United Arab Emirates.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "EMIRATESNBD.AE"
+    },
+    "1024": {
+      "name": "KUAISHOU TECHNOLOGY",
+      "sector": "Communication",
+      "location": "China",
+      "description": "Kuaishou Technology, an investment holding company, provides live streaming, online marketing, and other services in the People's Republic of China. It offers Kuaishou Flagship, a short video and content based social networking platform; Kuaishou Express; Kuaishou Concept; Yitian Camera, an app to create features Japanese-and-Korean-style filters and cute stickers; Kmovie, a shooting, editing, and production tool; and AcFun, a video sharing website. The company also provides entertainment, e-commerce, online games, online knowledge-sharing, and others. In addition, it engages in developing software, hardware, and network technology; investment activities; and providing programming and advertising, internet information, technology development, promotion, and other services. Kuaishou Technology was founded in 2011 and is headquartered in Beijing, China.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "KUASF"
+    },
+    "300750": {
+      "name": "CONTEMPORARY AMPEREX TECHNOLOGY LT",
+      "sector": "Industrials",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "9987": {
+      "name": "YUM CHINA HOLDINGS INC",
+      "sector": "Consumer Discretionary",
+      "location": "China",
+      "description": "Yum China Holdings, Inc. owns, operates, and franchises restaurants in the People's Republic of China. The company operates through two KFC, Pizza Hut, and All Other segments. It operates restaurants under the KFC, Pizza Hut, Taco Bell, Lavazza, Little Sheep, and Huang Ji Huang concepts. The company also offers online food delivery services. Yum China Holdings, Inc. was founded in 1987 and is headquartered in Shanghai, the People's Republic of China.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "YUMC"
+    },
+    "2357": {
+      "name": "ASUSTEK COMPUTER INC",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "ASUSTeK Computer Inc. researches and develops, designs, manufactures, sells, and repairs 3C information products in Taiwan, China, Singapore, Europe, the United States, and internationally. The company provides phone and accessories; laptops for home, work, creators, students, gaming, and accessories; monitors, projectors, all-in-one PCs, tower PCs, gaming tower PCs, NUCs, mini-PCs, and accessories; and motherboards, graphics cards, cases, cooling, power supply units, sound cards, optical drives, data storage, and external graphics docks. It offers networking/IoT/ servers, such as Wifi 7, 6, and routers, whole home mesh Wifi system, and business network solutions. In addition, the company provides wired networking, intelligent robots, AloT and industrial solutions, servers, and smart home; accessories, which include keyboards, mice and mouse pads, headsets and audio, streaming kits, apparel bags and gear, cases and protection, adapters and chargers, docks dongles and cable, power banks, controllers, and gimbal. Further, it offers Internet information services; maintenance and operating services for information hardware; information technology services; communication products; and leases real estate property. Additionally, the company provides ink-jet print heads and digital image output technology, high-speed analog circuits, industrial and medical computers, interface cards, and medical robots; invests in computer peripheral, Internet service, and automotive electronics businesses; and research, develops, sells, and consults information system software; provides marketing support and repair services for medical computers and peripherals. ASUSTeK Computer Inc. was founded in 1989 and is headquartered in Taipei, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "AZ1D.F"
+    },
+    "ETE": {
+      "name": "NATIONAL BANK OF GREECE SA",
+      "sector": "Financials",
+      "location": "Europe",
+      "description": "National Bank of Greece S.A., together with its subsidiaries, provides financial products and services primarily in Greece, Cyprus, North Macedonia, Romania, Bulgaria, Luxembourg, the Netherlands, and the United Kingdom. It operates through Retail Banking, Corporate & Investment Banking, Trouble Assets Unit & Specialized Asset Solutions, Global Markets and Asset Management, Insurance, International Banking Operations, and Other segments. The Retail Banking segment provides deposit, investment, bancassurance products, mortgage loans, consumer and small business lending, debit and credit cards, prepaid cards, and other traditional products and services for individual customers, professionals, and small-medium and small sized companies through its network of branches and digital businesses. The Corporate & Investment Banking segment offers financial and investment advisory services, deposit accounts, loans, foreign exchange, and trade services for corporate customers; and lending services for large and medium-sized companies, as well as shipping finance services. The Trouble Assets Unit & Specialized Asset Solutions segment manages various non-performing and denounced loans. The Global Markets and Asset Management segment is involved in treasury activities; and provision of asset management, custody, private equity, and brokerage services. The Insurance offers various insurance products. The International Banking Operations segment offers traditional commercial banking, such as commercial and retail credit, trade financing, foreign exchange, and deposits; shipping finance; investment banking; and brokerage services through its foreign branches. The Other segment engages in the real estate management and warehousing businesses. National Bank of Greece S.A. was founded in 1841 and is headquartered in Athens, Greece.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "0RCR.IL"
+    },
+    "SHFL": {
+      "name": "SHRIRAM FINANCE LTD",
+      "sector": "Financials",
+      "location": "India",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "TATASTEEL": {
+      "name": "TATA STEEL LTD",
+      "sector": "Materials",
+      "location": "India",
+      "description": "Tata Steel Limited engages in the manufacture and distribution of steel products in India and internationally. It offers reinforcement bars (rebars) and wire rods, cut-and-bend reinforcement bars, welded wire mesh, prefabricated cages (pre-cages), steel couplers and carpet reinforcement; hot-rolled, cold rolled, coated coil, tubes, rebar, wire rods; and metallic coated, pre-finished steels, alloy steels, and profiles and construction systems. The company also provides solutions in building envelopes, structural, fit-out, foundations, and highway engineering products, as well as operates steel service centers. It serves agricultural, automotive steels, construction, consumer goods, energy and power, engineering, and material handling industries. It has a strategic collaboration with Hindustan Zinc Limited to scale low-carbon zinc solutions. The company was incorporated in 1907 and is based in Mumbai, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "TTSTL.XC"
+    },
+    "HINDUNILVR": {
+      "name": "HINDUSTAN UNILEVER LTD",
+      "sector": "Consumer Staples",
+      "location": "India",
+      "description": "Hindustan Unilever Limited, a fast-moving consumer goods company, manufactures and sells food, home care, and personal care products in India and internationally. It operates through Home Care, Beauty & Wellbeing, Personal Care, Foods, and Others segments. The company offers detergent bars, detergent powders, detergent liquids, and scourers; skin care and hair care products; skin cleansing, oral care, bodywash, and deodorants; and culinary products, such as tomato based products, fruit based products, soups, etc., as well as tea, coffee, functional nutrition drinks, and lifestyle nutrition products. It is also involved in beauty salons, job work, real estate, and discharge trust business. Hindustan Unilever Limited was founded in 1888 and is headquartered in Mumbai, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "HINDUNILVR.NS"
+    },
+    "CIMB": {
+      "name": "CIMB GROUP HOLDINGS",
+      "sector": "Financials",
+      "location": "Asia",
+      "description": "CIMB Group Holdings Berhad provides various banking products and services in Malaysia and internationally. The Consumer Banking segment offers conventional and Islamic financial products and services, such as residential and non-residential property loans, secured personal loans, motor vehicle financing, credit cards, unsecured personal financing, wealth management, bancassurance, remittance and foreign exchange, deposits, and internet banking services to individual customers. Its Commercial Banking segment provides banking credit facilities, trade financing, cash management, online business banking platform, remittance, and foreign exchange, as well as general deposit products to small and medium-scale enterprises, and mid-sized corporations. The Wholesale Banking segment offers client coverage marketing and delivering solutions; financial advisory services on issuance of equity and equity-linked products, debt restructuring, initial public offerings, secondary offerings, and general corporate advisory; conventional and Islamic funding solutions covering trade, working capital line, capital expenditure, leveraging, merger and acquisition, leveraged, and project financing products; and funding solutions, including cash management, trade finance, foreign exchange, custody and corporate loans, derivatives, structured products, and debt capital. This segment also includes treasury activities and services comprising foreign exchange, money market, derivatives, and capital market trading instruments; transaction banking services, such as trade facilities and cash management solutions; and wealth management solutions, as well as investment, securities financing, and trust services. Its CIMB Digital Assets and Group Funding segment engages in digital businesses and ventures, as well as capital, balance sheet, and fixed income investments and management activities. The company was founded in 1924 and is headquartered in Kuala Lumpur, Malaysia.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "CIMDF"
+    },
+    "2890": {
+      "name": "SINOPAC FINANCIAL HOLDINGS LTD",
+      "sector": "Financials",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "600519": {
+      "name": "KWEICHOW MOUTAI LTD A",
+      "sector": "Consumer Staples",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "005490": {
+      "name": "POSCO",
+      "sector": "Materials",
+      "location": "Korea",
+      "description": "POSCO Holdings Inc., together with its subsidiaries, operates as an integrated steel producer in Korea and internationally. It operates through six segments: Steel, Trading, Construction, Logistics and Others, Green Materials and Energy, and Others. The company engages in the production, import, sale, and export of steel products, such as hot and cold rolled steel, stainless steel, plates, wire rods, and silicon steel sheets, as well as pig iron, billets, blooms, and slabs; trading of steel and raw materials, textiles, agricultural commodities, and other goods; natural resources development and power generation activities; and planning, designing, and construction of industrial plants, civil engineering projects, and commercial and residential buildings. It is also involved in the manufacture and sale of various energy-related and other industrial materials, including anode and cathode materials for rechargeable batteries; investment business; and provision of alternative environmentally-friendly energy solutions, as well as information technology and operational technology, and integrated logistics services. POSCO Holdings Inc. was incorporated in 1968 and is based in Seoul, South Korea.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "PKX.F"
+    },
+    "WALMEX*": {
+      "name": "WALMART DE MEXICO V",
+      "sector": "Consumer Staples",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "7769": {
+      "name": "HONPRECISION INC",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "2883": {
+      "name": "KGI FINANCIAL HOLDING LTD",
+      "sector": "Financials",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "316140": {
+      "name": "WOORI FINANCIAL GROUP INC",
+      "sector": "Financials",
+      "location": "Korea",
+      "description": "Woori Financial Group Inc., together with its subsidiaries, operates as a bank which provides various financial services in Korea, China, the United States, the United Kingdom, Japan, and internationally. The company operates through Banking Insurance, Credit Card Capital, Investment Securities, and Others segments. It offers loans, deposits, and relevant services; and contracting and maintenance of insurance policies, payment of insurance benefits, insurance agents and brokers, and provision of life insurance-related services. The company also offers debit and credit cards, cash services, card loans, and related services; lease financing; and securities operation, sale of financial instruments, project financing, and other related solutions. In addition, it provides brokerage, lending fees, electronic financial, foreign exchange handling, guarantee, import and export-related services, and foreign currency securities investment, as well as investment trust products, professional services, and private equity funds. Further, the company is involved in real estate, system software development and maintenance, financing, credit information, securities investment and trading, derivatives trading, and asset securitization. Additionally, it offers life insurance; and retirement pension services, and asset management services. Woori Financial Group Inc. was founded in 1899 and is headquartered in Seoul, South Korea.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "WF"
+    },
+    "2328": {
+      "name": "PICC PROPERTY AND CASUALTY LTD H",
+      "sector": "Financials",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "6223": {
+      "name": "MPI CORP",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "MPI Corporation, together with its subsidiaries, manufactures, processes, repairs, imports/exports, and trades in semiconductor manufacturing and testing equipment in Taiwan, China, the United States, Singapore, Korea, and internationally. It offers probe cards comprising cantilever, kestrel, FCB, EVS, and osprey probe cards. The company also provides probe systems, RF and high-power characterization platforms, photonics automation, high bandwidth memory test, and thermal technologies. In addition, it offers celadon systems, including multiprobe, high performance cables, production wafer level burn-in, 3KV high voltage test, cryogenic, multisite testing-rail system, parametric test, wafer level reliability and burn-in, and modeling and characterization services. Further, the company provides MPI Thermal Cycling Test Systems for semiconductor, automotive, aerospace/defence, electronic test, fiber optics, advanced technology telecommunications, and sensors; and accessories, such as thermal end effectors, hi-temp silicon insulation foam rubber and non-conductive shrouds, thermal glass caps, flex-hose extenders in a range of lengths, and hood and clamshell style thermal test chamber. It serves automotive, datacenters, aerospace, and emerging computing platforms. MPI Corporation was incorporated in 1995 and is headquartered in Zhubei, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "6223.TWO"
+    },
+    "ABEV3": {
+      "name": "AMBEV SA",
+      "sector": "Consumer Staples",
+      "location": "Latin America",
+      "description": "Ambev S.A., through its subsidiaries, engages in the production, distribution, and sale of beer, draft beer, soft drinks, malt and food, and other beverages in Brazil, Central America and Caribbean, Latin America South, and Canada. The company offers beer, ready-to-drink cocktails and spritzers, soft drinks, water, teas, and isotonic drinks under the Brahma, Skol, Antarctica, Original, Quilmes, Andes Origen, Patricia, Paceha, Huari, Pilsen, Presidente, Balboa, Guaraná Antarctica, and Beats brands. It sells its products to distributors, supermarkets, and retailers within a broad distribution network. The company was founded in 1853 and is headquartered in São Paulo, Brazil. Ambev S.A. operates as a subsidiary of Interbrew International B.V.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "ABEVN.MX"
+    },
+    "2059": {
+      "name": "KING SLIDE WORKS LTD",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "BPAC11": {
+      "name": "BCO BTG PACTUAL UNT SA",
+      "sector": "Financials",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "3750": {
+      "name": "CONTEMPORARY AMPEREX TECHNOLOGY LT",
+      "sector": "Industrials",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "SBSP3": {
+      "name": "COMPANHIA DE SANEAMENTO BASICO DE",
+      "sector": "Utilities",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "WEGE3": {
+      "name": "WEG SA",
+      "sector": "Industrials",
+      "location": "Latin America",
+      "description": "WEG S.A. produces and sells capital goods in Brazil and internationally. The company offers electric motors, generators, and transformers; reducers and gearmotors; hydraulic and steam turbines; frequency converters, starters engines and switching devices; control and protection of electrical circuits for industrial automation; sockets and switches; and solutions for electric traction of heavy vehicles, utility and locomotives, and electric propulsion of naval transport. It also provides solutions for generating renewable and distributed energy, in small hydroelectric plants, biomass, wind and solar; solutions for industry; UPSs and alternators for generator sets; substations electrical, conventional and mobile; industrial electronic systems; industrial paints, varnishes, and paints for automotive repainting. WEG S.A. was founded in 1961 and is headquartered in Jaraguá do Sul, Brazil.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "WEGZY"
+    },
+    "BEL": {
+      "name": "BHARAT ELECTRONICS LTD",
+      "sector": "Industrials",
+      "location": "India",
+      "description": "Bharat Electronics Limited designs, manufactures, and supplies electronic equipment and systems for the defense and civilian markets in India. The company's defense products include defense communication products, land-based radars, naval systems, electronic warfare systems, avionics, electro optics, tank and armored fighting vehicle electronic systems, weapon systems, C4I systems, upgrades, shelters and masts, simulators, batteries, components and devices, fuzes and unmanned systems; microwave tubes and power modules, microwave super components, digital multichannel data recorders, and hybrid micro circuits; and micro-electro mechanical systems, such as pressure transducers, and conductivity temperature and depth sensors. Its non-defense products comprise e-governance systems, homeland security products, civilian radars, and telecom and broadcast systems; integrated traffic management systems, real time train information systems, and solar power solutions; and PD and strategic products, silicon radiation detectors, passive vacuum devices, EMI filters, and multichannel voice logging recorder systems. It also provides electronic manufacturing services, including PCB assembly and testing, precision fabrication, microwave integrated circuit assemblies, super components modules, cable assemblies, and antennae manufacturing services; designs and manufactures transformers, coils, chokes, and sub-assemblies; and software services. In addition, the company offers cyber security products, such as data diodes and secure storage products; EV charging stations; and platform screen doors. Further, the company provides security architecture conceptualization and consulting, and information security audit services. It exports its products to the United States, France, Spain, the United Kingdom, Mauritius, Seychelles, Mauritius, the Republic of Armenia, Sri Lanka, Sweden, and Israel. Bharat Electronics Limited was incorporated in 1954 and is headquartered in Bengaluru, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "BEL.NS"
+    },
+    "5274": {
+      "name": "ASPEED TECHNOLOGY INC",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "ASPEED Technology Inc. operates as a fabless integrated circuit (IC) design company in Taiwan, China, the United States, and internationally. The company is involved in the design and sales of multimedia IC, computer peripheral IC, and advanced image processing IC. It also offers 2D VGA, BMC, and KVM over IP for server design and manufacturing firms; analog signal amplification and transmission, digital signal transmission, and digital network packet transmission computer peripheral ICs; and AST1230 SoC, a product that integrates real-time multi-image stitching and audio processing capabilities. In addition, the company engages in wholesale of information software; retail and service industry; international trade; intellectual property; product design; and other industrial and commercial services. ASPEED Technology Inc. was incorporated in 2004 and is headquartered in Hsinchu City, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "5274.TWO"
+    },
+    "034730": {
+      "name": "SK INC",
+      "sector": "Industrials",
+      "location": "Korea",
+      "description": "SK Inc., together with its subsidiaries, engages in petroleum refining, telecommunications, wholesale and retail, chemicals, construction, and other businesses in Korea. It is involved in city gas and power generation; gas stations; sale of asphalt; energy business; resource development; LNG business; electricity and other electric wire installation; new regeneration; and hydrogen business. The company also manufactures and sells chemicals and petrochemicals; lubricant oils; separators for secondary cells; lithium batteries; storage batteries; industrial gas; non-memory and other electronic integrated circuit; household appliances; video and audio equipment; electronic books; steel; semiconductor component; telecommunication equipment; automotive products and parts; biodegradable plastic materials; organic light emitting diode material; silicon wafer; pharmaceuticals; and electric vehicle chargers. In addition, it provides insurance; management consulting; battery reuse/recycle; carbon collection and storage-related; internet portal; information gathering; telecommunication; equipment repair; AI solution; publication and telemarketing; brokerage; car sharing; office support; and other financial services. Further, the company engages in information and communication facilities management; broadcasting program production; databases and online information; system software development and supply; and quantum information and communication activities. Additionally, it is involved in cargo transport shipment and logistics consulting; e-commerce retail; real estate development; sewage treatment plants; waste incineration and disposal; solar power generation; construction of wind and solar power facilities; warehouse operations; landscaping and planting; and operation of condos, resorts, and golf clubs. The company was formerly known as SK Holdings Co., Ltd and changed its name to SK Inc. in March 2021. SK Inc. was founded in 1991 and is headquartered in Seoul, South Korea.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "03473K.KS"
+    },
+    "386": {
+      "name": "CHINA PETROLEUM AND CHEMICAL CORP",
+      "sector": "Energy",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "POWERGRID": {
+      "name": "POWER GRID CORPORATION OF INDIA LT",
+      "sector": "Utilities",
+      "location": "India",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "EUROB": {
+      "name": "EUROBANK SA",
+      "sector": "Financials",
+      "location": "Europe",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "1109": {
+      "name": "CHINA RESOURCES LAND LTD",
+      "sector": "Real Estate",
+      "location": "China",
+      "description": "China Resources Land Limited, an investment holding company, engages in the investment, development, management, and sale of properties in the People's Republic of China. The company operates through three segments: Development Property Business, Investment Property Business, and Asset-light Management Business. It engages in development and sale of residential properties, offices, and commercial premises; and leases investment properties comprising self-developed and under sublease, such as shopping malls, offices, hotels, apartments, and industrial park. In addition, the company is involved in commercial operations and property management; and sports and cultural operations, rental housing business, and urban construction management and consultation services. The company was formerly known as China Resources (Beijing) Land Co., Ltd. and changed its name to China Resources Land Limited in 2001. China Resources Land Limited was founded in 1994 and is headquartered in Wan Chai, Hong Kong. China Resources Land Limited operates as a subsidiary of CRH (Land) Limited.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "CRBJY"
+    },
+    "AXIA3": {
+      "name": "AXIA ENERGIA SA",
+      "sector": "Utilities",
+      "location": "Latin America",
+      "description": "AXIA Energia SA, through its subsidiaries, engages in the generation, transmission, distribution, and commercialization of electricity in Brazil. The company generates electricity through hydroelectric, wind farms, and solar power plants. It also owns hydroelectric plants with a total capacity of 43,072.7 MW; 798.7 MW wind power plants; and 67,030.74 km of transmission lines. The company was formerly known as Centrais Elétricas Brasileiras S.A. - Eletrobrás. AXIA Energia SA was incorporated in 1962 and is headquartered in Rio de Janeiro, Brazil.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "XAXIA.MC"
+    },
+    "ULTRACEMCO": {
+      "name": "ULTRATECH CEMENT LTD",
+      "sector": "Materials",
+      "location": "India",
+      "description": "UltraTech Cement Limited, together with its subsidiaries, engages in the manufacturing, marketing, and distribution of building materials in India and internationally. It offers grey cement, including ordinary Portland, composite, and weather plus, as well as Portland pozzolana, pozzolana super, and slag cement; white cement, wall care putty, and value-added products; and ready-mix concrete. The company also provides tile adhesives, gouts, cleaners, and fixing accessories; waterproof coatings, preformed membranes, and repair and integral waterproofing solutions; and ready-mix plasters and industrial and precision grouts. It also provides building solutions and support services; and infrastructure solutions, such as decorative, durability multiplayer, smart repair, advance structural, and floor and slab solutions. The company was formerly known as UltraTech CemCo Limited and changed its name to UltraTech Cement Limited in October 2004. UltraTech Cement Limited was incorporated in 2000 and is based in Mumbai, India. The company operates as a subsidiary of Grasim Industries Limited.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "ULTRACEMCO.BO"
+    },
+    "1347": {
+      "name": "HUA HONG GRACE SEMICONDUCTOR LTD",
+      "sector": "Information Technology",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "HINDALCO": {
+      "name": "HINDALCO INDUSTRIES LTD",
+      "sector": "Materials",
+      "location": "India",
+      "description": "Hindalco Industries Limited, together with its subsidiaries, manufactures and distributes aluminum and copper products in India and internationally. It operates through four segments: Novelis, Aluminium Upstream, Aluminium Downstream, and Copper. The company offers primary aluminum, such as ingots, wirerods, primary foundry alloys, and billets; flat rolled products, including building and pattern sheets, PCB entry and cold-rolled sheets, closure and fin stocks, cable wrap and lamp cap stocks, foil and litho stocks, spiral fin stocks, circles, hot-rolled plates, cold-rolled coils, and flooring sheets/tread plates; extrusions; and foils, as well as aluminium sheet and light gauge products. It also engages in bauxite and coal mining, refineries, and metal and power; and specialty alumina solutions, including refractory, ceramic, polishing, flame retardant, battery, and water treatment solutions. In addition, the company provides copper wire and recycled rods, alloy rods, IGT tubes, and cathodes; precious metals, such as gold and silver bars, selenium, and platinum group metals; and di-ammonium phosphate, as well as internally grooved copper tube and copper scrap recycling operations. Further, it provides mining, investment, cargo, management, import and export aluminum, sales office, captive insurance cell, and welfare services. The company exports its products. It offers its products under the PrizTec, EcoEdge G, EcoEdge C, Everlast, Eternia, Freshwrapp, FUSALOX, and Totalis brands. The company serves the building and construction, batteries and renewable energy, commercial transport, consumer durables, circularity and home solutions, defence and aerospace, electrical and power, industrial machinery, packaging, and personal mobility industries. Hindalco Industries Limited was incorporated in 1958 and is headquartered in Mumbai, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "HINDALCO.NS"
+    },
+    "2010": {
+      "name": "SAUDI BASIC INDUSTRIES",
+      "sector": "Materials",
+      "location": "Middle East",
+      "description": "Saudi Basic Industries Corporation manufactures, markets, and distributes chemicals, polymers, plastics, and agri-nutrients in the Kingdom of Saudi Arabia, China, the Americas, Europe, Africa, rest of Asia, and internationally. The company operates in two segments: Petrochemicals and Agri-Nutrients. It provides chemical products from hydrocarbon feedstock, including methane, ethane, propane, butane, and light naphtha; and olefins, methanol, aromatics, glycols, carbon dioxide, and methyl tert-butyl ether. The company also offers polyethylene products, including linear low-density polyethylene, low-density polyethylene, and high-density polyethylene; polypropylene products, such as homo, random, and impact polypropylene, as well as polypropylene compounds, homo polymer, random copolymer, impact copolymer, and specialty automotive grades; specialties products comprising resins, compounds and copolymers, and various thermosets and additives under the NORYL, ULTEM, EXTEM, and SILTEM brands; and polycarbonate, polyvinyl chloride, polyethylene terephthalate, polystyrene, and acrylonitrile butadiene styrene. In addition, it provides a range of fertilizer products, including urea, ammonia, and phosphate, as well as compound fertilizers. The company was founded in 1976 and is headquartered in Riyadh, the Kingdom of Saudi Arabia. Saudi Basic Industries Corporation operates as a subsidiary of Aramco Chemicals Company.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "2010.SR"
+    },
+    "ADCB": {
+      "name": "ABU DHABI COMMERCIAL BANK",
+      "sector": "Financials",
+      "location": "Middle East",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "3665": {
+      "name": "BIZLINK HOLDING INC",
+      "sector": "Industrials",
+      "location": "Taiwan",
+      "description": "BizLink Holding Inc., together with its subsidiaries, provides connection harness application solutions in the United States, China, Germany, Malaysia, Taiwan, Italy, Slovak, and internationally. It operates through Computing and Transportation, Industrial Application, and Home Appliance segments. The company offers automotive solutions, including automotive and high voltage wire harnesses, EV busbar, and autonomous driving and EV charging solutions; and data center solutions, such as cables, DAC, loopbacks, power whips, server cables, WDM, connectors, data center busbar and busbar connectors, server connectors, optics, and rack busbar. It also provides industrial and medical solutions comprising AI docking and dangles, industrial and medical wire harnesses and raw cables, medical equipment box build and system integration, semiconductor equipment cables, computerized tomography, magnetic resonance imaging system, medical raw wires, and ultrasound systems; and semiconductor equipment solutions, which consists of box build and system integration. In addition, the company offers prototyping/NPI, box build and system integration, and OEM/ODM/EMS services. Further, it is involved in the manufacture of smart instrumentational sensors and functional materials, telecommunication equipment, and fiberfill moldings; wholesale and retail of computer peripherals; and provision of asset management services. The company serves the AI data center, AI edge, AI humanoid, aerospace and defense, automation and drives, automotive, box build, core and mobile networks, electrical appliances, equipment solutions, industrial robotics and automation system training, machinery, medical cable and system solutions, medical robotics, rolling stock, semiconductor technology, shipbuilding and marine, silicone cable solutions, and system integration industries. It also exports its products. BizLink Holding Inc. was incorporated in 1996 and is based in New Taipei City, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "3665.TW"
+    },
+    "2892": {
+      "name": "FIRST FINANCIAL HOLDING LTD",
+      "sector": "Financials",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "000810": {
+      "name": "SAMSUNG FIRE & MARINE INSURANCE LT",
+      "sector": "Financials",
+      "location": "Korea",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "HCLTECH": {
+      "name": "HCL TECHNOLOGIES LTD",
+      "sector": "Information Technology",
+      "location": "India",
+      "description": "HCL Technologies Limited provides IT and business services, engineering, research and development services, software products, and IP-led offerings. It operates through IT and Business Services, Engineering and R&D Services, and HCL Software segments. The company provides application development, management, modernization, and testing services, as well as commercial applications; automation services, including digital integration, business process management, robotic process automation for intelligent automation, and low and no-code services; digital process operations; and data and AI services that consist of strategy and advisory, modernize data, simplify insights, and scale AI. It also offers commercial applications for sales, accounting, finance, HR, inventory, and manufacturing operations; cybersecurity services; systems engineering, simulation process and data management, manufacturing engineering, supplier collaboration, and digital thread and twin; HCLTech Career Shaper, a learning and assessment platform; and HCLTech Pulse, a unit focused on helping enterprise for AI transformation. In addition, the company provides cloud engineering, digital platform engineering, digital commerce and manufacturing, silicon platform solutions, 5G engineering, SemiCloud, and AITech services; and IT enablement and service desk, unified communication and collaboration, workplace assessment and automation, mobility, and cloud office services. Further, it offers intelligent operations, internet of things, marketing services, operational technology, product engineering, supply chain, unified service management, and enterprise network solutions. The company has a strategic partnership with Cisco Systems, Inc. to launch a Fluid Contact Center solution that features AI and cloud-enabled capabilities to help enterprises transform customer engagement; and Cohere to build and deliver sovereign AI solutions. The company was founded in 1976 and is headquartered in Noida, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "HCLTECH.NS"
+    },
+    "207940": {
+      "name": "SAMSUNG BIOLOGICS LTD",
+      "sector": "Health Care",
+      "location": "Korea",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "LTM": {
+      "name": "LATAM AIRLINES GROUP SA",
+      "sector": "Industrials",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "TPEIR": {
+      "name": "PIRAEUS BANK SA",
+      "sector": "Financials",
+      "location": "Europe",
+      "description": "Piraeus Bank S.A. provides various banking products and services in Greece, Europe, and internationally. The company operates through five segments: Retail Banking, Business Banking, Piraeus Financial Markets, Snappi, and Other. It offers term deposits, savings, current, and payroll and pension accounts; mortgage and personal loans; credit, debit, and prepaid cards; car, civil liability and legal protection, home security, health, pension plans, life and accident, and lifestyle insurance plans; investment products, including savings programs, portfolio management, mutual funds, stock market transactions and services, government bonds and treasury bills, gold investment, and securities custody; and electronic banking services. The company also provides corporate banking products and services, such as professional and farmer accounts; corporate cards; farmer's, business premise, liability, and photovoltaic park insurance plans; and payments and receipts comprising IRIS payments for businesses, business remittance, payment records, collection through bank channels, payroll, accepting cards, money management, checks, and management of bills of exchange. In addition, it offers financing solutions for businesses, which include working capital; professional housing and equipment; co-financed programs, such as farmer financing and specialized solutions; factoring; and letter of guarantee, as well as real estate, equipment, and development leasing. Further, the company provides online stock and bond trading; wealth services comprising investment advice, wealth advisor, multi-family office, execution of transactions, and custody; asset management products, including alternative, structured, and thematic products; and economic and financial planning. It offers its products and services through e-banking, Piraeus app, phone banking, and stores and ATMs. Piraeus Bank S.A. was founded in 1916 and is headquartered in Athens, Greece.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "5ZT0.F"
+    },
+    "HKD": {
+      "name": "HKD CASH",
+      "sector": "Cash",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "2082": {
+      "name": "ACWA POWER CO",
+      "sector": "Utilities",
+      "location": "Middle East",
+      "description": "ACWA Power Company, together with its subsidiaries, engages in the investment, development, operation, and maintenance of power generation, water desalination, and green hydrogen production plants in the Kingdom of Saudi Arabia, the Middle East, Asia, and Africa. The company operates through Thermal and Water Desalination; Renewables; and Others segments. It generates power through fossil fuel, such as oil, coal, and gas. The company also sells electricity, desalinated water, and green hydrogen and/or green ammonia. In addition, it installs, maintains, and operates contracting of electricity generation, and desalination plants; power plants; generating renewable energy using photovoltaic, concentrated solar power, wind plants, and hydrogen sources; investment in industrial and commercial enterprises and management; and managing office; and provision of financial advisory, book-keeping and reporting, tax compliance, and related services, as well as reinsurance services. Further, the company constructs, owns, buys, manages, operates, and invests in industrial, services and construction projects of power stations, electricity, steam stations, water desalination plants and provides operation and maintenance under long-term contracts; and supplies power, water, desalinated water, and steam. The company was formerly known as International Company for Water and Power Projects and changed its name to ACWA Power Company in January 2022. ACWA Power Company was founded in 2004 and is headquartered in Riyadh, the Kingdom of Saudi Arabia.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "2082.SR"
+    },
+    "2301": {
+      "name": "LITE ON TECHNOLOGY CORP",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "Lite-On Technology Corporation, together with its subsidiaries, engages in the research, design, manufacturing, and sale of optoelectronic semiconductor components and power managements modules in Asia, the Americas, Europe, and internationally. The company offers optoelectronic semiconductors, including visible, UV, and automotive LEDs, couplers, optical sensors, and IR emitters and detectors; energy management solutions, such as data center power supply systems, cloud server chassis, power supply modules, and magnetic components; and consumer electronics comprising 3C accessories and PC power supply, as well as networking adapter. It also provides networking and surveillance products, which include video surveillance products, access control and alarms, networking solutions, and server and motherboard; automotive electronics, such as ADAS, AC charging, and DC charging solutions; and roadway intellimation system comprising roadway lighting intellimation products, intelligent traffic signal systems, and AI predictive maintenance solutions. In addition, the company offers green data center, smart life, clean mobility, and infrastructure solutions. Further, it is involved in general investment; market information collection and after-sales service; manufacturing and sales of mobile phone molds and assembly lines; CD player sale; software development and applications; IT consultation; and solar system engineering. The company was founded in 1975 and is headquartered in Taipei, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "2301.TW"
+    },
+    "EMBJ3": {
+      "name": "EMBRAER SA",
+      "sector": "Industrials",
+      "location": "Latin America",
+      "description": "Embraer S.A., together with its subsidiaries, engages in the design, development, manufacture, and sale of aircraft and systems worldwide. The company operates through Commercial Aviation; Defense & Security; Executive Aviation; Services & Support; and Other segments. The Commercial Aviation segment develops, produces, and sells commercial jets. The Defense & Security segment develops and produces military aircraft; and is involved in research and development of software and integrated information systems, communications, border monitoring and surveillance, space systems/satellites, and aircraft modernization services and services support, as well as command, control, communications, computer, intelligence, surveillance, and reconnaissance systems. The Executive Aviation segment develops, produces, and sells executive jets. The Service & Support segment provides field and technical support, flight operations solutions, aircraft modification, materials management, maintenance solutions, and training programs. The Other segment engages in the supply of structural parts and hydraulic systems; production of agricultural crop-spraying aircraft; development and certification of eVTOLs; creation of a maintenance and service network, and air traffic control system for eVTOLs; development and manufacture of electrical propulsion systems; cybersecurity; and software and technical products. Additionally, the company is involved in leasing of used aircraft; pilot, mechanic, and crew training; engineering services; retail trade, maintenance, and repair of computer products; information technology consulting, data processing, application service providers, and internet hosting; and fabrication of aircraft interiors. The company was formerly known as Embraer-Empresa Brasileira de Aeronáutica S.A. and changed its name to Embraer S.A. in November 2010. Embraer S.A. was founded in 1969 and is headquartered in São Paulo, Brazil.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "EMBJN.MX"
+    },
+    "066570": {
+      "name": "LG ELECTRONICS INC",
+      "sector": "Consumer Discretionary",
+      "location": "Korea",
+      "description": "LG Electronics Inc., together with its subsidiaries, manufactures and sells consumer and commercial products in South Korea and internationally. It operates through the Home Appliance & Air Solution, Home Entertainment, Vehicle Component Solutions, Business Solutions, LG Innotek Co., Ltd. (Innotek), and Other segments. The Home Appliance & Air Solution segment provides refrigerators, washing machines, vacuum cleaners, and residential and commercial air conditioners. Its Home Entertainment segment offers televisions and digital media products. The Vehicle Component Solutions segment designs and manufactures automobile parts. Its Business Solutions segment provides monitors, PCs, information displays, and other products. The Innotek segment offers optics solutions, substrate materials, and automotive components, as well as camera modules and motors/sensors. Its Other segment engages in equipment production and other activities. The company was formerly known as GoldStar and changed its name to LG Electronics Inc. in 1995. LG Electronics Inc. was founded in 1958 and is headquartered in Seoul, South Korea.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "LGLG.F"
+    },
+    "PEO": {
+      "name": "BANK PEKAO SA",
+      "sector": "Financials",
+      "location": "Europe",
+      "description": "Adams Natural Resources Fund, Inc. is a publicly owned investment manager. The firm invests in the public equity markets across the globe. The firm manages closed-end equity fund focused on the energy and material sectors. It invests in stocks of companies of all market capitalizations operating in the energy and natural resources sector including oil companies, exploration and production, utilities, services, and basic materials sectors. The firm employs a fundamental analysis with a bottom-up stock picking approach while focusing on earnings growth prospects, defendable market position, market competition, macroeconomic backdrop, cash flow generation, valuation, capital allocation, return on capital, mileposts and catalysts, and point in cycle identification to make its investments. It benchmarks the performance of its portfolios against a composite index of 80% Dow Jones Oil and Gas Index and 20% Dow Jones Basic Materials Index. The firm was formerly known as Petroleum & Resources Corporation. Adams Natural Resources Fund, Inc. was founded in 1929 and is based in Baltimore, Maryland with an additional office in Boston, Massachusetts.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "PEO"
+    },
+    "3008": {
+      "name": "LARGAN PRECISION LTD",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "ALE": {
+      "name": "ALLEGRO SA",
+      "sector": "Consumer Discretionary",
+      "location": "Europe",
+      "description": "Allegro.eu S.A. operates a commerce platform for consumers in Poland, Czech Republic, Slovakia, Hungary, and internationally. It operates through Allegro, Ceneo, Allegro International, and Other segments. The company engages in operating B2C, C2C, and B2B e-commerce platforms comprising online marketplace; and various services, such as consumer lending and logistics services. It also provides multi-category price comparison services allowing the customer to find prices among the different websites and marketplaces. In addition, it operates eBilet, an event ticket sales site. Further, the company operates Allegro. pl, an online marketplace; Ceneo.pl, a price comparison platform. Additionally, the company engages in online marketplace; retail sale via the Internet; advertising; logistic services; online price comparison services; consumer lending to marketplace buyers; online tickets distribution; software and solutions for delivery logistics; and provides payment services to partners. The company was formerly known as Adinan Super Topco S.a r.l. and changed its name to Allegro.eu S.A. in August 2020. The company was incorporated in 2017 and is based in Luxembourg, Luxembourg.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "ALEGF"
+    },
+    "EICHERMOT": {
+      "name": "EICHER MOTORS LTD",
+      "sector": "Consumer Discretionary",
+      "location": "India",
+      "description": "Eicher Motors Limited, an automobile company, engages in the manufacture and sale of motorcycles and commercial vehicles in India and internationally. The company designs, develops, manufactures, assembles, and sells two-wheelers, as well as related parts and accessories; motorcycle accessories; protective and performance gears; and lifestyle apparel products and accessories. It also provides motorcycle accessories; protective and performance gears; lifestyle apparel products and accessories; and parts and service support for riders across markets. In addition, the company owns the Royal Enfield motorcycle brand that offers Classic 350, Bullet 350, Meteor 350, Hunter 350, Himalayan 450, Scram 440 ADV Crossover, Interceptor 650, Bear 650, Guerrilla 450 modern roadster, Continental GT 650, Super Meteor 650, and Shotgun 650 models. The company was founded in 1901 and is headquartered in Chennai, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "EICHERMOT.NS"
+    },
+    "ASIANPAINT": {
+      "name": "ASIAN PAINTS LTD",
+      "sector": "Materials",
+      "location": "India",
+      "description": "Asian Paints Limited, together with its subsidiaries, engages in the manufacture, distribution, and sale of paints, coatings, and products related to home decoration and bath fittings, kitchen, and wardrobe in India, Asia, the Middle East, Africa, and the South Pacific region. The company offers wall coverings, waterproofing products, adhesives; and bath fittings and sanitaryware, modular kitchens and wardrobes, fabric, furnishings, rugs, decorative lightings, unplasticized polyvinyl chloride windows and door systems, furniture, textures and painting aids, and mechanized tools. It also provides color consultancy, projects, home painting services, waterproofing and wood solutions, and assure services; and interior and exterior wall finishes, enamels, tools, undercoats, thinners, and varnishers. The company offers its products under the Asian Paints, SCIB Paints, Apco Coatings, Asian Paints Berger, Taubmans, Asian Paints Causeway, and Kadisco Asian Paints brand names. It serves homeowners, large projects, dealers, corporates, architects, interior designers, contractors, and influencers through multi-channel distribution network comprising wholesalers, distributors, retail outlets, and e-commerce platforms. Asian Paints Limited was founded in 1942 and is headquartered in Mumbai, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "ASIANPAINT.BO"
+    },
+    "2379": {
+      "name": "REALTEK SEMICONDUCTOR CORP",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "Realtek Semiconductor Corp., together with its subsidiaries, engages in the research, development, production, and sale of various integrated circuits and related application software in Taiwan, Asia, and internationally. It provides communications network ICs, including broadband access controllers, gateway controllers, digital home centers, gigabit ethernet, switch controllers, wireless LAN ICs, and DTV demodulators, as well as Bluetooth, GNSS, and Internet of Things products. The company also offers connected media ICs, such as high speed bridge controllers, network interface controllers, and single-port PHYceiver. In addition, it offers computer peripheral ICs, comprising PC audio codecs, consumer audio codecs, class-D audio amplifiers, PC camera controllers; multimedia ICs; and smart interconnect ICs, including card reader solutions, type-C PD controllers, and USB hubs. Further, it engages in the manufacture and installation of computer equipment; wholesale, retail, and related service of electronic materials and information/software; and provision of information and technical support services, as well as operates as an investment holding company. Realtek Semiconductor Corp. was incorporated in 1987 and is headquartered in Hsinchu City, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "2379.TW"
+    },
+    "6446": {
+      "name": "PHARMAESSENTIA CORP",
+      "sector": "Health Care",
+      "location": "Taiwan",
+      "description": "PharmaEssentia Corporation, a biopharmaceutical company engages in medicine discovery, supplements in developing specialty pharmaceutical reagents, API, and new drug patterns developments in the Americas, Europe, Asia, and Taiwan. Its products include BESREMi, an interferon therapy indicated for polycythemia vera, essential thrombocythemia, PMF, and adult T-cell leukemias. The company also develops Ropeg + anti PD-1; PEG-IL-2 (P11838); PEG-Cytokines; PD-1-IL-2v; ADC; ADCS; NY-ESO-1 TCR-T; and Novel TCR-T for the treatment of solid tumor and immunology. PharmaEssentia Corporation was founded in 1990 and is headquartered in Taipei, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "6446.TW"
+    },
+    "2423": {
+      "name": "KE HOLDINGS INC",
+      "sector": "Real Estate",
+      "location": "China",
+      "description": "KE Holdings Inc., through its subsidiaries, engages in operating an integrated online and offline platform for housing transactions and services in the People's Republic of China. The company operates through five segments: Existing Home Transaction Services, New Home Transaction Services, Home Renovation and Furnishing, Home rental services, and Emerging and Other Services. It operates Beike, an integrated online and offline platform for housing transactions and services; Lianjia, a real estate brokerage brand; Agent Cooperation Network, an operating system that fosters reciprocity and bonding among various service providers. The company also owns the Deyou brand for connected brokerage stores; and other brands. In addition, it offers rental property management and operation services; and contract, secure payment, escrow, and other services. KE Holdings Inc. was founded in 2001 and is headquartered in Beijing, the People's Republic of China.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "KE8A.F"
+    },
+    "2880": {
+      "name": "HUA NAN FINANCIAL HOLDINGS LTD",
+      "sector": "Financials",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "ABG": {
+      "name": "ABSA GROUP LTD",
+      "sector": "Financials",
+      "location": "Africa",
+      "description": "Absa Group Limited, together with its subsidiaries, provides retail, business, corporate, investment banking, insurance, financial, and wealth management products and services in South Africa and internationally. The company offers life and non-life insurance products; residential property-related finance solutions; mortgages; vehicle and asset finance products and services; cash, debit, credit and prepaid cards; personal loans; corporate, relationship, and transactional banking services; mobile payments; and savings and investment products and services. It also provides insurance and financial advisory, stockbroking and portfolio management, and trust administrative services. In addition, the company offers trade and working capital, cash management, payment, and liquidity products and solutions; and investment banking, private equity and infrastructure investment, and commercial property financing services. Further, it provides broker-dealer trading in debt and equity securities; and solicitation, syndication, selling, and arranging of equity and debt products, as well as financial, leasing, and management services. The company was formerly known as Barclays Africa Group Limited and changed its name to Absa Group Limited in May 2018. Absa Group Limited was incorporated in 1986 and is based in Johannesburg, South Africa.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "AU6.F"
+    },
+    "267260": {
+      "name": "HD HYUNDAI ELECTRIC LTD",
+      "sector": "Industrials",
+      "location": "Korea",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "1216": {
+      "name": "UNI-PRESIDENT ENTERPRISES CORP",
+      "sector": "Consumer Staples",
+      "location": "Taiwan",
+      "description": "Uni-President Enterprises Corp. engages in the manufacture and sale of beverages and instant noodles in Taiwan, China, and Southeast Asia. It operates through Beverages, Food, and Others segments. The company offers animal feeds, wheat flour, and aquatic products; dairy, tea, coffee, water, and general beverages; edible oils, snack noodles, and cooking noodles; sauce and seasoning, meat, ice cream, and frozen prepared foods. It also provides trade marketing, developing, and managing distribution channel, as well as transportation, warehousing, and distribution services. The company was formerly known as President Enterprises Corp. Uni-President Enterprises Corp. was incorporated in 1967 and is headquartered in Tainan City, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "1216.TW"
+    },
+    "PTT.R": {
+      "name": "PTT NON-VOTING DR PCL",
+      "sector": "Energy",
+      "location": "Asia",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "033780": {
+      "name": "KT&G CORP",
+      "sector": "Consumer Staples",
+      "location": "Korea",
+      "description": "KT&G Corporation, together with its subsidiaries, engages in the production, distribution, and sale of tobacco products in South Korea, Europe, and internationally. It provides reconstituent tobacco sheets, red ginseng, red ginseng products, other health foods, food and beverage products, health functional food products, and cosmetic and related products. The company also offers leaf tobacco cultivation support services; and develops, manufactures, and distributes drugs, bio-pharmaceuticals, over-the-counter medicines, and medical supplies and equipment. In addition, it engages in trading, real estate, leasing, and housing businesses. Further, the company engages in hotel development and management activities. The company was formerly known as Korea Tobacco and Ginseng Corporation and changed its name to KT&G Corporation in December 2002. KT&G Corporation was founded in 1987 and is headquartered in Daejeon, South Korea.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "KTOA.F"
+    },
+    "3443": {
+      "name": "GLOBAL UNICHIP CORP",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "Global Unichip Corp. engages in the research and development, production, testing, and sale of embedded memory and logic components, analog components, cell libraries, and EDA tools for various IC applications. It offers ASIC and wafer products, as well as non-recurring engineering services. The company also provides product design, technical support, and consulting services. In addition, it offers SoC design services, such as technology design, design methodology, low power solution, and testability design services; SoC manufacturing services, including packaging, testing and product engineering, and quality and reliability, as well as supply chain management services; and IP portfolio comprising high bandwidth memory IPs, multi-die interLink IPs, mixed-signal front-end IPs, and embedded memory IPs. The company was formerly known as Chuangyi Electronics Corporation and changed its name to Global Unichip Corp. in October 1998. The company was incorporated in 1998 and is headquartered in Hsinchu City, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "3443.TW"
+    },
+    "373220": {
+      "name": "LG ENERGY SOLUTION LTD",
+      "sector": "Industrials",
+      "location": "Korea",
+      "description": "LG Energy Solution, Ltd. provides energy solutions worldwide. The company offers automotive batteries, which include pouch-type battery cells, modules/packs, and battery management system products for use in electric vehicle batteries; mobility and IT batteries for various applications in IT devices, such as smartphones and laptops, as well as light electric vehicles, electric bicycles, power tools, and wireless earphones; and energy storage systems that are used in power grids, UPS, and commercial and residential applications. It operates in South Korea, China, and the United States. The company also owns lithium ores. LG Energy Solution, Ltd. was founded in 2020 and is headquartered in Seoul, South Korea. LG Energy Solution, Ltd. is a subsidiary of LG Chem, Ltd.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "373220.KS"
+    },
+    "009540": {
+      "name": "HD KOREA SHIPBUILDING & OFFSHORE E",
+      "sector": "Industrials",
+      "location": "Korea",
+      "description": "HD Korea Shipbuilding & Offshore Engineering Co., Ltd. engages in shipbuilding and offshore engineering business in South Korea. The company offers ship types, including tankers, container ships, petrochemical carriers, LNG carriers, LNG-FSRUs, LPG carriers, LEG carriers, car carriers, Ro-Pax, Ro-Ro, LNG bunkering carriers, and LCO2 ships; and offshore plant business includes the manufacturing and installation of offshore structures, floating crude oil production facilities, power generation facilities, and other individual equipment units. It also specializes in building various types of special-purpose ships, such as destroyers, frigates, corvettes, logistics support ships, amphibious, minelaying, marine intelligence, surface, rescue, and training ships, support vessels, high-speed boats, and patrol/rescue ships; and engine and machinery division, the company provides heavy and medium engines, propellers, marine axle meters, selective catalytic reduction systems, and methanation catalytic systems. In addition, it develops and supplies photovoltaic modules and systems, solid oxide fuel cells for onshore power generation and marine applications, and solid oxide electrolyzers; gas and green system offerings include Methanol LFSS, Ammonia LFSS, LPG CHS, Re-Liquefaction Unit, Re-Gasifier, and Hi-ALS; and shipbuilding also provides green ship propulsion solutions, including four-stroke marine engines, as well as electric power systems such as batteries and fuel cells to drive propulsion motors without the use of traditional power generation engines. Further, it provides other offerings including equipment such as propellers, shafts, SCR systems, ballast water treatment systems, engine power plants, industrial boilers, solar modules and systems, ITER, industrial cranes, and comprehensive marine system solutions. The company was formerly known as Korea Shipbuilding & Offshore Engineering Co., Ltd. The company was founded in 1972 and is based in Seongnam-si, South Korea.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "009540.KS"
+    },
+    "ADANIPORTS": {
+      "name": "ADANI PORTS AND SPECIAL ECONOMIC Z",
+      "sector": "Industrials",
+      "location": "India",
+      "description": "Adani Ports and Special Economic Zone Limited, together with its subsidiaries, develops, operates, and maintains port infrastructure in India and internationally. The company is involved in the operation of ports and terminals, including bulk and break bulk, container, liquid, dry bulk, general, LPG/LNG, and crude cargo; terminal and ports related infrastructure development activities; and development of infrastructure at contiguous Special Economic Zone at Mundra. It also offers logistic services, which include logistic parks, container rail and bulk cargo logistic solutions, and warehousing, as well as auto, road, and agri logistic services. In addition, the company operates a fleet of dredging and reclamation service equipment comprising cutter suction, trailing suction hopper, water injection, grab, and specialized dredgers; split hopper, flat top, and jack up barges; and multi utility craft, survey vessels, floating crane, drag flow unit, and floating booster, as well as dozers, excavators, loaders, and other equipment. Further, it provides non-scheduled passenger airline services; hospital and related services; and marine services, such as pilotage, laying, mooring of vessels at berth and mid-stream, and maintenance of buoys. Additionally, the company engages in the development, construction, operation, and maintenance of railway corridors; land development activities; integrated textile park and container freight station businesses; develops inland container depots; owns and operates harbour tugs, barges, other port crafts, ocean towage and offshore support vessels; warehousing and storage facilities, hospital, and other related services; and provision of cargo storage-cum logistics services. Adani Ports and Special Economic Zone Limited was incorporated in 1998 and is headquartered in Ahmedabad, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00",
+      "updated_at": "2026-12-04T23:09:22+00:00",
+      "yahoo_symbol": "ADANIPORTS.NS"
+    },
+    "4958": {
+      "name": "ZHEN DING TECHNOLOGY HOLDING LTD",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:09:22+00:00"
     }
   }
 }
