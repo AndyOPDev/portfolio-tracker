@@ -16,12 +16,28 @@ OUTPUT_FILE = ROOT_DIR / "data" / "company_info.json"
 EXCLUDED_TICKERS = {"BTC", "USD", "--"}
 DEFAULT_LIMIT = 100
 DEFAULT_DELAY_SECONDS = 1.0
-DEFAULT_RETRY_DAYS = 30
+DEFAULT_RETRY_DAYS = 7
 YAHOO_TICKER_MAP = {
     "SMSN": "005930.KS",
     "HYNIX": "000660.KS",
     "TENCENT": "0700.HK",
     "ALIBABA": "9988.HK",
+}
+TICKER_LOOKUP_LOCATIONS = {
+    "united states",
+    "united states of america",
+    "us",
+    "usa",
+    "europe",
+    "united kingdom",
+    "uk",
+    "netherlands",
+    "spain",
+    "poland",
+    "czech republic",
+    "greece",
+    "hungary",
+    "turkey",
 }
 NAME_MATCH_THRESHOLD = 0.55
 LOGGER = logging.getLogger("company_descriptions")
@@ -65,20 +81,7 @@ def get_company_description(yfinance, ticker: str) -> str:
     return " ".join(str(description).split())
 
 
-def fetch_business_description(ticker: str, company_name: str) -> tuple[str, str]:
-    yfinance = importlib.import_module("yfinance")
-    yahoo_tickers = [YAHOO_TICKER_MAP[ticker]] if ticker in YAHOO_TICKER_MAP else []
-    if ticker not in yahoo_tickers:
-        yahoo_tickers.append(ticker)
-
-    for yahoo_ticker in yahoo_tickers:
-        try:
-            description = get_company_description(yfinance, yahoo_ticker)
-            if description:
-                return description, yahoo_ticker
-        except Exception as error:
-            LOGGER.info("Direct lookup failed for %s: %s", yahoo_ticker, error)
-
+def search_description_by_name(yfinance, ticker: str, company_name: str) -> tuple[str, str]:
     try:
         search = yfinance.Search(
             company_name,
@@ -116,6 +119,31 @@ def fetch_business_description(ticker: str, company_name: str) -> tuple[str, str
     return "", ""
 
 
+def fetch_business_description(
+    ticker: str,
+    company_name: str,
+    location: str = "",
+) -> tuple[str, str]:
+    yfinance = importlib.import_module("yfinance")
+    normalized_location = normalize_company_name(location)
+    if normalized_location not in TICKER_LOOKUP_LOCATIONS:
+        return search_description_by_name(yfinance, ticker, company_name)
+
+    yahoo_tickers = [YAHOO_TICKER_MAP[ticker]] if ticker in YAHOO_TICKER_MAP else []
+    if ticker not in yahoo_tickers:
+        yahoo_tickers.append(ticker)
+
+    for yahoo_ticker in yahoo_tickers:
+        try:
+            description = get_company_description(yfinance, yahoo_ticker)
+            if description:
+                return description, yahoo_ticker
+        except Exception as error:
+            LOGGER.info("Direct lookup failed for %s: %s", yahoo_ticker, error)
+
+    return search_description_by_name(yfinance, ticker, company_name)
+
+
 def load_json(path: Path, default: dict) -> dict:
     if not path.exists():
         return default
@@ -138,7 +166,7 @@ def update_company_descriptions(
     limit: int = DEFAULT_LIMIT,
     delay_seconds: float = DEFAULT_DELAY_SECONDS,
     retry_days: int = DEFAULT_RETRY_DAYS,
-    description_fetcher: Callable[[str, str], tuple[str, str]] = fetch_business_description,
+    description_fetcher: Callable[[str, str, str], tuple[str, str]] = fetch_business_description,
     now: datetime | None = None,
 ) -> dict[str, int]:
     current_time = now or utc_now()
@@ -192,6 +220,7 @@ def update_company_descriptions(
             description, yahoo_ticker = description_fetcher(
                 ticker,
                 str(company.get("name") or cached.get("name") or ticker),
+                str(company.get("location") or cached.get("location") or ""),
             )
             description = description.strip()
         except Exception as error:

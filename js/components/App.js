@@ -1,5 +1,5 @@
 // App.js
-import { PRICES_URL, MOVEMENTS_URL, UNDERLYING_URL, COMPANY_INFO_URL, WORKER_URL, COLORS } from '../config.js';
+import { PRICES_URL, MOVEMENTS_URL, UNDERLYING_URL, COMPANY_INFO_URL, WORKER_URL, COLORS, COMPANY_TICKER_ALIASES } from '../config.js';
 import { getDisplayName, fmt, pct, formatNumber } from '../utils.js';
 import { calcPositions } from '../calculations.js';
 import { MetricCards } from './MetricCards.js';
@@ -202,11 +202,13 @@ export function App() {
 
   // Si hay un activo seleccionado, mostrar el detalle
   if (selectedCompany) {
+    const companyTicker = selectedCompany.ticker?.toUpperCase();
+    const companyInfoTicker = COMPANY_TICKER_ALIASES[companyTicker] || companyTicker;
     return h("div", { style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
       h(CompanyDetail, {
         company: {
           ...selectedCompany,
-          description: companyInfo[selectedCompany.ticker?.toUpperCase()]?.description || ""
+          description: companyInfo[companyInfoTicker]?.description || ""
         },
         onBack: () => setSelectedCompany(null),
         cardStyle

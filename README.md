@@ -159,7 +159,7 @@ underlying.json:
 
 ## Company Descriptions
 
-Company descriptions are fetched from Yahoo Finance with `yfinance` and cached in `data/company_info.json` for the frontend. The weekly workflow prioritizes the largest portfolio exposures and retries missing descriptions after 30 days. Existing descriptions are kept and never fetched again. Known Emerging Markets aliases are mapped to their Yahoo Finance exchange symbols; if a ticker has no description, the script can search Yahoo Finance by company name and only accept a close name match. The resolved Yahoo symbol is stored with the description for auditing. Bitcoin and cash are excluded.
+Company descriptions are fetched from Yahoo Finance with `yfinance` and cached in `data/company_info.json` for the frontend. The weekly workflow prioritizes portfolio exposures and retries missing descriptions after 7 days. Existing descriptions are kept and never fetched again. Stocks outside the United States and Europe are searched by company name first; US and European stocks are looked up by ticker first, with name search as a fallback. Search results are accepted only when the company name is a close match. Emerging Markets ticker aliases are mapped to the cached company entry in the UI. The resolved Yahoo symbol is stored with the description for auditing. Bitcoin and cash are excluded.
 
 Run the updater manually with:
 

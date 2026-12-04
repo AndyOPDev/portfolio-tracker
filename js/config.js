@@ -175,3 +175,13 @@ export const TICKER_NAMES = {
 export const TICKER_MAP = {
   "IE00BYWYCC39": "EMRG"
 };
+
+export const COMPANY_TICKER_ALIASES = {
+  "2330": "TSM",
+  "005930": "SMSN",
+  "005935": "SMSN",
+  "000660": "HYNIX",
+  "SKHY": "HYNIX",
+  "700": "TENCENT",
+  "9988": "ALIBABA"
+};
