@@ -179,6 +179,9 @@ def update_company_descriptions(
         ticker = str(company.get("ticker") or "").strip().upper()
         if not ticker or ticker in EXCLUDED_TICKERS:
             continue
+        sector = normalize_company_name(str(company.get("sector") or ""))
+        if sector == "cash":
+            continue
         current_companies[ticker] = company
 
     due_companies = []
