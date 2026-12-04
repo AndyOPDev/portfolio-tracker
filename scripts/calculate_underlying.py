@@ -10,8 +10,13 @@ TICKER_NORMALIZATION = {
     "2330": "TSM",
     "005930": "SMSN",
     "000660": "HYNIX",
+    "SKHY": "HYNIX",
     "700": "TENCENT",
     "9988": "ALIBABA"
+}
+
+TICKER_REGION = {
+    "HYNIX": "Korea"
 }
 
 ETF_NORMALIZATION = {
@@ -201,7 +206,10 @@ def calculate_underlying():
                 "name": row.get("name", ticker),
                 "value": 0,
                 "sector": SECTOR_MAP.get(row.get("sector", "Unknown"), "Unknown"),
-                "location": REGION_MAP.get(row.get("location", "Unknown"), "Other")
+                "location": TICKER_REGION.get(
+                    ticker,
+                    REGION_MAP.get(row.get("location", "Unknown"), "Other")
+                )
             }
         underlying[ticker]["value"] += value
 

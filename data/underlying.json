@@ -58,7 +58,7 @@
     },
     {
       "ticker": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Co L",
+      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
       "value": 1150.65,
       "pct": 3.65,
       "sector": "Information Technology",
@@ -79,6 +79,14 @@
       "pct": 2.11,
       "sector": "Consumer Discretionary",
       "location": "United States"
+    },
+    {
+      "ticker": "HYNIX",
+      "name": "SK HYNIX INC",
+      "value": 654.49,
+      "pct": 2.08,
+      "sector": "Information Technology",
+      "location": "Korea"
     },
     {
       "ticker": "WMT",
@@ -142,14 +150,6 @@
       "value": 493.53,
       "pct": 1.57,
       "sector": "Consumer Staples",
-      "location": "United States"
-    },
-    {
-      "ticker": "SKHY",
-      "name": "Sk Hynix Inc",
-      "value": 470.62,
-      "pct": 1.49,
-      "sector": "Information Technology",
       "location": "United States"
     },
     {
@@ -287,14 +287,6 @@
       "pct": 0.62,
       "sector": "Consumer Staples",
       "location": "United States"
-    },
-    {
-      "ticker": "HYNIX",
-      "name": "SK HYNIX INC",
-      "value": 183.87,
-      "pct": 0.58,
-      "sector": "Information Technology",
-      "location": "Korea"
     },
     {
       "ticker": "TMUS",
@@ -546,7 +538,7 @@
     },
     {
       "ticker": "PDD",
-      "name": "PDD HOLDINGS ADS",
+      "name": "PDD HOLDINGS ADS INC",
       "value": 70.88,
       "pct": 0.22,
       "sector": "Consumer Discretionary",
@@ -8698,5 +8690,5 @@
     }
   ],
   "total_value": 31509.25,
-  "updated": "2026-12-04T21:06:09.610132"
+  "updated": "2026-12-04T23:52:16.772082"
 }

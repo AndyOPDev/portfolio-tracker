@@ -40,6 +40,7 @@ def clean_ticker(raw_ticker):
 # Región simplificada
 REGION_MAP = {
     "TSM": "Taiwan",
+    "SKHY": "Korea",
 
     "ASML": "Europe",
     "ASM": "Europe",
