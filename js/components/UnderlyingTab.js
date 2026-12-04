@@ -18,7 +18,7 @@ const abbreviateCountry = (country, isMobile) => {
 
 const { createElement: h, useState, useEffect, useCallback } = React;
 
-export function UnderlyingTab({ cardStyle, emptyCard }) {
+export function UnderlyingTab({ cardStyle, emptyCard, onSelectCompany, onSelectAsset, bitcoinAsset }) {
   const [underlying, setUnderlying] = useState([]);
   const [loading, setLoading] = useState(true);
   const [totalValue, setTotalValue] = useState(0);
@@ -276,6 +276,19 @@ export function UnderlyingTab({ cardStyle, emptyCard }) {
         const truncatedName = truncate(toTitleCase(item.name), isMobile ? 30 : 50);
         const truncatedSector = isMobile ? truncate(sector, 35) : sector;
         const truncatedLocation = isMobile ? truncate(location, 15) : location;
+        const openCompany = () => {
+          if (item.ticker === "BTC" && bitcoinAsset && onSelectAsset) {
+            onSelectAsset(bitcoinAsset);
+            return;
+          }
+          if (onSelectCompany) onSelectCompany(item);
+        };
+        const handleCompanyKeyDown = (event) => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            openCompany();
+          }
+        };
         
         // Desktop layout
         if (!isMobile) {
@@ -286,8 +299,13 @@ export function UnderlyingTab({ cardStyle, emptyCard }) {
               alignItems: "center",
               padding: "10px 0",
               borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none",
-              transition: "background 0.15s ease"
-            } 
+              transition: "background 0.15s ease",
+              cursor: onSelectCompany ? "pointer" : "default"
+            },
+            role: onSelectCompany ? "button" : undefined,
+            tabIndex: onSelectCompany ? 0 : undefined,
+            onClick: openCompany,
+            onKeyDown: handleCompanyKeyDown
           },
             h("div", { style: { flex: 2.5, display: "flex", alignItems: "center", gap: 10, minWidth: 0 } },
               h("div", { style: { width: 32, height: 32, borderRadius: 8, background: tickerColor + "22", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 } },
@@ -323,8 +341,13 @@ export function UnderlyingTab({ cardStyle, emptyCard }) {
           key: item.ticker, 
           style: { 
             padding: "14px 0",
-            borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none"
-          } 
+            borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none",
+            cursor: onSelectCompany ? "pointer" : "default"
+          },
+          role: onSelectCompany ? "button" : undefined,
+          tabIndex: onSelectCompany ? 0 : undefined,
+          onClick: openCompany,
+          onKeyDown: handleCompanyKeyDown
         },
           h("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "flex-start" } },
             h("div", { style: { display: "flex", alignItems: "flex-start", gap: 12, flex: 1, minWidth: 0 } },

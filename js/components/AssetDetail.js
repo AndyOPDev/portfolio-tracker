@@ -11,7 +11,7 @@ const truncate = (text, maxLength) => {
   return text.slice(0, maxLength - 3) + "...";
 };
 
-export function AssetDetail({ asset, onBack, cardStyle }) {
+export function AssetDetail({ asset, onBack, onSelectCompany, totalPortfolioValue, cardStyle }) {
   const [holdings, setHoldings] = useState([]);
   const [loading, setLoading] = useState(true);
   const [showAll, setShowAll] = useState(false);
@@ -80,6 +80,7 @@ export function AssetDetail({ asset, onBack, cardStyle }) {
         const headers = lines[0].split(',');
         
         // Identificar columnas
+        const tickerIdx = headers.findIndex(h => h.toLowerCase().includes('ticker'));
         const nameIdx = headers.findIndex(h => h.includes('name') || h.includes('Name'));
         const sectorIdx = headers.findIndex(h => h.includes('sector') || h.includes('Sector'));
         const locationIdx = headers.findIndex(h => h.includes('location') || h.includes('Location') || h.includes('country'));
@@ -91,6 +92,7 @@ export function AssetDetail({ asset, onBack, cardStyle }) {
           if (values.length < 2) continue;
           
           data.push({
+            ticker: tickerIdx !== -1 ? values[tickerIdx]?.replace(/"/g, '') : '',
             name: nameIdx !== -1 ? values[nameIdx]?.replace(/"/g, '') : '',
             sector: sectorIdx !== -1 ? values[sectorIdx]?.replace(/"/g, '') : '—',
             location: locationIdx !== -1 ? values[locationIdx]?.replace(/"/g, '') : '—',
@@ -176,6 +178,20 @@ export function AssetDetail({ asset, onBack, cardStyle }) {
   const displayedData = getSortedData();
   const totalHoldings = holdings.length;
   const hiddenCount = totalHoldings - 100;
+  const openCompany = (item) => {
+    if (!onSelectCompany) return;
+    const portfolioExposure = (asset.currentValue || 0) * item.weight / 100;
+    onSelectCompany({
+      ticker: item.ticker,
+      name: item.name || item.ticker,
+      sector: item.sector,
+      location: item.location,
+      etfTicker: asset.ticker,
+      weight: item.weight,
+      value: portfolioExposure,
+      pct: totalPortfolioValue > 0 ? portfolioExposure / totalPortfolioValue * 100 : 0
+    });
+  };
   
   // Formatear fecha
   const formattedDate = csvDate ? csvDate.toLocaleDateString('es-ES', { day: '2-digit', month: '2-digit', year: 'numeric' }) : null;
@@ -292,7 +308,7 @@ export function AssetDetail({ asset, onBack, cardStyle }) {
         
         // Desktop layout
         if (!isMobile) {
-          return h("div", { key: i, style: { display: "flex", alignItems: "center", padding: "10px 0", borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none" } },
+          return h("div", { key: item.ticker || i, role: onSelectCompany ? "button" : undefined, tabIndex: onSelectCompany ? 0 : undefined, onClick: () => openCompany(item), onKeyDown: (event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openCompany(item); } }, style: { display: "flex", alignItems: "center", padding: "10px 0", borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none", cursor: onSelectCompany ? "pointer" : "default" } },
             h("div", { style: { flex: 2.5, minWidth: 0 } },
               h("div", { style: { fontSize: 13, fontWeight: 500, color: "#fff", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", title: item.name } }, truncatedName)
             ),
@@ -309,7 +325,7 @@ export function AssetDetail({ asset, onBack, cardStyle }) {
         }
         
         // Mobile layout - todo en línea con ancho fijo para location
-        return h("div", { key: i, style: { padding: "12px 0", borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none" } },
+        return h("div", { key: item.ticker || i, role: onSelectCompany ? "button" : undefined, tabIndex: onSelectCompany ? 0 : undefined, onClick: () => openCompany(item), onKeyDown: (event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openCompany(item); } }, style: { padding: "12px 0", borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none", cursor: onSelectCompany ? "pointer" : "default" } },
           h("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 4 } },
             h("div", { style: { fontSize: 14, fontWeight: 600, color: "#fff", flex: 1, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", title: item.name } }, truncatedName),
             h("div", { style: { fontSize: 13, fontWeight: 500, color: "#fff", marginLeft: 8, flexShrink: 0 } }, `${item.weight.toFixed(2)}%`)

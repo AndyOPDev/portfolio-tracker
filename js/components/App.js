@@ -7,6 +7,7 @@ import { DashboardTab } from './DashboardTab.js';
 import { DistributionTab } from './DistributionTab.js';
 import { UnderlyingTab } from './UnderlyingTab.js';
 import { AssetDetail } from './AssetDetail.js';
+import { CompanyDetail } from './CompanyDetail.js';
 import { getTickerColor } from '../config.js';
 
 const { createElement: h, useState, useEffect, useCallback } = React;
@@ -22,6 +23,7 @@ export function App() {
   
   // Estado para navegación a detalles del activo
   const [selectedAsset, setSelectedAsset] = useState(null);
+  const [selectedCompany, setSelectedCompany] = useState(null);
   
   // Precios en vivo
   const [livePrices, setLivePrices] = useState({});
@@ -183,9 +185,15 @@ export function App() {
   const segBtn = (active) => ({ flex: 1, padding: "8px 4px", border: "none", borderRadius: 10, fontSize: 13, fontWeight: active ? 600 : 400, background: active ? "#2C2C2E" : "transparent", color: active ? "#fff" : "#636366", boxShadow: active ? "0 1px 4px rgba(0,0,0,0.5)" : "none", transition: "all 0.2s ease-in-out", cursor: "pointer" });
 
   // Si hay un activo seleccionado, mostrar el detalle
+  if (selectedCompany) {
+    return h("div", { style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
+      h(CompanyDetail, { company: selectedCompany, onBack: () => setSelectedCompany(null), cardStyle })
+    );
+  }
+
   if (selectedAsset) {
     return h("div", { style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
-      h(AssetDetail, { asset: selectedAsset, onBack: () => setSelectedAsset(null), cardStyle })
+      h(AssetDetail, { asset: selectedAsset, onBack: () => setSelectedAsset(null), onSelectCompany: setSelectedCompany, totalPortfolioValue: totalValue, cardStyle })
     );
   }
 
@@ -206,7 +214,7 @@ export function App() {
     h("div", { style: { padding: "0 16px" } },
       tab === "Dashboard" && h(DashboardTab, { enriched, cardStyle, rowStyle, emptyCard, onSelectAsset: setSelectedAsset }),
       tab === "Distribution" && h(DistributionTab, { enriched, totalValue, cardFlatStyle, emptyCard, underlying }),
-      tab === "Underlying" && h(UnderlyingTab, { cardStyle, emptyCard })
+      tab === "Underlying" && h(UnderlyingTab, { cardStyle, emptyCard, onSelectCompany: setSelectedCompany, onSelectAsset: setSelectedAsset, bitcoinAsset: enriched.find(p => p.ticker === "BTC") })
     )
   );
 }
