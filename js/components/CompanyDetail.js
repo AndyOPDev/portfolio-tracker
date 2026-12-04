@@ -34,7 +34,13 @@ export function CompanyDetail({ company, onBack, cardStyle }) {
     h("div", { style: { background: "#1C1C1E", borderRadius: 12, padding: 16, marginBottom: 12 } },
       h("div", { style: { fontSize: 14, fontWeight: 600, color: "#fff", marginBottom: 4 } }, "Company information"),
       detailRow("Sector", company.sector || "—"),
-      detailRow("Country / region", company.location || "—", company.value == null && company.weight == null)
+      detailRow("Country / region", company.location || "—", company.value == null && company.weight == null),
+      h("div", { style: { borderTop: "1px solid #2C2C2E", marginTop: 4, paddingTop: 14 } },
+        h("div", { style: { fontSize: 12, fontWeight: 600, color: "#8e8e93", marginBottom: 8 } }, "Business description"),
+        h("p", { style: { fontSize: 14, lineHeight: 1.65, color: "#d1d1d6", whiteSpace: "pre-line" } },
+          company.description || "No description available yet. Descriptions are added during the weekly data update."
+        )
+      )
     ),
 
     (company.value != null || company.weight != null) && h("div", { style: { background: "#1C1C1E", borderRadius: 12, padding: 16 } },

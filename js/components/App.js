@@ -1,5 +1,5 @@
 // App.js
-import { PRICES_URL, MOVEMENTS_URL, UNDERLYING_URL, WORKER_URL, COLORS } from '../config.js';
+import { PRICES_URL, MOVEMENTS_URL, UNDERLYING_URL, COMPANY_INFO_URL, WORKER_URL, COLORS } from '../config.js';
 import { getDisplayName, fmt, pct, formatNumber } from '../utils.js';
 import { calcPositions } from '../calculations.js';
 import { MetricCards } from './MetricCards.js';
@@ -17,6 +17,7 @@ export function App() {
   const [prices, setPrices] = useState({});
   const [positions, setPositions] = useState([]);
   const [underlying, setUnderlying] = useState([]);
+  const [companyInfo, setCompanyInfo] = useState({});
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [lastGitHubUpdate, setLastGitHubUpdate] = useState(null);
@@ -139,6 +140,21 @@ export function App() {
     fetchLivePrices();
   }, []);
 
+  useEffect(() => {
+    let cancelled = false;
+    fetch(`${COMPANY_INFO_URL}?t=${Date.now()}`)
+      .then(response => {
+        if (!response.ok) throw new Error(`Company info HTTP ${response.status}`);
+        return response.json();
+      })
+      .then(data => {
+        if (!cancelled) setCompanyInfo(data.companies || {});
+      })
+      .catch(error => console.warn("Could not load company descriptions:", error));
+
+    return () => { cancelled = true; };
+  }, []);
+
   // Enriquecer posiciones con precio (prioridad: live > static)
   const enriched = positions.map(p => {
     const livePrice = livePrices[p.ticker];
@@ -187,7 +203,14 @@ export function App() {
   // Si hay un activo seleccionado, mostrar el detalle
   if (selectedCompany) {
     return h("div", { style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
-      h(CompanyDetail, { company: selectedCompany, onBack: () => setSelectedCompany(null), cardStyle })
+      h(CompanyDetail, {
+        company: {
+          ...selectedCompany,
+          description: companyInfo[selectedCompany.ticker?.toUpperCase()]?.description || ""
+        },
+        onBack: () => setSelectedCompany(null),
+        cardStyle
+      })
     );
   }
 

@@ -13,6 +13,10 @@ export const UNDERLYING_URL = isLocal
   ? '/data/underlying.json'
   : 'https://raw.githubusercontent.com/AndyOPDev/portfolio-tracker/main/data/underlying.json';
 
+export const COMPANY_INFO_URL = isLocal
+  ? '/data/company_info.json'
+  : 'https://raw.githubusercontent.com/AndyOPDev/portfolio-tracker/main/data/company_info.json';
+
 export const WORKER_URL = "https://portfolio-prices.andyhernandez1990.workers.dev";
 
 // Colores genéricos (fallback)

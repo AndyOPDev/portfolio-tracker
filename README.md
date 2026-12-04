@@ -155,6 +155,19 @@ underlying.json:
 
 - refresh_prices.yml: Every 30 minutes, updates prices.json (ETFs)
 - daily_refresh.yml: Daily at 3:00 AM, updates movements.json, underlying.json, and ETF holdings
+- update_company_info.yml: Weekly, adds or refreshes up to 100 company descriptions
+
+## Company Descriptions
+
+Company descriptions are fetched from Yahoo Finance with `yfinance` and cached in `data/company_info.json` for the frontend. The weekly workflow prioritizes the largest portfolio exposures, retries missing descriptions after 30 days, and refreshes saved descriptions after 90 days. Bitcoin and cash are excluded.
+
+Run the updater manually with:
+
+```bash
+python scripts/fetch_company_descriptions.py --limit 100
+```
+
+Use `--limit 0` to process every due ticker in one run. The workflow processes 100 per week to reduce the chance of Yahoo Finance rate limits; an initial backlog of about 1,085 companies will therefore take multiple weekly runs.
 
 ## Cloudflare Worker
 
