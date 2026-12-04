@@ -23,7 +23,7 @@ jobs:
       - name: Install yfinance
         run: pip install yfinance
 
-      - name: Fetch missing and stale descriptions
+      - name: Fetch missing descriptions
         run: python scripts/fetch_company_descriptions.py --limit 100 --delay 1
 
       - name: Commit and push
