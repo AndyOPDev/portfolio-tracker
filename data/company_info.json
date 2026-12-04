@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:03:05+00:00",
+  "updated_at": "2026-12-04T22:21:29+00:00",
   "companies": {
     "AAPL": {
       "name": "APPLE",
@@ -895,6 +895,928 @@
       "source": "Yahoo Finance",
       "checked_at": "2026-12-04T22:03:05+00:00",
       "updated_at": "2026-12-04T22:03:05+00:00"
+    },
+    "939": {
+      "name": "CHINA CONSTRUCTION BANK CORP H",
+      "sector": "Financials",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "DXCM": {
+      "name": "DEXCOM INC",
+      "sector": "Health Care",
+      "location": "United States",
+      "description": "DexCom, Inc., a medical device company, focuses on the design, development, and commercialization of continuous glucose monitoring (CGM) systems for the management of diabetes and metabolic health in the United States and internationally. The company offers Dexcom G7 and G7 15 Day, an integrated continuous glucose monitoring system; Dexcom G6, a CGM system; Dexcom ONE+ to replace fingerstick blood glucose testing for diabetes treatment decisions; Stelo, a biosensor designed for adults with prediabetes and Type 2 diabetes who do not use insulin; Dexcom Share, a remote monitoring system; and Dexcom Follow application. It markets its products directly to endocrinologists, physicians, and diabetes educators. The company was incorporated in 1999 and is headquartered in San Diego, California.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "DXCM"
+    },
+    "2308": {
+      "name": "DELTA ELECTRONICS INC",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "Delta Electronics, Inc., together with its subsidiaries, provides power and thermal management solutions in Mainland China, the United States, Taiwan, Thailand, and internationally. It operates through Power Electronics, Mobility, Automation, and Infrastructure segments. The company offers inductors, transformer components, networking products, EMI filters, solenoids, current sensing resistors, power modules, and stamping and over molding components; embedded power, adapters, industrial and medical power solutions, industrial battery charging, USB socket outlets, and hydrogen power and high voltage power solutions; and DC brushless and EC fans and blowers, automotive thermal and thermal management solutions, liquid cooling and climate thermal solutions, and indoor air quality products. It also provides EV power electronics, traction, and X-in-1 products. In addition, the company offers drive and power quality, motion, control, robot, and manufacturing equipment, as well as field devices, software, and industrial PCs; and building management and control, indoor air quality, LED lighting, smart surveillance, healthy lighting, and building solutions. Further, it provides telecom power systems, networking and rural electrification system, UPS and data center infrastructure, and power quality products; EV charging, energy storage systems, photovoltaic inverters, energy management, wind power converters, solid state transformers, medium voltage drives, high voltage power, automatic test equipment, and hydrogen energy and fuel cell solutions; and business and education multimedia and high-performance projectors, collaboration and signage solutions, and smart campus solutions, as well as DLP, LED, and LCD video walls. Additionally, it provides consulting services for building management and control solutions. Delta Electronics, Inc. was founded in 1971 and is headquartered in Taipei, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "2308.TW"
+    },
+    "STM": {
+      "name": "Stmicroelectronics Nv",
+      "sector": "Information Technology",
+      "location": "Europe",
+      "description": "STMicroelectronics N.V., together with its subsidiaries, designs, develops, manufactures, and sells semiconductor products in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. The company operates through Analog products, MEMS and Sensors Group (AM&S); Power and Discrete products (P&D); Embedded Processing (EMP); and RF Products (D&RF) segments. It offers industrial application-specific integrated circuits (ASICs) and application-specific standard products (ASSPs); power management solutions; custom analog ICs, wireless charging solutions; galvanic isolated gate and LED drivers; converters, transistors, intelligent power switches, clocks and timers, comparators, and current-sense amplifiers; micro-electro-mechanical systems (MEMS) sensors, including accelerometers, gyroscopes, magnetic sensors, pressure, temperature, presence detection, biosensors, machine learning, and edge AI processing smart sensors, as well as thermal and piezoelectric actuators; and optical sensing solutions. The company also provides silicon MOSFETs, SiC MOSFETs, IGBTs, thyristors, rectifiers, and power modules and bipolar transistors; microcontrollers, and automotive microcontrollers and secured; radio frequency (RF) communications and ASICs; car infotainment products; ultra-wide band and radar systems; and Connected Security Products; and automotive driver assistance systems. It serves automotive, industrial, personal electronics and communications equipment, and computers and peripherals markets. STMicroelectronics N.V. was incorporated in 1987 and is headquartered in Plan-les-Ouates, Switzerland.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "STM"
+    },
+    "2317": {
+      "name": "HON HAI PRECISION INDUSTRY LTD",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "MSTR": {
+      "name": "STRATEGY INC CLASS A",
+      "sector": "Information Technology",
+      "location": "United States",
+      "description": "Strategy Inc, together with its subsidiaries, operates as a bitcoin treasury company in the United States, Europe, the Middle East, Africa, and internationally. It offers investors varying degrees of economic exposure to Bitcoin by offering a range of securities, including equity and fixed income instruments. The company also provides AI-powered enterprise analytics software, including Strategy One, which provides non-technical users with the ability to directly access novel and actionable insights for decision-making. In addition, the company provides Strategy Mosaic, a universal intelligence layer that offers enterprises with consistent definitions and governance across data sources, regardless of where that data resides or which tools access it. The company was formerly known as MicroStrategy Incorporated and changed its name to Strategy Inc in August 2025. The company was incorporated in 1989 and is headquartered in Tysons Corner, Virginia.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "MSTR"
+    },
+    "CPRT": {
+      "name": "COPART INC",
+      "sector": "Industrials",
+      "location": "United States",
+      "description": "Copart, Inc. provides online auctions and vehicle remarketing services in the United States, the United Kingdom, Germany, Brazil, Canada, the United Arab Emirates, Spain, Finland, Oman, the Republic of Ireland, and Bahrain. The company provides a range of services to process and sell vehicles over the internet through its virtual bidding third generation internet auction-style sales technology. It offers services, such as online seller access; salvage estimation; estimating; end-of-life vehicle processing; transportation; vehicle inspection stations; on-demand reporting; title processing and express; loan payoff; flexible vehicle processing programs; buy it now and make an offer; sales process; and dealer services. In addition, the company provides IntelliSeller, an automated tool that leverages its vehicle and sales data to assist its sellers in making vital auction decisions; BluCar to sell vehicles of financial institutions, fleet, and rental car companies; CashForCars.com, CashForCars.ca, CashForCars.de, CashForCars.co.uk, and Cash-for-cars.ie; and national powersport auctions services, which include services through live and online auction platforms to dealers, financial institutions, and original equipment manufacturers. Further, it offers wholesale construction, agriculture, and fleet remarketing services through no-reserve online auctions under Purple Wave brand name; Copart Recycling services; and Copart 360, a technology that captures clear 360-degree views of interiors and exteriors of cars, trucks, and vans. The company sells the vehicles to licensed vehicle dismantlers, rebuilders, repair licenses, used vehicle dealers, and exporters, as well as to the public. Copart, Inc. was incorporated in 1982 and is headquartered in Dallas, Texas.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "CPRT"
+    },
+    "RKLB": {
+      "name": "ROCKET LAB CORP",
+      "sector": "Industrials",
+      "location": "United States",
+      "description": "Rocket Lab Corporation, a space company, provides launch services and space systems solutions in the United States, Canada, Japan, and internationally. The company operates through launch services and space systems segments. The company provides launch services, spacecraft design services, spacecraft components, spacecraft manufacturing, optical systems, and other spacecraft and on-orbit management solutions and constellation management services, as well as designs and manufactures small and medium-class rockets and develops flight and ground software. It also designs, manufactures, and sells Electron, an orbital small launch vehicle for small spacecraft launch services, as well as develops Neutron launch vehicles for large constellation deployments, interplanetary missions, and potentially for human spaceflight. In addition, the company designs and manufactures a range of components and subsystems for its launch vehicles and spacecraft. It serves commercial, aerospace prime contractors, and government customers. Rocket Lab Corporation was formerly known as Rocket Lab USA, Inc. and changed its name to Rocket Lab Corporation in August 2021. The company was founded in 2006 and is headquartered in Long Beach, California.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "RKLB"
+    },
+    "005935": {
+      "name": "SAMSUNG ELECTRONICS NON VOTING PRE",
+      "sector": "Information Technology",
+      "location": "Korea",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "HDFCBANK": {
+      "name": "HDFC BANK LTD",
+      "sector": "Financials",
+      "location": "India",
+      "description": "HDFC Bank Limited provides banking and financial products and services to individuals and businesses in India, Bahrain, Hong Kong, Singapore, and Dubai. The company operates through Treasury, Retail Banking, Wholesale Banking, Other Banking Business, Insurance Business, and Other segments. It offers savings, salary, current, rural, public provident fund, pension, and demat accounts; fixed and recurring deposits; and safe deposit lockers, as well as offshore accounts and deposits, and overdrafts against fixed deposits. The company also provides personal, home, car and pre owned car, marriage, two-wheeler, business, doctor, educational, gold, consumer, and rural loans; loans against properties, securities, mutual funds, and car; loans for professionals; government sponsored programs; and loans on credit card, as well as working capital, term loans, supply chain management, project finance, export finance, commercial vehicle / equipment finance, tractor finance, infrastructure, and agriculture finance. In addition, it offers credit, debit, prepaid, forex, and kisan gold cards; payment and collection, export, import, remittance, bank guarantee, letter of credit, trade, hedging, and merchant and cash management services; and insurance and investment products. Further, the company provides short term finance, bill discounting, structured finance, export credit, loan repayment, custodial, and documents collection services; online, mobile, and phone banking services; unified payment interface, immediate payment, national electronic funds transfer, and real time gross settlement services; channel financing, vendor financing, money market, derivatives, employee trusts, cash surplus corporates, tax payment, and bankers to rights/public issue services; and financial solutions for supply chain partners and agricultural customers. It operates branches and automated teller machines in various cities/towns. The company was incorporated in 1994 and is headquartered in Mumbai, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "HDFCBANK.NS"
+    },
+    "RELIANCE": {
+      "name": "RELIANCE INDUSTRIES LTD",
+      "sector": "Energy",
+      "location": "India",
+      "description": "Reliance Industries Limited engages in hydrocarbon exploration and production, petroleum refining and marketing, petrochemicals, advanced materials and composites, renewable, financial services, retail, and digital services worldwide. It operates through the Oil to Chemicals, Oil and Gas, Retail, Digital Services, and Others segments. The company is involved in refining and marketing products, including liquefied petroleum gas, propylene, naphtha, gasoline, jet/aviation turbine fuel, kerosine oil, diesel, sulfur, and petroleum coke. It also provides polymers comprising high-density and low-density polyethylene (PE), linear low-density PE, homopolymer, random and impact copolymer, and polyvinyl chloride; fiber intermediates that include purified terephthalic acid, and ethylene glycols and oxide; aromatics, such as paraxylene, ortho xylene, benzene, and linear alkyl benzene and paraffin; and textiles that consist of fabrics, apparel, and auto furnishings. In addition, the company offers elastomers, such as polybutadiene rubber, styrene butadiene rubber, and butyl rubber; fiber and yarn polyesters; and bioenergy solutions, including compressed biogas, and pellets and briquettes. Further, it engages in oil and gas exploration and production activities; operation of various stores comprising supermarkets, hypermarket, wholesale cash and carry, specialty, and online stores; operation of media and entertainment platforms, and Network18 and television channels; and publishing of magazines. Additionally, the company provides highway hospitality and fleet management services, as well as digital services, such as connectivity, fiber, mobile devices, apps, business, and other digital solutions. Reliance Industries Limited was founded in 1957 and is based in Mumbai, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "RELIANCE.NS"
+    },
+    "ICICIBANK": {
+      "name": "ICICI BANK LTD",
+      "sector": "Financials",
+      "location": "India",
+      "description": "ICICI Bank Limited, together with its subsidiaries, engages in the provision of various banking and financial services to corporate and retail customers in India and internationally. The company operates through Retail Banking, Wholesale Banking, Treasury, Other Banking, Life Insurance, General Insurance, and Others segments. The company offers asset management, securities brokerage, private equity, foreign exchange, agricultural and rural banking, equities underwriting, depositary share accounts, consumer durable goods financing, corporate salary and current account, savings and sovereign gold bonds, insurance policies, public offerings, investment, credit and protection, retail inward remittances, certificates of deposits, and payment and transaction banking products and services. It is also involved in the fee and commission-based activities; distribution of financial products; venture capital and real estate fund management business; treasury and rural banking operations; financial solutions; working capital financing; I-Process services, mutual funds, investment banking, and pension funds; and advisory activities. In addition, the company provides savings, salary, capital gains scheme, Hindu undivided family savings, real estate regulatory authority, government e-marketplace, current, trade, escrow, and foreign currency accounts. Further, it offers personal, home, car, education, gold, automobile, and commercial business loans, as well as loans against time deposits, securities, and property; and working capital loans, as well as credit, debit, prepaid, travel, forex, commercial, and corporate cards. Additionally, the company provides fixed income products; investment products; payments; general, accident, life, health, vehicle, and travel insurance products; cash management and merchant services; capital market and securities market services; and forex, derivatives, bullion, and bonds. The company was founded in 1955 and is headquartered in Mumbai, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "ICICIBANK.NS"
+    },
+    "AXON": {
+      "name": "AXON ENTERPRISE",
+      "sector": "Industrials",
+      "location": "United States",
+      "description": "Axon Enterprise, Inc. provides public safety technology solutions in the United States and internationally. The company operates in two segments, Software and Services, and Connected Devices. The Software and Services segment develops, manufactures, and sells cloud-based software-as-a-service solutions to capture, store, manage, share, and analyze video and other digital evidence. This segment also offers Axon Evidence, Draft One, Axon Records, Axon Standards, Axon Fusus, Axon Assistant, and others. The Connected Devices segment engages in the development, manufacture, and sale of integrated hardware solutions, such as conducted energy devices under the TASER brand, body cameras, fixed and in-car cameras, drone and counter-drone technologies, accessories, extended warranties, and related hardware products, as well as virtual reality training hardware. The company serves first responders across international, federal, state, and local governments, international governmental entities, commercial enterprises, and consumers through direct sales, distribution partners, and third-party resellers. The company was formerly known as TASER International, Inc. and changed its name to Axon Enterprise, Inc. in April 2017. Axon Enterprise, Inc. was incorporated in 1993 and is headquartered in Scottsdale, Arizona.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "AXON"
+    },
+    "1810": {
+      "name": "XIAOMI CORP",
+      "sector": "Information Technology",
+      "location": "China",
+      "description": "Xiaomi Corporation, an investment holding company, engages in the development and sales of smartphones in Mainland China and internationally. It operates through Smartphones, IoT and Lifestyle Products, Internet Services, and smart electric vehicles segments. The company also offers internet of things (IoT) and lifestyle products comprising smart large home appliances, smart TVs, tablets, wearables and other IoT and lifestyle products; hardware repairment services for products; installation services for certain IoT products; and sale of materials. In addition, it provides internet services, such as advertising, online game, and fintech services; and development, manufacture, and sales of smart electric vehicles. Further, the company in the wholesale and retail of smartphones and ecosystem partners' products; investment activities; sales of smart hardware; software and hardware development; procurement and sales of smartphones, ecosystem partners' products and spare parts, and raw materials; operation of retail stores; and commercial factoring and e-commerce business. Additionally, it provides intra-group capital supervision, collection, remittance, credit guarantee, and interest rate risk management; customer; software related; promotion; electronic payment technology; and technical services. Xiaomi Corporation was incorporated in 2010 and is headquartered in Beijing, the People's Republic of China.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "XIAOMI80.BK"
+    },
+    "ALNY": {
+      "name": "ALNYLAM PHARMACEUTICALS",
+      "sector": "Health Care",
+      "location": "United States",
+      "description": "Alnylam Pharmaceuticals, Inc. discovers, develops, manufactures, and commercializes therapeutics based on ribonucleic acid interference in the United States, Europe, and internationally. The company offers ONPATTRO for hereditary transthyretin-mediated (hATTR) amyloidosis; AMVUTTRA for ATTR and hATTR amyloidosis; Leqvio for hypercholesterolemia; Qfitlia for hemophilia A or B; GIVLAARI for acute hepatic porphyria; and OXLUMO for primary hyperoxaluria type 1. It also develops a range of products in Phase 3 trial, such as Nucresiran for ATTR amyloidosis; Zilebesiran for hypertension; Cemdisiran for myasthenia gravis, paroxysmal nocturnal hemoglobinuria, and geographic atrophy; and Elebsiran for hepatitis D virus infections. In addition, the company is developing various products in Phase 2 trial, including Rapirosiran for metabolic dysfunction-associated steatohepatitis; ALN-ANG3 for diabetic kidney disease; ALN-4324 for type 2 diabetes mellitus; Mivelsiran for cerebral amyloid angiopathy, as well as in Phase 1 trial for Alzheimer's disease; and ALN-6400 for bleeding disorders. Further, it develops a range of products in Phase 1 trial, such as ALN-2232 for obesity and weight management; ALN-PNP for non-alcoholic fatty liver disease; ALN-APOC3 for dyslipidemia; ALN-CIDEB for metabolic dysfunction-associated steatohepatitis; ALN-HTT02 for Huntington's disease; ALN-5288 for Alzheimer's disease; ALN-SOD for SOD1 amyotrophic lateral sclerosis; ALN-SNCA for Parkinson's disease; AG-236 for polycythemia vera; ALN-CFB for paroxysmal nocturnal hemoglobinuria; ALN-BCAT for hepatocellular carcinoma; and ALN-4285, ALN-4915, and ALN-F1202 for healthy volunteers. The company has collaborations with Regeneron Pharmaceuticals, Inc.; Roche Holding AG; Sanofi S.A.; Novartis AG; PeptiDream, Inc; Dicerna Pharmaceuticals, Inc.; and Ionis Pharmaceuticals, Inc. Alnylam Pharmaceuticals, Inc. was founded in 2002 and is headquartered in Cambridge, Massachusetts.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "ALNY"
+    },
+    "NBIS": {
+      "name": "NEBIUS NV CLASS A",
+      "sector": "Information Technology",
+      "location": "Europe",
+      "description": "Nebius Group N.V., a technology company, engages in building full-stack infrastructure to service the global AI industry in the United States, the United Kingdom, and internationally. It offers Nebius builds full-stack infrastructure for AI, including large-scale GPU clusters, cloud platforms, and tools and services for developers. The company also provides TripleTen, an edtech platform for re-skilling individuals for careers in technolgy; and Avride, which develops autonomous driving technology for self-driving cars and delivery robotics. It has a strategic alliance with NVIDIA Corporation to support the expansion of the company's AI cloud infrastructure. The company was formerly known as Yandex N.V. and changed its name to Nebius Group N.V. in August 2024. Nebius Group N.V. was founded in 1989 and is based in Schiphol, the Netherlands.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "NBIS"
+    },
+    "1398": {
+      "name": "INDUSTRIAL AND COMMERCIAL BANK OF",
+      "sector": "Financials",
+      "location": "China",
+      "description": "Industrial and Commercial Bank of China Limited, together with its subsidiaries, provides banking products and services in the People's Republic of China and internationally. It operates through Corporate Banking, Personal Banking, and Treasury Operations segments. The Corporate Banking segment offers corporate loans, trade financing, deposit-taking activities, corporate wealth management services, custody services, and various types of corporate intermediary services, as well as corporate loans to corporations, government agencies, and financial institutions. Its Personal Banking segment provides personal loans, deposit-taking activities, card business, personal wealth management services, and various types of personal intermediary services to individual customers. The Treasury Operations segment engages in money market transactions, investment securities, and foreign exchange transaction activities. In addition, the company is involved in the fund raising, fund sales, asset management, and other businesses; financial leasing; insurance businesses, such as life, health, and accident insurance, as well as reinsurance; debt-for-equity swaps; and issuance of wealth management products, wealth management advisory, and consulting services. Industrial and Commercial Bank of China Limited was founded in 1984 and is headquartered in Beijing, the People's Republic of China.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "IDCBY"
+    },
+    "1211": {
+      "name": "BYD LTD H",
+      "sector": "Consumer Discretionary",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "3690": {
+      "name": "MEITUAN",
+      "sector": "Consumer Discretionary",
+      "location": "China",
+      "description": "Meituan operates as a technology driven retail company in the People's Republic of China, Hong Kong, Macao, Taiwan, and internationally. It operates through Core Local Commerce and New Initiatives segments. The company offers daily goods and services, such as food delivery, in-store, hotel and travel booking, and other services and sales; bike sharing, e-moped sharing, power banks and micro-credit; and operates Kuailv and Xiaoxiang Supermarkets. It also sells goods from B2B food distribution services; provides online marketing services to merchants; e-commerce; multimedia information technology; online retail platform; cloud computing; and merchant information advisory services. The company was formerly known as Meituan Dianping and changed its name to Meituan in October 2020. Meituan was founded in 2003 and is headquartered in Beijing, China.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "MPNGY"
+    },
+    "402340": {
+      "name": "SK SQUARE LTD",
+      "sector": "Industrials",
+      "location": "Korea",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "3711": {
+      "name": "ASE TECHNOLOGY HOLDING LTD",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "CRWV": {
+      "name": "COREWEAVE CLASS A",
+      "sector": "Information Technology",
+      "location": "United States",
+      "description": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietary software and cloud services that deliver the automation and efficiency needed to manage complex artificial intelligence (AI) infrastructure at scale. It also offers data and storage solutions, such as Local Object Transport Accelerator; infrastructure control solutions, including CoreWeave Kubernetes service; mission control services, including node, rack, and fleet lifecycle management; model and agent development tools comprising Weights & Biases, an AI developer platform; and runtime acceleration. In addition, the company offers graphics processing unit compute, CPU compute, networking services, managed services, and virtual and bare metal servers. Its services also include visual effects rendering, machine learning, pixel streaming, and batch processing. It has a collaboration with AdaniConneX to operate a data center in India. The company was formerly known as Atlantic Crypto Corporation and changed its name to CoreWeave, Inc. in December 2019. CoreWeave, Inc. was incorporated in 2017 and is based in Livingston, New Jersey.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "CRWV"
+    },
+    "BHARTIARTL": {
+      "name": "BHARTI AIRTEL LTD",
+      "sector": "Communication",
+      "location": "India",
+      "description": "Bharti Airtel Limited operates as a telecommunications company in India and internationally. It operates through the Mobile Services India, Mobile Services Africa, Mobile Services South Asia, Airtel Business, Passive Tower Infrastructure Services, Homes Services, Digital TV Services, and Others segments. The company provides voice and data telecom services through wireless technology including 2G/3G/4G/5G services; passive infrastructure service, including the setup, operation, and maintenance of wireless communication towers; mobile money services; home services covering voice and data communications through fixed-line network, wireless network, and broadband technology for homes; and digital TV services comprising digital broadcasting services under the DTH platform and IPTV services. It also engages in the airtel business that includes MPLS, VoIP, SIP trunking, fixed line voice solutions, communications platform as a service (CPaaS), internet of things (IoT), managed services, enterprise mobility applications, cloud, and cybersecurity, data and voice, network integration, managed services, security, and platform services. In addition, the company offers post-paid, prepaid, roaming, data services, OTT content, and various value-added services, as well as mobile TV, video calls, live-streaming videos, gaming, and high-definition (HD) and 4K content services. The company was formerly known as Bharti Tele-Ventures Limited and changed its name to Bharti Airtel Limited in April 2006. Bharti Airtel Limited was incorporated in 1995 and is headquartered in Gurugram, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "BHARTIARTL.BO"
+    },
+    "NU": {
+      "name": "NU HOLDINGS CLASS A",
+      "sector": "Financials",
+      "location": "Latin America",
+      "description": "Nu Holdings Ltd. provides digital banking platform in Brazil, Mexico, Colombia, the Cayman Islands, and the United States. The company provides spending solutions comprising Nu credit and prepaid card, a digitally enabled card that acts as a credit and a prepaid card; Nubank+ Tier, an evolution of the Nu experience; Ultraviolet credit and prepaid card, a premium metal credit card; mobile payment solutions for NuAccount customers to make and receive transfers, pay bills, and make everyday purchases through their mobile phones; and Nu Shopping, an integrated marketplace that enables customers to purchase goods and services from various ecommerce retailers. It also offers transactional solutions, such as Nu Personal Accounts, a digital account solution for personal financial activities; Nu business accounts for entrepreneur customers and their businesses; and Nu business prepaid and credit card. In addition, it offers savings and investing solutions, including Money Boxes, a solution for goal-based investing; investing solutions, an attractive investment product with customized and conflict-free guidance; and NuCrypto, a solution for buying and selling cryptocurrencies through the Nu app. Further, the company provides borrowing solutions comprising personal unsecured and secured loans; Pix financing that enables credit card and digital account customers to make free and instant peer-to-peer transfers; Boleto financing, which enables credit card and digital account customers to make payments; purchase financing; cash-in financing; and NuPay to make online purchases and pay for services through Nu app. Additionally, it offers protection solutions, such as NuInsurance protection solutions, including life, mobile, auto, home, and financial protection insurance policies; and beyond financial services solutions, including NuTravel, a travel portal; and NuCel, a mobile phone service. Nu Holdings Ltd. was founded in 2013 and is based in Sao Paulo, Brazil.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "NU"
+    },
+    "ON": {
+      "name": "On Semiconductor Corp",
+      "sector": "Information Technology",
+      "location": "United States",
+      "description": "ON Semiconductor Corporation provides intelligent sensing and power solutions in Hong Kong, Singapore, the United Kingdom, the United States, and internationally. It operates through three segments: Power Solutions Group, Analog and Mixed-Signal Group, and Intelligent Sensing Group. The Power Solutions Group segment offers discrete, module, and integrated semiconductor devices designed to enable power conversion, including power switching, signal conditioning, and circuit protection technologies. Its Analog and Mixed-Signal Group segment designs and develops analog and mixed-signal solutions, including power management, sensor interface, connectivity, and standard products for automotive, industrial automation, AI data centers, computing, and mobile end markets. The Intelligent Sensing Group segment develops complementary metal-oxide-semiconductor image sensors, image signal processors, short-wave infrared sensors, and other products, as well as photon-counting technologies, including single-photon avalanche diode arrays and silicon photomultiplier devices for depth sensing, factory automation, safety systems, and robotics industries. ON Semiconductor Corporation was incorporated in 1992 and is headquartered in Scottsdale, Arizona.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "ON"
+    },
+    "VALE3": {
+      "name": "CIA VALE DO RIO DOCE SH",
+      "sector": "Materials",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "1120": {
+      "name": "AL RAJHI BANK",
+      "sector": "Financials",
+      "location": "Middle East",
+      "description": "Al Rajhi Banking and Investment Corporation, together with its subsidiaries, provides banking and investment services in the Kingdom of Saudi Arabia and internationally. The company operates through four segments: Retail; Corporate; Treasury; and Investment Services, Brokerage, and Other. It offers current, dependent, hassad, family, future, million, and smart saving accounts; personal, auto, real estate, fleet, payroll, POS finance, e- commerce, contract, equipment, and invoice financing; credit, prepaid, charge credit, cashback, business, corporate, and miles cards; motor, travel, saving and protection programs, family protection, home, single premium, medical malpractice, domestic helper, visit visa, cyber, private pension plan, and employee fidelity, engineering, premium medical, marine, medical, cash in transit, liability, machinery breakdown, and property insurances; and cash management services. The company also provides ATM facilities; and investments of individuals and corporates in mutual funds, local and international share trading services, investment portfolios, and others. In addition, it offers letter of guarantee, documentary collection, supply chain finance, and letter of credit services. Al Rajhi Banking and Investment Corporation was founded in 1957 and is headquartered in Riyadh, the Kingdom of Saudi Arabia.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "1120.SR"
+    },
+    "2318": {
+      "name": "PING AN INSURANCE (GROUP) CO OF CH",
+      "sector": "Financials",
+      "location": "China",
+      "description": "Ping An Insurance (Group) Company of China, Ltd. provides financial products and services in the People's Republic of China. It operates through Life and Health Insurance; Property and Casualty Insurance; Banking; Asset Management; and Finance Enablement segments. The company offers life insurance products, including term, whole-life, endowment, annuity, investment-linked, universal life, and health care and medical insurance; property and casualty insurance, such as auto insurance, non-auto insurance, accident, and health insurance. It also undertakes loan and intermediary business with corporate customers and retail customers. In addition, the company provides wealth management and credit card services to individual customers; trust services, brokerage services, trading services, investment banking services, investment management services, finance lease business, and other asset management services; and financial and daily-life services through internet platforms comprising financial transaction information service platform, and health care service platform. Further, it is involved in the real estate investment and management; expressway operation; production and sale of consumer chemicals; logistics and real estate activities; consulting services; warehousing; IT services; infant products; and hospital management. Ping An Insurance (Group) Company of China, Ltd. was incorporated in 1988 and is based in Shenzhen, China.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "PZX.F"
+    },
+    "3988": {
+      "name": "BANK OF CHINA LTD H",
+      "sector": "Financials",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "ENTG": {
+      "name": "Entegris Inc",
+      "sector": "Information Technology",
+      "location": "United States",
+      "description": "Entegris, Inc. provides advanced materials and process solutions for the semiconductor and other high-technology industries in North America, Taiwan, South Korea, Japan, China, Europe, and Southeast Asia. It operates in two segments, Materials Solutions (MS) and Advanced Purity Solutions (APS). The MS segment provides materials-based solutions, such as chemical vapor and atomic layer deposition materials, chemical mechanical planarization slurries and pads, ion implantation specialty gases, formulated etch and clean materials, and other specialty materials. The APS segment offers filtration, purification, and contamination-control solutions for the semiconductor manufacturing processes, semiconductor ecosystem, and other high-technology industries. The company's customers include logic and memory semiconductor device manufacturers, semiconductor equipment makers, gas and chemical manufacturing companies, and wafer grower companies; and outsourced semiconductor assembly and test facilities, flat panel display equipment makers, and manufacturers of hard disk drive components and devices. It serves manufacturers and suppliers in the solar and life science industries, electrical discharge machining customers, glass manufacturers, aerospace manufacturers, and manufacturers of biomedical implantation devices. Entegris, Inc. was founded in 1966 and is headquartered in Billerica, Massachusetts.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "ENTG"
+    },
+    "ITUB4": {
+      "name": "ITAU UNIBANCO HOLDING PREF SA",
+      "sector": "Financials",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "9999": {
+      "name": "NETEASE INC",
+      "sector": "Communication",
+      "location": "China",
+      "description": "NetEase, Inc. engages in online games, music streaming, online intelligent learning services, and internet content services businesses in China and internationally. The company operates through Games and Related Value-Added Services; Youdao; NetEase Cloud Music; and Innovative Businesses and Others segments. It develops and operates mobile and PC games; and offers games licensed from other developers. The company also provides live streaming service, and other related or ancillary value-added services related to games, such as the sale of game-themed merchandise. In addition, it offers digital content services with interactive learning features, including Youdao Lingshi and Youdao Literature; STEAM courses consisting computer coding courses and other STEAM courses; and adult courses, such as China University massive open online course. Further, the company provides Youdao Dictionary, an online language tool; Confucius, a large language model for the education sector; Hi Echo, an AI-driven virtual English-speaking tutor; Mr. P AI Tutor, a conversation-based tool; Youdao Desktop Translation, a desktop dictionary tool; U-Dictionary, an online dictionary and translation app; iRecord, an audio transcription tool; LectMate, an interpretation software for study-abroad lecture scenarios; iArch, an AI home design software; Baby Genius, an AI baby generator; and One Translate Translator, a translation tool for travelers. It also offers online marketing services consisting of performance-based advertising services, and global marketing and promotion services through banners, text links, videos, logos, buttons, and rich media. Additionally, the company develops and offers smart devices, including Youdao Dictionary Pen, Youdao Listening Pod, and Youdao Smart Learning Pad. NetEase, Inc. was formerly known as NetEase.com, Inc. and changed its name to NetEase, Inc. in March 2012. The company was founded in 1997 and is headquartered in Hangzhou, the People's Republic of China.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "NTES.VI"
+    },
+    "009150": {
+      "name": "SAMSUNG ELECTRO MECHANICS LTD",
+      "sector": "Information Technology",
+      "location": "Korea",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "2222": {
+      "name": "SAUDI ARABIAN OIL",
+      "sector": "Energy",
+      "location": "Middle East",
+      "description": "Saudi Arabian Oil Company operates as an integrated energy and chemical company in the Kingdom of Saudi Arabia and internationally. The company operates through two segments, Upstream and Downstream. The Upstream segment explores, develops, produces, and sells crude oil, condensate, natural gas, and natural gas liquids (NGLs). The Downstream segment produces various chemicals, such as aromatics, olefins, and polyolefins; polyols, isocyanates, and synthetic rubber; methanol, MTBE, glycols, linear alpha olefins, polyethylene, polypropylene, polyethylene terephthalate, polyvinyl chloride, polystyrene, polycarbonate, and engineering thermoplastics and their blends; and lubricants and base oils, as well as engages in the refining and petrochemicals, retail operations, distribution, supply and trading, and power generation. It also markets and distributes hydrocarbons, petroleum products; and trades crude oil, refined petroleum, and liquid chemical products. In addition, the company develops, manufactures, and markets high-performance rubber; and provides crude oil storage, investment, consulting, information technology, personnel and other support, agri-nutrients, purchasing, engineering, benefits administration, oil field, insurance, pipeline transport, vendor sourcing, marketing and sales support, financing, support, and marine management and transportation services. Further, it engages in aircraft operations and leasing; aviation; sports club; retail fuel marketing and operations; investment management of post-employment benefit plans; wholesale fuel operations; importing and exporting refined products and crude oil; and real estate holdings. Additionally, the company engages in prospecting, exploring, drilling, processing, manufacturing, refining, extracting, and marketing hydrocarbon substances. The company was founded in 1933 and is headquartered in Dhahran, the Kingdom of Saudi Arabia.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "2222.SR"
+    },
+    "105560": {
+      "name": "KB FINANCIAL GROUP INC",
+      "sector": "Financials",
+      "location": "Korea",
+      "description": "KB Financial Group Inc. provides financial products and services in South Korea, the United States, New Zealand, China, Cambodia, the United Kingdom, Indonesia, and internationally. The company offers deposit products, such as demand and time deposits, certificates of deposit, foreign currency deposits, and savings deposits for housing subscription; loan products, including mortgage loans to finance home purchases, construction, improvements, or rentals; and home equity loans, overdraft loans, and other consumer loans. It also provides debit and credit cards; working capital loans and facility loans; mortgage loans to home builders or developers; securities underwriting; financing and financial advisory services for mergers and acquisitions; project finance and financial advisory services for social overhead capital projects such as highway, port, power, water, and sewage projects; financing and financial advisory services for real estate development projects; and structured finance. In addition, the company offers brokerage services for stocks, futures, options, equity, derivative-linked securities, and debt instruments; foreign exchange services and derivatives dealing; import and export-related services; offshore lending, syndicated loans, and foreign currency securities investment; and trust account management services. Further, it provides long-term insurance products, automobile insurance products, and general property and casualty insurance products; life insurance comprising annuities, savings insurance, variable life insurance, whole life insurance, term life insurance, and health insurance; bancassurance; consumer finance services; and mortgage financing and construction loans. Additionally, the company is involved in real estate trust management; capital investment; and software advisory, development, and supply. KB Financial Group Inc. was founded in 1963 and is headquartered in Seoul, South Korea.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "KBIA.F"
+    },
+    "2303": {
+      "name": "UNITED MICRO ELECTRONICS CORP",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "ANG": {
+      "name": "ANGLOGOLD ASHANTI PLC",
+      "sector": "Materials",
+      "location": "Africa",
+      "description": "The fund invests 80% of the value of its net assets, plus borrowings for investment purposes, in U.S. dollar-denominated below-investment-grade corporate bonds of U.S. and Canadian issuers that were previously rated investment grade and subsequently downgraded that comprise the index. It is non-diversified.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "ANG"
+    },
+    "2383": {
+      "name": "ELITE MATERIAL LTD",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "NPN": {
+      "name": "NASPERS LIMITED LTD CLASS N",
+      "sector": "Consumer Discretionary",
+      "location": "Africa",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "9618": {
+      "name": "JD.COM CLASS A INC",
+      "sector": "Consumer Discretionary",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "INFY": {
+      "name": "INFOSYS LTD",
+      "sector": "Information Technology",
+      "location": "India",
+      "description": "Infosys Limited provides consulting, technology, outsourcing, and digital services worldwide. The company offers insight services, such as applied and generative AI, sustainability services, and Infosys Topaz, an AI-first set of services, solutions, and platforms; blockchain, Internet of Things, and engineering services; cybersecurity and quality engineering services; and enterprise agile DevOps, API economy and microservices, application modernization, and digital process automation. It also provides digital supply chain, Microsoft business application services, Microsoft cloud business, Oracle, SAP, service experience transformation, Salesforce, energy transition, network transformation services, infrastructure services, global capability center, and Infosys Cobalt, a suite of services, solutions, and platforms. In addition, the company offers experience services, including digital marketing, digital commerce, digital interactions, digital workplace services, digital experience, metaverse, and Infosys Aster, a marketing suite; and EdgeVerve, Infosys Finacle, Infosys Live Enterprise Suite, Infosys Cortex, Infosys Meridian, Panaya, Infosys Equinox, Infosys Topaz Fabric, Infosys Wingspan, Infosys Helix, and Infosys Polycloud platforms. It serves aerospace and defense, agriculture, automotive, chemical manufacturing, communication services, consumer packaged goods, education, engineering procurement and construction, financial services, oil and gas, private equity, professional services, public sector, healthcare, high technology, industrial manufacturing, information services and publishing, insurance, life sciences, logistics and distribution, media, entertainment, mining, retail, semiconductor, travel and hospitality, utilities, and waste management industries. The company was formerly known as Infosys Technologies Limited and changed its name to Infosys Limited in June 2011. Infosys Limited was incorporated in 1981 and is headquartered in Bengaluru, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "INFY"
+    },
+    "GMEXICOB": {
+      "name": "GRUPO MEXICO B",
+      "sector": "Materials",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "PETR4": {
+      "name": "PETROLEO BRASILEIRO PREF SA",
+      "sector": "Energy",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "005380": {
+      "name": "HYUNDAI MOTOR",
+      "sector": "Consumer Discretionary",
+      "location": "Korea",
+      "description": "Hyundai Motor India Limited engages in the manufacture and sale of passenger vehicles and parts in India and internationally. The company offers passenger vehicle models across sedans, hatchbacks, sports-utility vehicles (SUVs) and electric vehicles (EVs). The company provides motor vehicles, engine, and transmission and other parts, as well as provides related after-sales activities, and engineering services. It also exports its products to Latin America, Africa, the Middle East, and Europe. The company was incorporated in 1996 and is based in Gurugram, India. Hyundai Motor India Limited is a subsidiary of Hyundai Motor Company.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "HYUNDAI.NS"
+    },
+    "PETR3": {
+      "name": "PETROLEO BRASILEIRO SA PETROBRAS",
+      "sector": "Energy",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "2881": {
+      "name": "FUBON FINANCIAL HOLDING LTD",
+      "sector": "Financials",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "OTP": {
+      "name": "OTP BANK",
+      "sector": "Financials",
+      "location": "Europe",
+      "description": "OTP Bank Nyrt., together with its subsidiaries, provides various commercial banking services. The company offers retail banking services, including account management comprising forint account packages, inheritance administration, and foreign currency accounts; debit cards; internet and mobile banking; direkt telephone banking services; and deposits and securities accounts. It also provides corporate banking services, such as account opening, authenticated electronic bank account statements, cash management solutions, business cards, HUF and foreign currency loans, bank guarantees, special agricultural loans, factoring, European union grants, leasing, specialized lending/project financing, syndicated lending and international financing, and forfaiting and buyer's credits; securities account, stock exchange transaction orders, investment fund shares, and government securities; and global markets services, capital market solutions, private banking, and global securities services. In addition, the company is involved in refinancing activities; mortgage lending; real estate management and development; finance and real estate lease; housing savings and loans; fund management; and fund services. The company operates through a network of branches in Hungary, Bulgaria, Serbia, Croatia, Russia, Ukraine, Albania, Montenegro, Moldova, Slovenia, and Uzbekistan, as well as provides other services in the Netherlands and Malta. OTP Bank Nyrt. was founded in 1949 and is based in Budapest, Hungary.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "OTPBF"
+    },
+    "2891": {
+      "name": "CTBC FINANCIAL HOLDING LTD",
+      "sector": "Financials",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "2345": {
+      "name": "ACCTON TECHNOLOGY CORP",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "Accton Technology Corporation develops, manufactures, and sells computer network systems and wireless land area network (LAN) hardware and software products in Taiwan and internationally. The company offers 800G AI/ML fabrics, fiber optical transceivers, hyper network appliances, and edge servers, as well as data centers, metro ethernet, telecommunication networks, school/enterprise networks, and software-defined wide area network. It also provides data center switches, open packet transponders, cloud service appliances, and ethernet BOF; edge-computing; wired and wireless network solutions; carrier access platforms and disaggregated open solutions; and IoT integration solutions. In addition, the company engages in the production and sale of network switches; design, research, development, manufacture, and sale of switching hubs; and provision of information software and information technology services, as well as e-commerce apps, and advertising services. Further, it offers network products; and technical consulting and engineering design services. Additionally, the company provides data center networks, edge computing, cloud networks, carrier access, and IoT integration solutions. Accton Technology Corporation was incorporated in 1988 and is headquartered in Hsinchu City, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "2345.TW"
+    },
+    "3037": {
+      "name": "UNIMICRON TECHNOLOGY CORP",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "Unimicron Technology Corp., together with its subsidiaries, engages in the manufacturing, processing, and sale of printed circuit boards, electrical equipment, electronic products, and integrated circuit product testing and burn-in systems in Taiwan, China, Asia, the Americas, and internationally. The company offers PCB products, including HDI, ELIC, multi-layer and rigid flex PCBs, and FPC; IC carriers, such as FCCSP, FCBGA, CSP, memory module, and coreless; connectors comprising PCBeam and X-Beam; TP and ECRM, which include glass and film type, as well as EC mirror; and design and sim services, such as EDA profile and thermo-mech solutions. It is also involved in food and beverage business; food manufacturing and sale; trading activities; business management consulting; product inspection; property management; and lighting product manufacturing and sale. The company was incorporated in 1990 and is based in Taoyuan City, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "3037.TW"
+    },
+    "2382": {
+      "name": "QUANTA COMPUTER INC",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "Quanta Computer Inc. manufactures, processes, and sells laptop computers and cloud-computing server related products in the United States, Mainland China, the Netherlands, Japan, and internationally. The company provides notebook PCs; servers, storage devices, and network switches; cameras, including automotive cameras, camera module, and AI dash-camera and AI body-worn camera; and smart healthcare solutions. It also offers mobile computing solutions for the wireless communication of notebook PCs, wireless local area network peripherals, wireless multimedia devices, and wireless information home appliances; and cloud computing and enterprise network solutions for private or hybrid clouds, as well as home entertainment and smart home solutions, including home media centers; smart touch input systems for laptops, desktops, and thin client terminals; smart IoT controllers and sensors; smart speakers; and private servers for home. In addition, the company provides IoT solutions; telco infrastructures and solutions; smart manufacturing and factory solutions; and AR/VR display and smart glasses solutions. The company was incorporated in 1988 and is based in Taoyuan City, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "2382.TW"
+    },
+    "1180": {
+      "name": "THE SAUDI NATIONAL BANK",
+      "sector": "Financials",
+      "location": "Middle East",
+      "description": "The Saudi National Bank, through its subsidiaries, provides banking and investment management services in the Kingdom of Saudi Arabia and internationally. The company offers current, Al Wessam, gold, commercial enterprise, and corporate accounts; Shariah-compliant financing solutions, financial solutions to MSMEs, point-of-sale Merchant Financing, personal and lease finance, and residential finance; and corporate finance solutions, including Ijara, Musharaka financing, Project and Structured Finance, Syndications and Placements, and Tawarruq. It also provides deposit, prepaid, and credit cards; cash management services, such as dividend distribution, payroll, escrow account management, deposit, and debit services; guarantees, fleet leasing, investment products, and digital banking; treasury services, such as foreign currency exchange, money markets, and shariah compliant products; payments and transfers; and trade finance, including documentary collection, export and import letter of credit, letter of guarantees, documentary collection, letter of credit program for Saudi industrial development fund clients. In addition, it operates as a private equity fund; keeps and manages title deeds and collateralized real estate properties; trades in derivatives and repos/reverse repos activities; sells POS equipment and devices; manages liquidity, market, and credit risks; and provides recruitment services, safety deposit boxes, private banking services, wealth management, asset management, investment banking, and shares brokerage services, as well as correspondent banking products and services, including money market and foreign exchange. The company was formerly known as The National Commercial Bank and changed its name to The Saudi National Bank in April 2021. The Saudi National Bank was founded in 1950 and is headquartered in Riyadh, the Kingdom of Saudi Arabia.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "1180.SR"
+    },
+    "M&M": {
+      "name": "MAHINDRA AND MAHINDRA LTD",
+      "sector": "Consumer Discretionary",
+      "location": "India",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "FSR": {
+      "name": "FIRSTRAND LTD",
+      "sector": "Financials",
+      "location": "Africa",
+      "description": "FirstRand Limited, together with its subsidiaries, provides transactional, lending, investment and insurance products and solutions in South Africa, rest of Africa, the United Kingdom, rest of Europe, Asia, the Americas, and Australia. It operates in Retail and Commercial, Corporate and Institutional, and Centre segments. The company offers savings and investment products; mortgage loans and commercial property finance; credit and debit cards; personal loans; debtor and leveraged finance; securities-based lending; foreign exchange; funeral, credit life, life, and short term insurance policies; and various services, including transactional and deposit taking, card-acquiring, credit facilities, insurance, trust and fiduciary services, rewards programme, FNB Connect, merchant services, and cash management solutions. It also provides vehicle finance and fleet management; and value-added products and services related to vehicle ownership comprising maintenance and service plans, warranties, and credit life and shortfall cover. In addition, the company offers corporate finance, leveraged finance, resource sector solutions, infrastructure sector solutions, real estate finance, debt capital markets, debt trade solutions, sponsor services, corporate broking, loan syndications, coverage, advisory, corporate transactional banking, and principal investments, as well as market-making and financial risk management solutions. It serves retail, small and medium-sized enterprises, business, agriculture, medium corporate, and public sector entities. The company was incorporated in 1966 and is based in Sandton, South Africa.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "FSRA.F"
+    },
+    "AXISBANK": {
+      "name": "AXIS BANK LTD",
+      "sector": "Financials",
+      "location": "India",
+      "description": "Axis Bank Limited provides various financial products and services in India and internationally. The company operates through four segments: Treasury, Retail Banking, Corporate/Wholesale Banking, and Other Banking Business. It provides fixed, recurring, and safe deposits; and saving, salary, current, safe custody, pension disbursement, and demat and trading accounts. The company also offers home, personal, car, two-wheeler, business, commercial vehicle construction equipment, education, gold loans, as well as loans against securities, fixed deposits, properties, and credit cards. In addition, it provides credit and debit cards; mutual funds; governmental investment products, such as public provident fund, floating rate saving bonds, and national pension system; digital gold and sovereign gold bonds; alternate investment products; insurance services, such as life, general, and health insurance; and various forex products and services. The company was formerly known as UTI Bank Limited and changed its name to Axis Bank Limited in July 2007. Axis Bank Limited was incorporated in 1993 and is headquartered in Mumbai, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "UZC.F"
+    },
+    "2882": {
+      "name": "CATHAY FINANCIAL HOLDING LTD",
+      "sector": "Financials",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "KFH": {
+      "name": "KUWAIT FINANCE HOUSE",
+      "sector": "Financials",
+      "location": "Middle East",
+      "description": "Kuwait Finance House K.S.C.P., together with its subsidiaries, provides Islamic banking products and services in the Middle East, Europe, and internationally. The company operates through four segments: Treasury, Retail and Private Banking, Corporate Banking, and Investment. The Treasury segment offers liquidity management, murabaha investments, and investment in debt securities, as well as exchange of deposits with banks, financial institutions, and international banking relationships. The Retail and Private Banking segment provides various products and services to individuals, as well as customized banking services to high-net-worth individuals. The Corporate Banking segment offers banking services and investment products to corporates, such as commodity and real estate murabaha finance, local leasing, wakala, and istisna'a facilities. The Investment segment manages direct equity and real estate investments. It provides current, gold, electron, wakala investment and deposit, and savings accounts; installment, consumer, auto, construction, medical care, and other financing; and debit, prepaid, and credit cards. The company also offers various deposits, letters of credit, and letter of guarantees; merchant, safe deposit box, and portfolio management services; investment funds, plans, and deposits; insurance and car leasing services; financing against cash collaterals; new and used cars; project construction and other trading services; and e-banking, telephone, and ATM services. In addition, it is involved in the provision of real estate investment, development, leasing, trading, and management services; consultancy, computer maintenance, and software services; and healthcare services. The company was incorporated in 1977 and is headquartered in Kuwait City, Kuwait.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "KFH.KW"
+    },
+    "GFI": {
+      "name": "GOLD FIELDS LTD",
+      "sector": "Materials",
+      "location": "Africa",
+      "description": "Gold Fields Limited operates as a gold producer with reserves and resources in South Africa, Ghana, Australia, Peru, Canada, and Chile. It also explores for gold, copper and silver deposits. Gold Fields Limited was founded in 1887 and is based in Sandton, South Africa.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "GFI"
+    },
+    "055550": {
+      "name": "SHINHAN FINANCIAL GROUP LTD",
+      "sector": "Financials",
+      "location": "Korea",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "GFNORTEO": {
+      "name": "GPO FINANCE BANORTE",
+      "sector": "Financials",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "9888": {
+      "name": "BAIDU CLASS A INC",
+      "sector": "Communication",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "LT": {
+      "name": "LARSEN AND TOUBRO LTD",
+      "sector": "Industrials",
+      "location": "India",
+      "description": "Larsen & Toubro Limited engages in engineering, procurement, and construction projects (EPC) in India and internationally. The company operates through four segments: Infrastructure Projects, Energy Projects, Hi-Tech Manufacturing, and Others. The Infrastructure Projects segment is involved in the engineering and construction of building and factories, transportation infrastructure, heavy civil infrastructure, power transmission & distribution, renewables, water and effluent treatment, and minerals and metals. The Energy Projects segment provides EPC solutions in clean energy space, oil & gas, refineries, petrochemicals & offshore wind energy sectors, from front-end design through detailed engineering, modular fabrication, procurement, project management, construction, installation and commissioning; CarbonLite solutions for power generation plants including power generation equipment with associated systems; and carbon capture utilization and utility packages. The Hi-Tech Manufacturing segment designs, manufactures/constructs, supplies, and revamps/retrofits custom designed engineered critical equipment and systems for the process plants, nuclear energy, and green hydrogen sectors; marine and land platforms, related equipment and systems, and aerospace products and systems; precision and electronics products and systems; and electrolysers. The other segment engages in realty; smart infrastructure and communication projects; construction equipment; and industrial product design development, including marketing and servicing of construction equipment, mining machinery and parts thereof, manufacture and sale of rubber processing machinery, and ecommerce/digital platforms and data centers. It has a strategic partnership with General Atomics Aeronautical Systems, Inc. to manufacture Medium Altitude Long Endurance (MALE) Remotely Piloted Aircraft Systems (RPAS) in India, for the Indian armed forces. The company was founded in 1938 and is headquartered in Mumbai, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "LTO.F"
+    },
+    "BAJFINANCE": {
+      "name": "BAJAJ FINANCE LTD",
+      "sector": "Financials",
+      "location": "India",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "2327": {
+      "name": "YAGEO CORP",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "Yageo Corporation, together with its subsidiaries, manufactures and sells electronic components in China, Europe, the United States, and the rest of Asia. It offers antennas, radio frequency, and microwave; capacitors; circuit protection; custom products; electromechanical devices; EMC; engineering kits; inductors; piezoelectric devices; power supplies; resistors; semiconductors; sensors; signal magnetics and connectors; and transformers. The company's products are used for various applications, including aerospace, defense, and medical; automotive; computing and enterprise systems; consumer; industrial; and telecommunications. Yageo Corporation was founded in 1977 and is headquartered in New Taipei City, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "YAGOY"
+    },
+    "2628": {
+      "name": "CHINA LIFE INSURANCE LTD H",
+      "sector": "Financials",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "DELTA.R": {
+      "name": "DELTA ELECTRONICS (THAILAND) NON-V",
+      "sector": "Information Technology",
+      "location": "Asia",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "BAP": {
+      "name": "CREDICORP LTD",
+      "sector": "Financials",
+      "location": "Latin America",
+      "description": "Credicorp Ltd., together with its subsidiaries, provides various banking services and products in Peru, Bermuda, Colombia, Bolivia, Panama, Chile, the United States, the Cayman Islands, and Mexico. It operates through Universal Banking; Insurance, Medical Services, and Pensions; Microfinance; and Investment Management and Advisory segments. The company grants various credits and financial instruments to individuals and legal entities; and various deposits and current accounts. It also issues insurance policies to cover losses in commercial property, transport, marine vessels, automobiles, life, health, and pensions; provides medical and health services, as well as management services of private pension funds to the affiliates. In addition, the company is involved in the management of loans, credits, and deposits and checking accounts of the small and microenterprises; provision of brokerage service and investment management services to corporations, institutional investors, governments, and foundations; structuring and placement of issues in the primary market; execution and negotiation of transactions in the secondary market; structures securitization processes for corporate customers; and manages mutual funds. Further, it engages in the provision of custody, trustee, capital markets, asset management, and payment processing services; operates digital platform for e commerce; management and development of digital businesses; and acts as a private pension fund administrator. Credicorp Ltd. was founded in 1889 and is headquartered in Lima, Peru.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "BAP"
+    },
+    "SBK": {
+      "name": "STANDARD BANK GROUP",
+      "sector": "Financials",
+      "location": "Africa",
+      "description": "Standard Bank Group Limited provides financial products and services in South Africa and internationally. It offers a range of onshore and offshore savings and investment; home and personal loans; forex solutions; transactional banking, including digital wallets, cards, payment and transfer platforms; private and digital banking; forex solutions; vehicle and asset finance; credit cards; and insurance solutions. The company also provides transactional banking; business lending; commercial asset finance; merchant, trade, fleet, and business solar solutions; specific solutions for clients in various sectors, such as agriculture, manufacturing, healthcare, and tourism; app and internet banking; international payments and forex; alternative funding options; and business resources and insurance. In addition, it offers advisory, transactional, trading, risk management, and funding solutions; and long and short-term insurance, health insurance, and asset management. Further, the company engages in trust or other fiduciary activities. The company was founded in 1862 and is headquartered in Johannesburg, South Africa.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "SKC2.F"
+    },
+    "857": {
+      "name": "PETROCHINA LTD H",
+      "sector": "Energy",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "9961": {
+      "name": "TRIP.COM GROUP LTD",
+      "sector": "Consumer Discretionary",
+      "location": "China",
+      "description": "Trip.com Group Limited, through its subsidiaries, operates as a travel service provider for accommodation reservation, transportation ticketing, packaged tours, in-destination, corporate travel management, and other travel-related services in China and internationally. It acts as an agent for hotel-related transactions and selling air tickets, as well as provides train, long-distance bus, and ferry tickets; travel insurance products, such as flight delay, air accident, and baggage loss coverage; and air-ticket delivery, online check-in and seat selection, express security screening, real-time flight status tracker, and airport VIP lounge services. The company also provides travelers bundled packaged-tour products, such as group, semi-group, and customized and packaged tours with various transportation arrangements, including air, cruise, bus, and car rental services. In addition, it offers integrated transportation and accommodation services; ticket, activity, insurance, visa, and tour guide services; and user support, supplier management, and customer relationship management services; and in-destination products and services. Further, the company provides Trip.Biz, a digital first, full-service, corporate travel management business which provides technology-enabled solutions for organizations managing business travel. Additionally, it offers online advertising and financial services, such as marketing planning and travel media services; Omni-Channel Touchpoints for Users; and Open Platform for Ecosystem Partners. It operates under the Ctrip, Qunar, Trip.com, Travix, Travelfusion, and Skyscanner brand names. The company was formerly known as Ctrip.com International, Ltd. and changed its name to Trip.com Group Limited in October 2019. Trip.com Group Limited was founded in 1999 and is based in Singapore.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "CLV.F"
+    },
+    "2899": {
+      "name": "ZIJIN MINING GROUP LTD H",
+      "sector": "Materials",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "XTSLA": {
+      "name": "BLK CSH FND TREASURY SL AGENCY",
+      "sector": "Cash",
+      "location": "United States",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "PKO": {
+      "name": "POWSZECHNA KASA OSZCZEDNOSCI BANK",
+      "sector": "Financials",
+      "location": "Europe",
+      "description": "Powszechna Kasa Oszczednosci Bank Polski Spólka Akcyjna provides various banking products and services in Poland and internationally. It operates through three segments: Retail, Corporate and Investment, and Transfer Center and Other. The company offers current, currency, children and teenagers, and savings accounts; term deposits; and consumer, real estate, business, mortgage, and corporate loans. It also provides investment and insurance products; investment funds; credit, account, and debit cards; payments and online banking services; and private banking, electronic, and mobile banking services; leases and factoring services to firms and enterprises, developers, cooperatives, and property managers; and cash management and trade finance services, safekeeping of securities, and currency products and derivatives. In addition, the company is involved in agreement for financing large projects; issuing non-treasury securities; and investing and brokerage activities, as well as transactions in derivative instruments and debt securities; investment and pension fund management; sale of post-lease assets; securitization of lease receivables; lease of cars; outsourcing of IT specialists; and developing, leasing, buying, selling, and managing real estate. Further, it offers life, house and apartment, travel, health, banking product, and personal insurance; and transfer agent, debt collection, and fleet management services. It serves its products and services to individual customers, companies, enterprises, and corporations and local governments. The company was founded in 1919 and is based in Warsaw, Poland.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "PSZKY"
+    },
+    "NBK": {
+      "name": "NATIONAL BANK OF KUWAIT",
+      "sector": "Financials",
+      "location": "Middle East",
+      "description": "National Bank of Kuwait S.A.K.P., together with its subsidiaries, provides financial and investment services and solutions to individual, corporate, and institutional clients in Kuwait, the Middle East, North Africa, Europe, the United Kingdom, and internationally. It operates through six segments: Consumer Banking, Corporate Banking, NBK Wealth, Islamic Banking, Group Center, and International Banking. The company offers consumer loans, credit cards, trade finance, deposits, foreign exchange and advisory, and other related services. It also provides a full range of asset management, custody, brokerage, lending, and other customized and banking services to high-net-worth individuals and institutional clients. In addition, the company offers Islamic banking products and services; investment products; and treasury services and products. National Bank of Kuwait S.A.K.P. was incorporated in 1952 and is headquartered in Kuwait City, Kuwait.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "NBK.KW"
+    },
+    "CPI": {
+      "name": "CAPITEC LTD",
+      "sector": "Financials",
+      "location": "Africa",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "MTN": {
+      "name": "MTN GROUP LTD",
+      "sector": "Communication",
+      "location": "Africa",
+      "description": "Vail Resorts, Inc., together with its subsidiaries, operates mountain resorts and regional ski areas in the United States and internationally. The company operates in three segments: Mountain, Lodging, and Real Estate. The Mountain segment operates destination mountain resorts and regional ski areas. This segment is also involved in ancillary activities, including ski school, dining, and retail/rental operations, as well as real estate brokerage activities. The lodging segment owns and manages various luxury hotels and condominiums under the RockResorts brand; operates other lodging properties and various condominiums; and offers resort ground transportation services. The Real Estate segment owns, develops, and sells real estate properties. Vail Resorts, Inc. was founded in 1962 and is based in Broomfield, Colorado.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "MTN"
+    },
+    "3968": {
+      "name": "CHINA MERCHANTS BANK LTD H",
+      "sector": "Financials",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "2887": {
+      "name": "TS FINANCIAL HOLDING LTD",
+      "sector": "Financials",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "086790": {
+      "name": "HANA FINANCIAL GROUP INC",
+      "sector": "Financials",
+      "location": "Korea",
+      "description": "Hana Financial Group Inc., through its subsidiaries, provides financial services in South Korea, Hong Kong, Singapore, the United States, Japan, China, Indonesia, the United Kingdom, Canada, and internationally. It operates through five segments: Banking, Securities, Credit Card, Capital Financing, and Others. The company engages in banking services; financial investments; credit card business; installment credit financing; real estate trust; system development service; mutual savings banking; life and non-life insurance; transfer agent; asset management; investment and management service for non-performing loan asset-backed securities; private placed fund; trust account; special purpose vehicle; and trust and collective investment. It is also involved in seafood processing; payment processing; technology financial; asset securitization; other financial; real estate; and elderly care and welfare facilities businesses. The company was founded in 1971 and is headquartered in Seoul, South Korea.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "086790.KS"
+    },
+    "3017": {
+      "name": "ASIA VITAL COMPONENTS LTD",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "FAB": {
+      "name": "FIRST ABU DHABI BANK",
+      "sector": "Financials",
+      "location": "Middle East",
+      "description": "The fund will normally invest at least 90% of its net assets (including investment borrowings) in the securities that comprise the index. The index is designed to select value stocks from the NASDAQ US 500 Large Cap Index TM, NASDAQ US 600 Mid Cap Index TM and NASDAQ US 700 Small Cap Index TM that may generate positive alpha, or risk-adjusted returns, relative to traditional indices through the use of the AlphaDEX® selection methodology.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "FAB"
+    },
+    "7010": {
+      "name": "SAUDI TELECOM",
+      "sector": "Communication",
+      "location": "Middle East",
+      "description": "Saudi Telecom Company, together with its subsidiaries, provides telecommunications, information, media, and digital payment services in the Kingdom of Saudi Arabia and internationally. The company establishes, manages, operates, and maintains fixed and mobile telecommunication networks, systems, and infrastructures; delivers, provides, maintains, and manages diverse telecommunication and information technology (IT) services; prepares, plans, and studies for technical, financial, and administrative aspects of telecommunication and IT services; expands and develops telecommunication networks, systems, and infrastructure; offers transfer of internet services; and wholesales and retails, imports, exports, purchases, owns, leases, manufactures, promotes, sells, develops, designs, setups, and maintains devices, equipment, and components. It also provides consultancy services; integrated communication and information technology solutions, including telecom, IT services, managed services, cloud services, and internet of things, etc.; information-based systems and technologies; financial and managerial support and other services; development, training, asset management, and other related services; solutions for decision support, business intelligence, and data investment; supply chain and other related services; and digital banking and cybersecurity services. In addition, the company engages in the selling, buying, leasing, managing, developing, and maintenance of real estate properties; and construction, maintenance, and repair of telecommunication, and radar stations and towers. Saudi Telecom Company was founded in 1998 and is headquartered in Riyadh, the Kingdom of Saudi Arabia.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "7010.SR"
+    },
+    "1303": {
+      "name": "NAN YA PLASTICS CORP",
+      "sector": "Materials",
+      "location": "Taiwan",
+      "description": "Nan Ya Plastics Corporation engages in the manufacture and sale of plastic products, polyester fibers, petrochemical products, and electronic materials in Taiwan, China, the United States, and internationally. It provides plastic products, such as PP synthetic paper, adhesives, optical films, outdoor decoration materials, TPU films, synthetic leathers, PU resins, doors, Neuma fire-rated doors and windows, plastic pallets, PVC cling and PE Stectch films, BOPP film, engineering and PVC compounds, unsaturated polyesters, pipes and fittings, rigid sheets, A-PET sheet/rigid films, interior decoration materials, PVC sheets, PVC rigid sheet, injection, decoration and window films, PET films, and PU-DISCs. The company also offers chemicals, including phthalate plasticizers, phthalic anhydride, alcohols, glycols, curing agents, hydrogen peroxide, tetrahydrofuran, butanediol, bisphenol-A, epoxidized soybean oil, stabilizers, liquefied gases, and epoxy. In addition, it offers electronic materials comprising copper clad laminate, glass fabrics, liquid crystal displays, touch panels, copper foils, and PCB inks; and fibers and textiles consisting of draw textured yarn, spin draw yarn, fully oriented yarn, partially oriented yarn, polyester staple fiber, PET resin, polyester film, polyester release film, woven fabric, and knitting fabric. Further, the company provides HV/LV switchgears, cast resin transformers, vacuum contactor switchgears, molds, rollers, and screws and barrels. Its products are used in household items, outdoor sports, transport materials, building materials, coatings, 3C appliances, civil farm, industrial equipment, and other applications. Nan Ya Plastics Corporation was incorporated in 1958 and is headquartered in Kaohsiung, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "1303.TW"
+    },
+    "PKN": {
+      "name": "ORLEN SA",
+      "sector": "Energy",
+      "location": "Europe",
+      "description": "Orlen S.A. operates in refining, petrochemical, energy, retail, gas, and upstream business. It engages in the processing and wholesale of refinery products, such as crude oil; production and sale of fuel, oil, chemicals, and petrochemicals, as well as provision of supporting services; production, distribution, and sale of electricity and heat from conventional and renewable energy sources comprising solar photovoltaics, as well as natural gas; trading of electricity; exploration and extraction of mineral resources; exploration, production, and import of natural gas; and trading and storage of gas and liquid gas. The company is also involved in the exploration, recognition, and extraction of hydrocarbons; fuel station activities; and provision of transportation, maintenance and overhaul, laboratory, security, design, administrative, courier, insurance, and financial services, as well as press distribution, and media activities, such as newspapers and websites. It offers petrol, diesel, LPG, and biofuels; aviation and marine fuels; heating oils; aromatics, including phenol, benzene, paraxylene, purified terephthalic acid, benzene-toulene fraction, and naphthalene concentrate; olefins; polyolefins comprising polyethylene; plastics, including polyvinyl chloride polanvil, compounds creovil, and PVC neralit; glycols; nitrogen fertilizers; and other products, such as acetone, ethylene oxide, masterbatch, advanced technical carbon black Chezacarb, caprolactam, soda lye, and sodium hypochlorite. In addition, the company provides base, car and motorbike, truck, marine, industrial, and agricultural oils, as well as paraffin and solvents; table, pickling, iodized table, feed, scrap, and industrial salt, as well as industrial salt brine and dishwasher salt granules; and bitumen. The company was formerly known as Polski Koncern Naftowy ORLEN Spólka Akcyjna and changed its name to Orlen S.A. in July 2023. The company was founded in 1999 and is headquartered in Plock, Poland.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "PSKOF"
+    },
+    "992": {
+      "name": "LENOVO GROUP LTD",
+      "sector": "Information Technology",
+      "location": "China",
+      "description": "Lenovo Group Limited, an investment holding company, develops, manufactures, and markets technology products and services. It operates through Intelligent Devices Group, Infrastructure Solutions Group, and Solutions and Services Group segments. The company offers commercial and consumer personal computers, servers and workstations, and smartphones, as well as laptops, desktops, tablets, monitors, and accessories and software. It also provides consulting, deployment, managed, support, and security services. In addition, the company manufactures and distributes IT products, computers, computer hardware, and peripheral equipment; and offers IT, business planning, management, global supply chain, finance and accounting, administration support, procurement agency, data management, intellectual property, and investment management services. Further, it is involved in the retail and service business for consumer electronic products and related digital services; development, ownership, licensing, and sale of communications hardware and software; and develops software and applications. It operates in China, the Asia Pacific, Europe, the Middle East, Africa, and the Americas. The company was founded in 1984 and is headquartered in Quarry Bay, Hong Kong.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "LNVGY"
+    },
+    "1288": {
+      "name": "AGRICULTURAL BANK OF CHINA LTD H",
+      "sector": "Financials",
+      "location": "China",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "2360": {
+      "name": "CHROMA ATE INC",
+      "sector": "Information Technology",
+      "location": "Taiwan",
+      "description": "Chroma ATE Inc. designs, assembles, manufactures, sells, repairs, and maintains software/hardware for computers and peripherals, computerized automatic test systems, electronic test instruments, signal generators, power supplies, and telecom power supplies in Taiwan, China, the United States, and internationally. The company provides test solutions, such as semiconductor/IC test; automated optical inspection; power electronics; server power and backup battery unit; electric vehicle; battery test and automation; energy storage and power conversion test; passive component; electrical safety; video and color; flat panel display; photonics; LED and driver; photovoltaic; semiconductor/IC; and general-purpose test solutions; battery; photovoltaic/inverter; and turnkey test and automation solutions; automated optical inspection; PXI test and measurement; intelligent manufacturing system, and other solutions. The company also offers warranty, calibration and repair, instrument and test system calibration and repair, customer-site installation, product upgrade, training, technical support, and product support services, as well as replacement parts. Its products are used in information technology, communication, aerospace, and defense industries, as well as hybrid automobiles, LED luminance devices, and solar and fuel cells. The company was incorporated in 1984 and is headquartered in Taoyuan City, Taiwan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "2360.TW"
+    },
+    "FEMSAUBD": {
+      "name": "FOMENTO ECONOMICO MEXICANO",
+      "sector": "Consumer Staples",
+      "location": "Latin America",
+      "description": "Fomento Económico Mexicano, S.A.B. de C.V., through its subsidiaries, operates as a franchise bottler of Coca-Cola trademark beverages worldwide. The company operates through Coca-Cola FEMSA, Proximity Americas Division, Proximity Europe Division, Health Division, Fuel Division, and Others segments. It produces, markets, and distributes Coca-Cola trademark beverages in Mexico, Guatemala, Nicaragua, Costa Rica, Panama, Colombia, Venezuela, Brazil, Argentina, and Uruguay. The company also operates small-box retail chain stores in Mexico, Colombia, Peru, Chile, Brazil, and the United States under the OXXO name; retail service stations for fuels, motor oils, lubricants, and car care products under the OXXO GAS name in Mexico; and drugstores in Chile, Colombia, Ecuador, and Mexico under the Cruz Verde, Fybeca, Sana Sana, YZA, La Moderna, and Farmacon names. In addition, the company provides transport logistics and maintenance services in Mexico, Brazil, and Colombia; processes electronic transactions for small and medium-sized businesses under the Spin name; and engages in the proximity discount grocery business under the Bara name. Further, it operates small-box retail and foodvenience chain stores in Switzerland, Germany, Austria, Luxembourg, and the Netherlands under the k kiosk, Brezelkönig, BackWerk, Ditsch, Press & Books, avec, Caffè Spettacolo, and ok. brands. Fomento Económico Mexicano, S.A.B. de C.V. was founded in 1890 and is headquartered in Monterrey, Mexico.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "FMXD.BA"
+    },
+    "KOTAKBANK": {
+      "name": "KOTAK MAHINDRA BANK LTD",
+      "sector": "Financials",
+      "location": "India",
+      "description": "Kotak Mahindra Bank Limited provides a range of banking and financial services to corporate and individual customers in India. It operates through Corporate/Wholesale Banking; Retail Banking; Treasury, BMU and Corporate Centre; Vehicle Financing; Other Lending Activities; Broking; Advisory and Transactional Services; Asset Management; and Insurance segments. The company offers savings, current, retail institution, corporate, private banking, and salary accounts; NRE and NRO fixed deposits and foreign currency nonresident deposits; home, personal, business, payday, gold, education, two-wheeler, commercial vehicle and equipment, working capital, home improvement, car, business, and crop loans, as well as loans against securities and properties; smart EMI services; bill payment, fund transfer, FASTag, taxes, loan/utility payment, forex, and remittance; and forex, credit, and debit card services. It also provides life, health, vehicle, travel, car, and two-wheeler insurance; domestic and international trade, international export and import, bank guarantee, letter of credit, and export credit; digital banking services; and cash management, trade and supply chain finance, trade services, corporate accounts, and sector based solutions. In addition, the company offers investment products, such as demat accounts, Government schemes, mutual funds, application supported by blocked amount facility, deposits, and portfolio investment schemes; and wire transfer, click2remit, and remittance exchange house services. Kotak Mahindra Bank Limited was incorporated in 1985 and is based in Mumbai, India.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "KOTAKBANK.NS"
+    },
+    "012450": {
+      "name": "HANWHA AEROSPACE LTD",
+      "sector": "Industrials",
+      "location": "Korea",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "2885": {
+      "name": "YUANTA FINANCIAL HOLDING LTD",
+      "sector": "Financials",
+      "location": "Taiwan",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "035420": {
+      "name": "NAVER CORP",
+      "sector": "Communication",
+      "location": "Korea",
+      "description": "NAVER Corporation, together with its subsidiaries, provides online search portal and information services in South Korea and internationally. It is involved in the electronic financial; film and audio content production and distribution; Webtoon service development and operation; language learning application development; monitoring and advertisement operation; mobile service operation; trading platform operation; clothes, accessories, and news distribution; web novel platform support; and e-commerce businesses. In addition, the company engages in the provision of cloud service management, business support, workforce supply, and employee dispatch; camera and communication application development service; groupware service operation and distribution; exhibition and performance planning; new technology development and research; global business support; software consulting, development, and distribution; IT investment and research; online live broadcast service and local marketing; contents production and reinforcement; IT infrastructure operation; commerce platform; and customer center operation businesses. NAVER Corporation was formerly known as NHN Corporation. The company was founded in 1999 and is based in Seongnam-si, South Korea.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "035420.KS"
+    },
+    "TCS": {
+      "name": "TATA CONSULTANCY SERVICES LTD",
+      "sector": "Information Technology",
+      "location": "India",
+      "description": "Tata Consultancy Services Limited provides information technology (IT) and IT enabled services. It offers TCS ADD, a suite of AI powered life sciences platforms; TCS BaNCS, a financial services platform; TCS BFSI Platforms, a cloud-native, subscription-based as-a-service digital ecosystem for insurers and financial firms; TCS Chroma, a cloud-based AI-led hire-to-retire modular platform; TCS Customer Intelligence & Insights, an AI-powered, real-time customer data analytics solution; TCS ERP on Cloud, SAP transformation with AI-powered smart solutions; ignio, a cognitive automation software product; TCS iON, a learning ecosystem; and TCS HOBS, a cloud-native, catalog-centric platform with composable architecture and insights-led personalization capabilities. It also offers TCS Intelligent Urban Exchange for enterprises and smart cities; TCS OmniStore, a retail commerce platform; TCS Optumera, a strategic intelligence platform; TCS Tap, a platform for intelligent procurement; Quartz, a distributed ledger technology; TCS TwinX, a risk-free experimentation platform; TCS MasterCraft, an AI-driven cognitive automation product; Jile, an enterprise agile planning and delivery tool; TCS DigiBOLT, an end-to-end, organization-wide enterprise platform; and TCS AI WisdomNext, an enterprise grade GenAI platform. In addition, the company provides AI, data and analytics, cloud, cognitive business, consulting, cybersecurity, enterprise solutions, industrial autonomy and engineering, network solutions and services, TCS interactive, and sustainability services. It serves banking; capital markets; consumer packaged goods and distribution; communications, media, and information services; education; energy, resources, and utilities; healthcare; high tech; insurance; life sciences; manufacturing; public services; retail; and travel and logistics industries. The company was founded in 1968 and is based in Mumbai, India. The company operates as a subsidiary of Tata Sons Private Limited.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "TCS.BO"
+    },
+    "QNBK": {
+      "name": "QATAR NATIONAL BANK",
+      "sector": "Financials",
+      "location": "Middle East",
+      "description": "Qatar National Bank (Q.P.S.C.), together with its subsidiaries, provides conventional and Islamic banking products and services in Qatar, Europe, North America, rest of GCC countries, and internationally. It operates in four segments: Corporate Banking, Consumer Banking, Asset and Wealth Management, and International Banking. The company offers personal banking products and services, including current, savings, fixed deposit, and call-notice deposit accounts; personal, vehicle, vehicle lease, and mortgage loans, as well as other lending; life, salary continuation, critical illness, motor, mortgage, and travel insurance products; life insurance saving and investment products; asset management services; credit, debit, and prepaid cards; and payment, mobile, Internet, ATM, ITM, SMS, and USSD banking services. It also provides business banking products and services, such as current, call, fixed deposit, SME, and non-resident accounts; working capital, syndicated, project, and vehicle loans; contractor, structured, trade, and project finance; short and medium-term advances, bank guarantees, contract guarantees, letters of credit, and treasury products; foreign trade, retail, foreign exchange and currency and cash management services; commercial and transaction banking services; and credit cards. In addition, the company offers investment and advisory, and brokerage and custody services. It serves the government, government agencies, individuals, and corporate sectors. The company was formerly known as Qatar National Bank S.A.Q. and changed its name to Qatar National Bank (Q.P.S.C.) in January 2016. The company was incorporated in 1964 and is based in Doha, Qatar.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "QNBK.QA"
+    },
+    "2020": {
+      "name": "ANTA SPORTS PRODUCTS LTD",
+      "sector": "Consumer Discretionary",
+      "location": "China",
+      "description": "ANTA Sports Products Limited engages in the research, design, development, manufacture, market, and sale of professional sports footwear, apparel, and accessories in China and internationally. The company's products portfolio includes running, cross-training, basketball, professional competition, training, physical education classes, outdoor sports, triathlon, golf, skiing, camping, hiking, urban outdoor, tennis, and other sports under the FILA, FILA KIDS, FILA FUSION, AMER, KOLON SPORT, JACK WOLFSKIN, ANTA, DESCENTE, and ANTA KIDS brands, as well as sports fabrics under MAIA ACTIVE brand name. It also provides logistics, property management, information technology, trademark holding, management, product design, and sports training services, as well as manufacture shoe soles. In addition, the company is involved in trading and retailing of sporting goods. It offers its products through stores and online. ANTA Sports Products Limited was founded in 1991 and is headquartered in Jinjiang, the People's Republic of China.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "AS7.F"
+    },
+    "SUNPHARMA": {
+      "name": "SUN PHARMACEUTICAL INDUSTRIES LTD",
+      "sector": "Health Care",
+      "location": "India",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "AMXB": {
+      "name": "AMERICA MOVIL B",
+      "sector": "Communication",
+      "location": "Latin America",
+      "description": "América Móvil, S.A.B. de C.V. provides telecommunications services in Latin America and internationally. It offers wireless and fixed-line voice services, including airtime, local, domestic, and international long-distance services; and network interconnection services. The company provides data services, such as data centers, data administration, and hosting services to residential and corporate clients; value-added services, including internet access, messaging and other wireless entertainment, and corporate services; data transmission, email services, instant messaging, content streaming, and interactive applications; and wireless security services, mobile payment solutions, machine-to-machine services, mobile banking, virtual private network services, and video calls and personal communications services. In addition, it offers residential broadband services; IT solutions to small businesses and large corporations; and cable and satellite television subscriptions. Further, the company sells equipment, accessories, and computers; and offers software development, call center, entertainment content and news, telephone directories, advertising, cybersecurity services, and corporate IT solutions. Additionally, it provides video, audio, and other media content through the internet directly from the content provider to the end user. It sells its products and services under the Telcel, Telmex Infinitum, and A1 brand names through a network of retailers and service centers to retail customers; and through sales force to corporate customers. The company was incorporated in 2000 and is based in Mexico City, Mexico.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "MV91.F"
+    },
+    "EMAAR": {
+      "name": "EMAAR PROPERTIES",
+      "sector": "Real Estate",
+      "location": "Middle East",
+      "description": "Emaar Properties PJSC, together with its subsidiaries, engages in the property investment, development, and development management business in the United Arab Emirates and internationally. It operates through three segments: Real Estate; Leasing, Retail and Related Activities; and Hospitality. The Real Estate segment develops, sells, and manages condominiums, villas, commercial units, and plots of land. The Leasing, Retail and Related Activities segment develops, leases, and manages malls, as well as retail, commercial, and residential spaces. The Hospitality segment develops, owns, and/or manages hotels and serviced apartments. This segment is also involved in leisure activities. The company also offers shopping malls and retail, hospitality, property management, and utility services, as well as invests in providers of financial services. In addition, it is engages in entertainment activities. Emaar Properties PJSC was incorporated in 1997 and is headquartered in Dubai, the United Arab Emirates.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "EMAAR.AE"
+    },
+    "BBDC4": {
+      "name": "BANCO BRADESCO PREF SA",
+      "sector": "Financials",
+      "location": "Latin America",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00"
+    },
+    "6160": {
+      "name": "BEONE MEDICINES AG",
+      "sector": "Health Care",
+      "location": "China",
+      "description": "BeOne Medicines AG, an oncology company, engages in discovering and developing various treatments for cancer patients in the United States, China, Europe, and internationally. The company's commercial stage products include BRUKINSA, a small molecule inhibitor of Bruton's Tyrosine Kinase (BTK) for the treatment of various blood cancers; TEVIMBRA, an anti-PD-1 antibody immunotherapy for the treatment of various solid tumor and blood cancers; SYLVANT for the treatment of adult patients with multicentric castleman disease; BAITUOWEI for patients with BC in premenopausal and perimenopausal women, and cancer; and PARTRUVIX for the treatment of various solid tumors. Its clinical stage products comprise Sonrotoclax BGB-11417, a small molecule Bcl-2 inhibitor; BGB-16673, a BTK targeting chimeric degradation activation compound active against wild type and mutant BTK; BG-60366, an EGFR-targeted CDAC; BG-89894 (SYH2039), a MAT2A Inhibitor; BGB-58067, an MTA-Cooperative PRMT5 Inhibitor; BG-T187 and BG-C0902, an anti-EGFRxMET trispecific antibody; BGB-26808, a HPK-1 Inhibitor; BGB-C354, an anti-B7H3 ADC; Zanidatamab, a bispecific HER2-targeted antibody; BG-C137, an anti-FGFR2b ADC; BGB-53038, a Pan-KRAS Inhibitor; BGB-B2033, an anti-GPC3x4-1BB bispecific antibody; BGB-B3227, an anti-MUC1xCD16A bispecific antibody; BG-C477, an anti-CEAADC; BGB-43395, a CDK4 Inhibitor; BG-68501, a CDK2 Inhibitor; BG-C9074, an anti-B7H4 ADC; BGB-21447, a Bcl-2 Inhibitor; and BGB-45035, an IRAK4-targeted CDAC. It also has various preclinical programs. The company has agreements Amgen, BMS, Bio-Thera, EUSA Pharma, Luye Pharmaceutical, and Novartis. The company was formerly known as BeiGene, Ltd. and changed its name to BeOne Medicines AG in May 2025. The company has a agreement with U.S. government to expand access to innovative cancer medicines. BeOne Medicines AG was founded in 2010 and is based in Basel, Switzerland.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T22:21:29+00:00",
+      "updated_at": "2026-12-04T22:21:29+00:00",
+      "yahoo_symbol": "ONC"
     }
   }
 }
