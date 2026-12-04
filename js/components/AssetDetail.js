@@ -1,4 +1,4 @@
-import { getDisplayName, formatNumber, toTitleCase } from '../utils.js';
+import { getDisplayName, formatNumber, toTitleCase, fmt } from '../utils.js';
 import { getTickerColor, getSectorColor, getLocationColor } from '../config.js';
 
 const { createElement: h, useState, useEffect, useCallback } = React;
@@ -18,6 +18,34 @@ export function AssetDetail({ asset, onBack, cardStyle }) {
   const [sortField, setSortField] = useState('weight');
   const [sortDirection, setSortDirection] = useState('desc');
   const [csvDate, setCsvDate] = useState(null);
+  const [btcUsdPrice, setBtcUsdPrice] = useState(null);
+
+  useEffect(() => {
+    if (asset.ticker !== 'BTC') return;
+
+    let cancelled = false;
+    const loadBtcUsdPrice = async () => {
+      try {
+        const response = await fetch('https://api.kraken.com/0/public/Ticker?pair=XBTUSD');
+        if (!response.ok) throw new Error(`Kraken HTTP ${response.status}`);
+
+        const data = await response.json();
+        const pair = Object.values(data.result || {})[0];
+        const price = Number(pair?.c?.[0]);
+        if (data.error?.length || !Number.isFinite(price)) {
+          throw new Error('Kraken returned no BTC/USD price');
+        }
+
+        if (!cancelled) setBtcUsdPrice(price);
+      } catch (error) {
+        console.error('Error fetching BTC/USD price:', error);
+        if (!cancelled) setBtcUsdPrice(null);
+      }
+    };
+
+    loadBtcUsdPrice();
+    return () => { cancelled = true; };
+  }, [asset.ticker]);
   
   // Cargar el CSV correspondiente
   useEffect(() => {
@@ -154,6 +182,11 @@ export function AssetDetail({ asset, onBack, cardStyle }) {
   
   // Pantalla de Bitcoin
   if (asset.ticker === 'BTC') {
+    const currentPriceEur = asset.currentPrice || (asset.units > 0 ? asset.currentValue / asset.units : 0);
+    const avgPriceUsd = btcUsdPrice !== null && currentPriceEur > 0
+      ? asset.avgPrice * btcUsdPrice / currentPriceEur
+      : null;
+
     return h("div", { style: { ...cardStyle, padding: "4px 16px" } },
       h("div", { style: { display: "flex", alignItems: "center", gap: 16, padding: "12px 0", borderBottom: "1px solid #2C2C2E", marginBottom: 16 } },
         h("button", {
@@ -165,9 +198,20 @@ export function AssetDetail({ asset, onBack, cardStyle }) {
       
       h("div", { style: { background: "#1C1C1E", borderRadius: 16, padding: 20, marginBottom: 16, textAlign: "center" } },
         h("div", { style: { fontSize: 13, color: "#636366", marginBottom: 8 } }, "Precio actual"),
-        h("div", { style: { fontSize: 42, fontWeight: 700, color: "#FF9F0A", marginBottom: 8 } }, `€${formatNumber(asset.currentValue / asset.units)}`),
+        h("div", { style: { display: "flex", justifyContent: "center", alignItems: "baseline", flexWrap: "wrap", columnGap: 16, rowGap: 4, marginBottom: 8 } },
+          h("span", { style: { fontSize: 32, fontWeight: 700, color: "#FF9F0A" } }, `€${fmt(currentPriceEur)}`),
+          h("span", { style: { fontSize: 32, fontWeight: 700, color: "#fff" } }, btcUsdPrice === null ? "$—" : `$${fmt(btcUsdPrice)}`)
+        ),
         h("div", { style: { fontSize: 14, color: asset.pl >= 0 ? "#30D158" : "#FF375F" } },
           `${asset.pl >= 0 ? "+" : "-"}€${formatNumber(Math.abs(asset.pl))} (${asset.plPct.toFixed(2)}%)`
+        ),
+        h("div", { style: { marginTop: 16, paddingTop: 14, borderTop: "1px solid #2C2C2E" } },
+          h("div", { style: { fontSize: 13, color: "#636366", marginBottom: 8 } }, "Precio de compra medio"),
+          h("div", { style: { display: "flex", justifyContent: "center", flexWrap: "wrap", gap: 16, fontSize: 16, fontWeight: 600, color: "#fff" } },
+            h("span", null, `€${fmt(asset.avgPrice)}`),
+            h("span", null, avgPriceUsd === null ? "$—" : `$${fmt(avgPriceUsd)}`)
+          ),
+          h("div", { style: { fontSize: 11, color: "#636366", marginTop: 6 } }, "USD convertido al tipo actual BTC/USD y BTC/EUR")
         )
       ),
       
