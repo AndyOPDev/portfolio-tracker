@@ -2,7 +2,7 @@ import { fmt, pct, formatNumber } from '../utils.js';
 
 const { createElement: h } = React;
 
-export function MetricCards({ totalValue, totalPL, totalPLPct, hasLivePrices, livePricesLoading, livePricesError }) {
+export function MetricCards({ totalValue, totalInvested, totalPL, totalPLPct, hasLivePrices, livePricesLoading, livePricesError }) {
   const isPositive = totalPL >= 0;
   
   // Determinar qué mostrar en el indicador de actualización
@@ -54,35 +54,43 @@ export function MetricCards({ totalValue, totalPL, totalPLPct, hasLivePrices, li
         `${formatNumber(totalValue)} €`
       ),
       
-      h("div", { 
-        style: { 
-          display: "flex", 
-          alignItems: "center", 
-          justifyContent: "center", 
-          gap: 12, 
-          marginTop: 12 
-        } 
+      h("div", {
+        style: {
+          display: "grid",
+          gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+          gap: 12,
+          width: "100%",
+          marginTop: 16,
+          paddingTop: 14,
+          borderTop: "1px solid #2C2C2E",
+          textAlign: "left"
+        }
       },
-        h("span", { 
-          style: { 
-            fontSize: 18, 
-            fontWeight: 700, 
-            color: isPositive ? "#30D158" : "#FF375F"
-          } 
-        }, 
-          `${totalPL >= 0 ? "+" : "-"}${formatNumber(Math.abs(totalPL))} €`
+        h("div", null,
+          h("div", { style: { fontSize: 11, color: "#636366", marginBottom: 5 } }, "Total invested"),
+          h("div", { style: { fontSize: 17, fontWeight: 600, color: "#fff" } }, `${formatNumber(totalInvested)} €`)
         ),
-        h("span", { 
-          style: { 
-            background: isPositive ? "rgba(48, 209, 88, 0.15)" : "rgba(255, 55, 95, 0.15)",
-            borderRadius: 8,
-            padding: "4px 10px",
-            fontSize: 14,
-            fontWeight: 600,
-            color: isPositive ? "#30D158" : "#FF375F"
-          } 
-        }, 
-          pct(totalPLPct)
+        h("div", { style: { textAlign: "right" } },
+          h("div", { style: { fontSize: 11, color: "#636366", marginBottom: 5 } }, "Total P&L"),
+          h("div", { style: { display: "flex", justifyContent: "flex-end", alignItems: "center", flexWrap: "wrap", gap: 6 } },
+            h("span", {
+              style: {
+                fontSize: 17,
+                fontWeight: 700,
+                color: isPositive ? "#30D158" : "#FF375F"
+              }
+            }, `${totalPL >= 0 ? "+" : "-"}${formatNumber(Math.abs(totalPL))} €`),
+            h("span", {
+              style: {
+                background: isPositive ? "rgba(48, 209, 88, 0.15)" : "rgba(255, 55, 95, 0.15)",
+                borderRadius: 8,
+                padding: "3px 7px",
+                fontSize: 12,
+                fontWeight: 600,
+                color: isPositive ? "#30D158" : "#FF375F"
+              }
+            }, pct(totalPLPct))
+          )
         )
       )
     )

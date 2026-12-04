@@ -184,15 +184,16 @@ export function App() {
 
   // Si hay un activo seleccionado, mostrar el detalle
   if (selectedAsset) {
-    return h("div", { style: { minHeight: "100vh", paddingBottom: 40 } },
+    return h("div", { style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
       h(AssetDetail, { asset: selectedAsset, onBack: () => setSelectedAsset(null), cardStyle })
     );
   }
 
-  return h("div", { style: { minHeight: "100vh", paddingBottom: 40 } },
+  return h("div", { style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
     error && h("div", { style: { margin: "0 16px 12px", background: "#2C1A1A", borderRadius: 12, padding: "12px 14px", fontSize: 13, color: "#FF375F" } }, error),
     h(MetricCards, { 
       totalValue, 
+      totalInvested,
       totalPL, 
       totalPLPct, 
       hasLivePrices,
