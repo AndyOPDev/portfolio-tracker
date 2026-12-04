@@ -155,19 +155,19 @@ underlying.json:
 
 - refresh_prices.yml: Every 30 minutes, updates prices.json (ETFs)
 - daily_refresh.yml: Daily at 3:00 AM, updates movements.json, underlying.json, and ETF holdings
-- update_company_info.yml: Weekly, adds up to 100 missing company descriptions
+- update_company_info.yml: Weekly, fetches missing company descriptions
 
 ## Company Descriptions
 
-Company descriptions are fetched from Yahoo Finance with `yfinance` and cached in `data/company_info.json` for the frontend. The weekly workflow prioritizes portfolio exposures and retries missing descriptions after 7 days. Existing descriptions are kept and never fetched again. Stocks outside the United States and Europe are searched by company name first; US and European stocks are looked up by ticker first, with name search as a fallback. Search results are accepted only when the company name is a close match. Emerging Markets ticker aliases are mapped to the cached company entry in the UI. The resolved Yahoo symbol is stored with the description for auditing. Bitcoin and cash are excluded.
+Company descriptions are fetched from Yahoo Finance with `yfinance` and cached in `data/company_info.json` for the frontend. The weekly workflow retries every missing description on each run; existing descriptions are kept. US stocks are searched regardless of portfolio weight, while stocks in other countries are searched only when their portfolio weight in `underlying.json` is at least 0.25%. Stocks outside the United States and Europe are searched by company name first; US and European stocks are looked up by ticker first, with name search as a fallback. Search results are accepted only when the company name is a close match. Emerging Markets ticker aliases are mapped to the cached company entry in the UI. The resolved Yahoo symbol is stored with the description for auditing. Bitcoin and cash are excluded.
 
 Run the updater manually with:
 
 ```bash
-python scripts/fetch_company_descriptions.py --limit 100
+python scripts/fetch_company_descriptions.py
 ```
 
-Use `--limit 0` to process every missing description in one run. The workflow processes 100 per week to reduce the chance of Yahoo Finance rate limits; an initial backlog of about 1,085 companies will therefore take multiple weekly runs.
+The updater processes all eligible companies without a per-run limit. It waits one second between Yahoo Finance lookups by default; use `--delay` to adjust this when running it manually.
 
 ## Cloudflare Worker
 

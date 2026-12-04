@@ -5,7 +5,7 @@ import json
 import logging
 import re
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Callable
 
@@ -14,9 +14,14 @@ ROOT_DIR = Path(__file__).resolve().parents[1]
 UNDERLYING_FILE = ROOT_DIR / "data" / "underlying.json"
 OUTPUT_FILE = ROOT_DIR / "data" / "company_info.json"
 EXCLUDED_TICKERS = {"BTC", "USD", "--"}
-DEFAULT_LIMIT = 100
 DEFAULT_DELAY_SECONDS = 1.0
-DEFAULT_RETRY_DAYS = 7
+MIN_NON_US_PORTFOLIO_PCT = 0.25
+UNITED_STATES_LOCATIONS = {
+    "united states",
+    "united states of america",
+    "us",
+    "usa",
+}
 YAHOO_TICKER_MAP = {
     "SMSN": "005930.KS",
     "HYNIX": "000660.KS",
@@ -45,16 +50,6 @@ LOGGER = logging.getLogger("company_descriptions")
 
 def utc_now() -> datetime:
     return datetime.now(timezone.utc)
-
-
-def parse_timestamp(value: str | None) -> datetime | None:
-    if not value:
-        return None
-    try:
-        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
-        return parsed.replace(tzinfo=timezone.utc) if parsed.tzinfo is None else parsed
-    except (TypeError, ValueError):
-        return None
 
 
 def normalize_company_name(value: str) -> str:
@@ -163,9 +158,7 @@ def write_json_atomically(path: Path, data: dict) -> None:
 def update_company_descriptions(
     underlying_path: Path = UNDERLYING_FILE,
     output_path: Path = OUTPUT_FILE,
-    limit: int = DEFAULT_LIMIT,
     delay_seconds: float = DEFAULT_DELAY_SECONDS,
-    retry_days: int = DEFAULT_RETRY_DAYS,
     description_fetcher: Callable[[str, str, str], tuple[str, str]] = fetch_business_description,
     now: datetime | None = None,
 ) -> dict[str, int]:
@@ -199,13 +192,14 @@ def update_company_descriptions(
         if has_description:
             continue
 
-        checked_at = parse_timestamp(cached.get("checked_at"))
-        if checked_at and current_time - checked_at < timedelta(days=retry_days):
+        location = normalize_company_name(str(company.get("location") or ""))
+        portfolio_pct = float(company.get("pct") or 0)
+        if (
+            location not in UNITED_STATES_LOCATIONS
+            and portfolio_pct < MIN_NON_US_PORTFOLIO_PCT
+        ):
             continue
         due_companies.append((ticker, company, cached))
-
-    if limit > 0:
-        due_companies = due_companies[:limit]
 
     results = {
         "checked": 0,
@@ -271,17 +265,13 @@ def update_company_descriptions(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Cache portfolio company descriptions from Yahoo Finance.")
-    parser.add_argument("--limit", type=int, default=DEFAULT_LIMIT, help="Maximum lookups per run; 0 means no limit")
     parser.add_argument("--delay", type=float, default=DEFAULT_DELAY_SECONDS, help="Seconds between Yahoo Finance lookups")
-    parser.add_argument("--retry-days", type=int, default=DEFAULT_RETRY_DAYS, help="Days before retrying a missing description")
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     try:
         update_company_descriptions(
-            limit=args.limit,
             delay_seconds=args.delay,
-            retry_days=args.retry_days,
         )
     except Exception:
         LOGGER.exception("Company description update failed")
