@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:09:22+00:00",
+  "updated_at": "2026-12-04T23:47:22+00:00",
   "companies": {
     "AAPL": {
       "name": "APPLE",
@@ -286,7 +286,7 @@
       "location": "Korea",
       "description": "",
       "source": "Yahoo Finance",
-      "checked_at": "2026-12-04T22:03:05+00:00"
+      "checked_at": "2026-12-04T23:47:22+00:00"
     },
     "MRVL": {
       "name": "Marvell Technology Inc",
@@ -316,12 +316,14 @@
       "updated_at": "2026-12-04T22:03:05+00:00"
     },
     "HYNIX": {
-      "name": "SK HYNIX INC",
+      "name": "Sk Hynix Inc",
       "sector": "Information Technology",
       "location": "Korea",
       "description": "SK hynix Inc. through its subsidiaries, engages in research, develops, manufactures, distributes, and sells semiconductor devices in Korea, China, rest of Asia, the United States, Europe, and internationally. It offers DRAM, such as server memory, graphics memory, mobile memory, PC memory, consumer memory; NAND flash memory; SSD; and MCP products. It also engages in foundry business, produces non-memory semiconductors. The company serves its products for server, networking, mobile, personal computer, consumer, and automotive applications. The company was formerly known as Hynix Semiconductor Inc. and changed its name to SK hynix Inc. in March 2012. SK hynix Inc. was incorporated in 1949 and is headquartered in Icheon-si, South Korea.",
       "source": "Yahoo Finance",
-      "checked_at": "2026-12-04T22:03:05+00:00"
+      "checked_at": "2026-12-04T23:47:22+00:00",
+      "updated_at": "2026-12-04T23:47:22+00:00",
+      "yahoo_symbol": "SKHY"
     },
     "TMUS": {
       "name": "T MOBILE US INC",
@@ -408,9 +410,11 @@
       "name": "TENCENT HOLDINGS LTD",
       "sector": "Communication",
       "location": "China",
-      "description": "",
+      "description": "Tencent Holdings Limited, an investment holding company, provides value-added services, marketing services, fintech, and business services in Mainland China and internationally. The company's consumers business includes communications and social services, such as instant messaging and social networks; digital content, including online games, videos, live streaming, news, music, and literature; fintech services, which include mobile payment, wealth management, consumer loans, and securities trading; and various tools comprising network security management, browsing, navigation, application management, email, etc. Its enterprise business comprises marketing solutions, which offer digital tools, including user insight, creative management, placement strategy, and digital assets management; and cloud services, such as cloud computing, big data analytics, artificial intelligence, Internet of Things, and security and other technologies for financial services, education, healthcare, retail, industry, transport, energy, and radio and television industries. The company also invests in, produces, and distributes films and television programs; offers copyrights licensing and merchandise sales and other services; provides internet advertisement services; and offers software development, and information technology and system integration services, as well as develops and operates mobile games. The company was formerly known as Tencent (BVI) Limited and changed its name to Tencent Holdings Limited in February 2004. Tencent Holdings Limited was founded in 1998 and is headquartered in Shenzhen, the People's Republic of China.",
       "source": "Yahoo Finance",
-      "checked_at": "2026-12-04T22:03:05+00:00"
+      "checked_at": "2026-12-04T23:47:22+00:00",
+      "updated_at": "2026-12-04T23:47:22+00:00",
+      "yahoo_symbol": "NNND.VI"
     },
     "MAR": {
       "name": "MARRIOTT INTERNATIONAL CLASS A",
@@ -1554,7 +1558,7 @@
       "location": "United States",
       "description": "",
       "source": "Yahoo Finance",
-      "checked_at": "2026-12-04T22:21:29+00:00"
+      "checked_at": "2026-12-04T23:47:22+00:00"
     },
     "PKO": {
       "name": "POWSZECHNA KASA OSZCZEDNOSCI BANK",
@@ -2735,6 +2739,14 @@
       "description": "",
       "source": "Yahoo Finance",
       "checked_at": "2026-12-04T23:09:22+00:00"
+    },
+    "UBFUT": {
+      "name": "CASH COLLATERAL USD UBFUT",
+      "sector": "Cash",
+      "location": "United States",
+      "description": "",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-04T23:47:22+00:00"
     }
   }
 }
