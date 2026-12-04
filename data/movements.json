@@ -863,9 +863,18 @@
       "feeAmt": 0,
       "feeCur": "EUR",
       "date": "2026-12-02"
+    },
+    {
+      "ticker": "IE00BYWYCC39",
+      "way": "BUY",
+      "baseAmt": 2.608786,
+      "quoteAmt": 50.0,
+      "feeAmt": 0,
+      "feeCur": "EUR",
+      "date": "2026-12-04"
     }
   ],
-  "updated": "2026-12-04T17:11:39.229855",
+  "updated": "2026-12-04T21:06:02.087930",
   "source": "google_sheets",
-  "total_movements": 96
+  "total_movements": 97
 }
