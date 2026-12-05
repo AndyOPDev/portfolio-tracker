@@ -200,46 +200,46 @@ export function App() {
   const emptyCard = (msg) => h("div", { style: { ...cardFlatStyle, textAlign: "center", padding: "40px 20px", color: "#636366", fontSize: 15 } }, msg);
   const segBtn = (active) => ({ flex: 1, padding: "8px 4px", border: "none", borderRadius: 10, fontSize: 13, fontWeight: active ? 600 : 400, background: active ? "#2C2C2E" : "transparent", color: active ? "#fff" : "#636366", boxShadow: active ? "0 1px 4px rgba(0,0,0,0.5)" : "none", transition: "all 0.2s ease-in-out", cursor: "pointer" });
 
-  // Si hay un activo seleccionado, mostrar el detalle
-  if (selectedCompany) {
-    const companyTicker = selectedCompany.ticker?.toUpperCase();
-    const companyInfoTicker = COMPANY_TICKER_ALIASES[companyTicker] || companyTicker;
-    return h("div", { style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
-      h(CompanyDetail, {
-        company: {
-          ...selectedCompany,
-          description: companyInfo[companyInfoTicker]?.description || ""
-        },
-        onBack: () => setSelectedCompany(null),
-        cardStyle
-      })
-    );
-  }
+  const companyTicker = selectedCompany?.ticker?.toUpperCase();
+  const companyInfoTicker = COMPANY_TICKER_ALIASES[companyTicker] || companyTicker;
 
-  if (selectedAsset) {
-    return h("div", { style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
-      h(AssetDetail, { asset: selectedAsset, onBack: () => setSelectedAsset(null), onSelectCompany: setSelectedCompany, totalPortfolioValue: totalValue, cardStyle })
-    );
-  }
-
-  return h("div", { style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
-    error && h("div", { style: { margin: "0 16px 12px", background: "#2C1A1A", borderRadius: 12, padding: "12px 14px", fontSize: 13, color: "#FF375F" } }, error),
-    h(MetricCards, { 
-      totalValue, 
-      totalInvested,
-      totalPL, 
-      totalPLPct, 
-      hasLivePrices,
-      livePricesLoading,
-      livePricesError
-    }),
-    h("div", { style: { display: "flex", background: "#1C1C1E", borderRadius: 12, padding: 3, margin: "0 16px 16px" } },
-      tabs.map(t => h("button", { key: t, onClick: () => setTab(t), style: segBtn(tab === t) }, t))
+  return h("div", { style: { minHeight: "100vh" } },
+    h("div", { key: "portfolio-page", style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
+      error && h("div", { style: { margin: "0 16px 12px", background: "#2C1A1A", borderRadius: 12, padding: "12px 14px", fontSize: 13, color: "#FF375F" } }, error),
+      h(MetricCards, {
+        totalValue,
+        totalInvested,
+        totalPL,
+        totalPLPct,
+        hasLivePrices,
+        livePricesLoading,
+        livePricesError
+      }),
+      h("div", { style: { display: "flex", background: "#1C1C1E", borderRadius: 12, padding: 3, margin: "0 16px 16px" } },
+        tabs.map(t => h("button", { key: t, onClick: () => setTab(t), style: segBtn(tab === t) }, t))
+      ),
+      h("div", { style: { padding: "0 16px" } },
+        tab === "Dashboard" && h(DashboardTab, { enriched, cardStyle, rowStyle, emptyCard, onSelectAsset: setSelectedAsset }),
+        tab === "Distribution" && h(DistributionTab, { enriched, totalValue, cardFlatStyle, emptyCard, underlying }),
+        tab === "Underlying" && h(UnderlyingTab, { cardStyle, emptyCard, onSelectCompany: setSelectedCompany, onSelectAsset: setSelectedAsset, bitcoinAsset: enriched.find(p => p.ticker === "BTC") })
+      )
     ),
-    h("div", { style: { padding: "0 16px" } },
-      tab === "Dashboard" && h(DashboardTab, { enriched, cardStyle, rowStyle, emptyCard, onSelectAsset: setSelectedAsset }),
-      tab === "Distribution" && h(DistributionTab, { enriched, totalValue, cardFlatStyle, emptyCard, underlying }),
-      tab === "Underlying" && h(UnderlyingTab, { cardStyle, emptyCard, onSelectCompany: setSelectedCompany, onSelectAsset: setSelectedAsset, bitcoinAsset: enriched.find(p => p.ticker === "BTC") })
-    )
+    selectedAsset && h(AssetDetail, {
+      key: "asset-detail",
+      asset: selectedAsset,
+      onDismiss: () => setSelectedAsset(null),
+      onSelectCompany: setSelectedCompany,
+      totalPortfolioValue: totalValue,
+      stackLevel: 0
+    }),
+    selectedCompany && h(CompanyDetail, {
+      key: "company-detail",
+      company: {
+        ...selectedCompany,
+        description: companyInfo[companyInfoTicker]?.description || ""
+      },
+      onDismiss: () => setSelectedCompany(null),
+      stackLevel: selectedAsset ? 1 : 0
+    })
   );
 }

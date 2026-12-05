@@ -1,5 +1,6 @@
 import { getDisplayName, formatNumber, toTitleCase, fmt } from '../utils.js';
 import { getTickerColor, getSectorColor, getLocationColor } from '../config.js';
+import { DetailSheet } from './DetailSheet.js';
 
 const { createElement: h, useState, useEffect, useCallback } = React;
 
@@ -11,7 +12,7 @@ const truncate = (text, maxLength) => {
   return text.slice(0, maxLength - 3) + "...";
 };
 
-export function AssetDetail({ asset, onBack, onSelectCompany, totalPortfolioValue, cardStyle }) {
+export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioValue, stackLevel = 0 }) {
   const [holdings, setHoldings] = useState([]);
   const [loading, setLoading] = useState(true);
   const [showAll, setShowAll] = useState(false);
@@ -195,6 +196,13 @@ export function AssetDetail({ asset, onBack, onSelectCompany, totalPortfolioValu
   
   // Formatear fecha
   const formattedDate = csvDate ? csvDate.toLocaleDateString('es-ES', { day: '2-digit', month: '2-digit', year: 'numeric' }) : null;
+  const sheetProps = {
+    title: getDisplayName(asset.ticker),
+    ticker: asset.ticker,
+    headerRight: formattedDate ? `Holdings: ${formattedDate}` : null,
+    stackLevel,
+    onDismiss
+  };
   
   // Pantalla de Bitcoin
   if (asset.ticker === 'BTC') {
@@ -203,15 +211,7 @@ export function AssetDetail({ asset, onBack, onSelectCompany, totalPortfolioValu
       ? asset.avgPrice * btcUsdPrice / currentPriceEur
       : null;
 
-    return h("div", { style: { ...cardStyle, padding: "4px 16px" } },
-      h("div", { style: { display: "flex", alignItems: "center", gap: 16, padding: "12px 0", borderBottom: "1px solid #2C2C2E", marginBottom: 16 } },
-        h("button", {
-          onClick: onBack,
-          style: { background: "#2C2C2E", border: "none", borderRadius: 8, padding: "8px 16px", color: "#fff", cursor: "pointer", fontSize: 13 }
-        }, "← Volver"),
-        h("div", { style: { fontSize: 20, fontWeight: 600, color: "#fff" } }, getDisplayName(asset.ticker))
-      ),
-      
+    return h(DetailSheet, sheetProps,
       h("div", { style: { background: "#1C1C1E", borderRadius: 16, padding: 20, marginBottom: 16, textAlign: "center" } },
         h("div", { style: { fontSize: 13, color: "#636366", marginBottom: 8 } }, "Precio actual"),
         h("div", { style: { display: "flex", justifyContent: "center", alignItems: "baseline", flexWrap: "wrap", columnGap: 16, rowGap: 4, marginBottom: 8 } },
@@ -257,29 +257,13 @@ export function AssetDetail({ asset, onBack, onSelectCompany, totalPortfolioValu
   
   // Pantalla de carga
   if (loading) {
-    return h("div", { style: { ...cardStyle, padding: "4px 16px" } },
-      h("div", { style: { display: "flex", alignItems: "center", gap: 16, padding: "12px 0", borderBottom: "1px solid #2C2C2E", marginBottom: 16 } },
-        h("button", { onClick: onBack, style: { background: "#2C2C2E", border: "none", borderRadius: 8, padding: "8px 16px", color: "#fff", cursor: "pointer", fontSize: 13 } }, "← Volver"),
-        h("div", { style: { fontSize: 20, fontWeight: 600, color: "#fff" } }, getDisplayName(asset.ticker))
-      ),
+    return h(DetailSheet, sheetProps,
       h("div", { style: { textAlign: "center", padding: 40, color: "#636366" } }, "Cargando...")
     );
   }
   
   // Pantalla de holdings
-  return h("div", { style: { ...cardStyle, padding: "4px 16px" } },
-    // Header
-    h("div", { style: { display: "flex", alignItems: "center", gap: 16, padding: "12px 0", borderBottom: "1px solid #2C2C2E", marginBottom: 16, flexWrap: "wrap" } },
-      h("button", {
-        onClick: onBack,
-        style: { background: "#2C2C2E", border: "none", borderRadius: 8, padding: "8px 16px", color: "#fff", cursor: "pointer", fontSize: 13 }
-      }, "← Volver"),
-      h("div", { style: { fontSize: 20, fontWeight: 600, color: "#fff" } }, getDisplayName(asset.ticker)),
-      formattedDate && h("div", { style: { fontSize: 10, color: "#636366", fontFamily: "monospace", marginLeft: "auto" } }, 
-        `Holdings: ${formattedDate}`
-      )
-    ),
-    
+  return h(DetailSheet, sheetProps,
     // Tabla de holdings - Desktop
     !isMobile && h("div", { style: { display: "flex", padding: "8px 0", borderBottom: "1px solid #2C2C2E", fontSize: 12, fontWeight: 600, color: "#636366" } },
       h("div", { style: { flex: 2.5 } },
