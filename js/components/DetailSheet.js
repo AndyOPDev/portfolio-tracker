@@ -131,22 +131,36 @@ export function DetailSheet({ title, ticker, tickerColor = "#8e8e93", headerRigh
     }
   };
 
+  const dragProgress = Math.min(dragOffset / window.innerHeight, 1);
+  const backdropOpacity = 0.45 * (1 - dragProgress);
+
   return h("div", {
     style: {
       position: "fixed",
       inset: 0,
       zIndex: 1000 + stackLevel,
       display: "flex",
-      justifyContent: "center",
-      background: "rgba(0, 0, 0, 0.45)",
-      transform: `translateY(${dragOffset}px)`,
-      transition: isDragging ? "none" : `transform ${ANIMATION_DURATION}ms ease-out`
+      justifyContent: "center"
     }
   },
+    h("div", {
+      "aria-hidden": "true",
+      style: {
+        position: "absolute",
+        inset: 0,
+        zIndex: 0,
+        pointerEvents: "none",
+        background: `rgba(0, 0, 0, ${backdropOpacity})`,
+        transition: isDragging ? "none" : `background-color ${ANIMATION_DURATION}ms ease-out`
+      }
+    }),
     h("section", {
+      className: "detail-sheet-panel",
       ref: sheetRef,
       "aria-label": `${title} details`,
       style: {
+        position: "relative",
+        zIndex: 1,
         display: "flex",
         flexDirection: "column",
         width: "100%",
@@ -155,7 +169,9 @@ export function DetailSheet({ title, ticker, tickerColor = "#8e8e93", headerRigh
         minHeight: 0,
         overflow: "hidden",
         touchAction: "pan-y",
-        background: "#000"
+        background: "#000",
+        transform: `translateY(${dragOffset}px)`,
+        transition: isDragging ? "none" : `transform ${ANIMATION_DURATION}ms ease-out`
       }
     },
       h("header", {
@@ -167,6 +183,7 @@ export function DetailSheet({ title, ticker, tickerColor = "#8e8e93", headerRigh
         }
       },
         h("div", {
+          className: "detail-sheet-handle",
           role: "button",
           tabIndex: 0,
           "aria-label": "Desliza hacia abajo para volver",
@@ -199,11 +216,31 @@ export function DetailSheet({ title, ticker, tickerColor = "#8e8e93", headerRigh
           style: {
             display: "flex",
             alignItems: "center",
-            justifyContent: "space-between",
             gap: 12,
             minHeight: 42
           }
         },
+          h("button", {
+            className: "detail-sheet-back",
+            type: "button",
+            onClick: () => onDismissRef.current(),
+            style: {
+              flexShrink: 0,
+              alignItems: "center",
+              gap: 4,
+              padding: "8px 4px",
+              border: "none",
+              background: "transparent",
+              color: "#0A84FF",
+              fontSize: 15,
+              fontWeight: 400,
+              lineHeight: 1,
+              cursor: "pointer"
+            }
+          },
+            h("span", { "aria-hidden": "true", style: { fontSize: 24, lineHeight: "16px" } }, "‹"),
+            h("span", null, "Volver")
+          ),
           h("div", { style: { minWidth: 0 } },
             h("div", {
               style: {
@@ -226,6 +263,7 @@ export function DetailSheet({ title, ticker, tickerColor = "#8e8e93", headerRigh
           headerRight && h("div", {
             style: {
               flexShrink: 0,
+              marginLeft: "auto",
               color: "#636366",
               fontFamily: "monospace",
               fontSize: 10,

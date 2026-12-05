@@ -14,6 +14,7 @@ const { createElement: h, useState, useEffect, useCallback } = React;
 
 export function App() {
   const [tab, setTab] = useState("Dashboard");
+  const [tabDirection, setTabDirection] = useState(0);
   const [prices, setPrices] = useState({});
   const [positions, setPositions] = useState([]);
   const [underlying, setUnderlying] = useState([]);
@@ -141,6 +142,20 @@ export function App() {
   }, []);
 
   useEffect(() => {
+    if (!selectedAsset && !selectedCompany) return;
+
+    const handleKeyDown = (event) => {
+      if (event.key !== "Escape") return;
+
+      if (selectedCompany) setSelectedCompany(null);
+      else if (selectedAsset) setSelectedAsset(null);
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [selectedAsset, selectedCompany]);
+
+  useEffect(() => {
     let cancelled = false;
     fetch(`${COMPANY_INFO_URL}?t=${Date.now()}`)
       .then(response => {
@@ -193,12 +208,20 @@ export function App() {
     .map(p => ({ name: getDisplayName(p.ticker), value: parseFloat(((p.currentValue / totalValue) * 100).toFixed(2)) }));
 
   const tabs = ["Dashboard", "Distribution", "Underlying"];
+  const tabIndex = tabs.indexOf(tab);
+  const selectTab = (nextTab) => {
+    const nextIndex = tabs.indexOf(nextTab);
+    if (nextIndex === tabIndex) return;
+
+    setTabDirection(nextIndex > tabIndex ? 1 : -1);
+    setTab(nextTab);
+  };
 
   const cardStyle = { background: "#1C1C1E", borderRadius: 16, padding: "4px 16px", marginBottom: 12 };
   const cardFlatStyle = { background: "#1C1C1E", borderRadius: 16, padding: 16, marginBottom: 12 };
   const rowStyle = (border) => ({ display: "flex", alignItems: "center", padding: "13px 0", borderBottom: border ? "0.5px solid #2C2C2E" : "none" });
   const emptyCard = (msg) => h("div", { style: { ...cardFlatStyle, textAlign: "center", padding: "40px 20px", color: "#636366", fontSize: 15 } }, msg);
-  const segBtn = (active) => ({ flex: 1, padding: "8px 4px", border: "none", borderRadius: 10, fontSize: 13, fontWeight: active ? 600 : 400, background: active ? "#2C2C2E" : "transparent", color: active ? "#fff" : "#636366", boxShadow: active ? "0 1px 4px rgba(0,0,0,0.5)" : "none", transition: "all 0.2s ease-in-out", cursor: "pointer" });
+  const segBtn = (active) => ({ position: "relative", zIndex: 1, flex: 1, padding: "8px 4px", border: "none", borderRadius: 10, fontSize: 13, fontWeight: active ? 600 : 400, background: "transparent", color: active ? "#fff" : "#636366", transition: "color 0.2s ease, font-weight 0.2s ease", cursor: "pointer" });
 
   const companyTicker = selectedCompany?.ticker?.toUpperCase();
   const companyInfoTicker = COMPANY_TICKER_ALIASES[companyTicker] || companyTicker;
@@ -215,13 +238,39 @@ export function App() {
         livePricesLoading,
         livePricesError
       }),
-      h("div", { style: { display: "flex", background: "#1C1C1E", borderRadius: 12, padding: 3, margin: "0 16px 16px" } },
-        tabs.map(t => h("button", { key: t, onClick: () => setTab(t), style: segBtn(tab === t) }, t))
+      h("div", { style: { position: "relative", display: "flex", background: "#1C1C1E", borderRadius: 12, padding: 3, margin: "0 16px 16px" } },
+        h("div", {
+          className: "tab-indicator",
+          "aria-hidden": "true",
+          style: {
+            position: "absolute",
+            top: 3,
+            bottom: 3,
+            left: 3,
+            width: "calc((100% - 6px) / 3)",
+            borderRadius: 10,
+            background: "#2C2C2E",
+            boxShadow: "0 1px 4px rgba(0,0,0,0.5)",
+            transform: `translateX(${tabIndex * 100}%)`
+          }
+        }),
+        tabs.map(t => h("button", {
+          key: t,
+          type: "button",
+          "aria-pressed": tab === t,
+          onClick: () => selectTab(t),
+          style: segBtn(tab === t)
+        }, t))
       ),
-      h("div", { style: { padding: "0 16px" } },
-        tab === "Dashboard" && h(DashboardTab, { enriched, cardStyle, rowStyle, emptyCard, onSelectAsset: setSelectedAsset }),
-        tab === "Distribution" && h(DistributionTab, { enriched, totalValue, cardFlatStyle, emptyCard, underlying }),
-        tab === "Underlying" && h(UnderlyingTab, { cardStyle, emptyCard, onSelectCompany: setSelectedCompany, onSelectAsset: setSelectedAsset, bitcoinAsset: enriched.find(p => p.ticker === "BTC") })
+      h("div", { style: { padding: "0 16px", overflow: "hidden" } },
+        h("div", {
+          key: tab,
+          className: tabDirection > 0 ? "tab-content-forward" : tabDirection < 0 ? "tab-content-backward" : ""
+        },
+          tab === "Dashboard" && h(DashboardTab, { enriched, cardStyle, rowStyle, emptyCard, onSelectAsset: setSelectedAsset }),
+          tab === "Distribution" && h(DistributionTab, { enriched, totalValue, cardFlatStyle, emptyCard, underlying }),
+          tab === "Underlying" && h(UnderlyingTab, { cardStyle, emptyCard, onSelectCompany: setSelectedCompany, onSelectAsset: setSelectedAsset, bitcoinAsset: enriched.find(p => p.ticker === "BTC") })
+        )
       )
     ),
     selectedAsset && h(AssetDetail, {
