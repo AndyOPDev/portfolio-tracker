@@ -116,13 +116,17 @@
 
     @keyframes detailSheetEnter {
       from {
-        opacity: 0.75;
-        translate: 18px 0;
+        opacity: 0.9;
+        translate: 0 100%;
       }
       to {
         opacity: 1;
         translate: 0 0;
       }
+    }
+
+    .detail-sheet-panel {
+      animation: detailSheetEnter 420ms cubic-bezier(0.32, 0.72, 0, 1) both;
     }
 
     @media (min-width: 768px) {
@@ -133,10 +137,6 @@
       .detail-sheet-back {
         display: inline-flex;
         align-items: center;
-      }
-
-      .detail-sheet-panel {
-        animation: detailSheetEnter 240ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
       }
     }
 
