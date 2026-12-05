@@ -2,6 +2,7 @@ const { createElement: h, useEffect, useRef, useState } = React;
 
 const DISMISS_THRESHOLD = 120;
 const ANIMATION_DURATION = 220;
+const BACKDROP_MAX_OPACITY = 0.72;
 
 export function DetailSheet({ title, ticker, tickerColor = "#8e8e93", headerRight, stackLevel = 0, onDismiss, children }) {
   const [dragOffset, setDragOffset] = useState(0);
@@ -132,7 +133,7 @@ export function DetailSheet({ title, ticker, tickerColor = "#8e8e93", headerRigh
   };
 
   const dragProgress = Math.min(dragOffset / window.innerHeight, 1);
-  const backdropOpacity = 0.45 * (1 - dragProgress);
+  const backdropOpacity = BACKDROP_MAX_OPACITY * (1 - dragProgress);
 
   return h("div", {
     style: {
