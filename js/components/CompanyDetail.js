@@ -1,12 +1,14 @@
 import { formatNumber, getDisplayName, toTitleCase } from '../utils.js';
-import { getTickerColor } from '../config.js';
+import { getTickerColor, getSectorColor, getLocationColor } from '../config.js';
 
 const { createElement: h } = React;
 
 export function CompanyDetail({ company, onBack, cardStyle }) {
   const companyName = company.name ? toTitleCase(company.name) : company.ticker;
   const tickerColor = getTickerColor(company.ticker, company.sector);
-  const detailRow = (label, value, isLast = false) => h("div", {
+  const sectorColor = getSectorColor(company.sector);
+  const locationColor = getLocationColor(company.location);
+  const detailRow = (label, value, isLast = false, valueColor = "#fff") => h("div", {
     style: {
       display: "flex",
       justifyContent: "space-between",
@@ -16,7 +18,7 @@ export function CompanyDetail({ company, onBack, cardStyle }) {
     }
   },
     h("span", { style: { color: "#8e8e93" } }, label),
-    h("span", { style: { color: "#fff", textAlign: "right" } }, value)
+    h("span", { style: { color: valueColor, textAlign: "right" } }, value)
   );
 
   return h("div", { style: { ...cardStyle, padding: "4px 16px" } },
@@ -33,8 +35,8 @@ export function CompanyDetail({ company, onBack, cardStyle }) {
 
     h("div", { style: { background: "#1C1C1E", borderRadius: 12, padding: 16, marginBottom: 12 } },
       h("div", { style: { fontSize: 14, fontWeight: 600, color: "#fff", marginBottom: 4 } }, "Company information"),
-      detailRow("Sector", company.sector || "—"),
-      detailRow("Country / region", company.location || "—", company.value == null && company.weight == null),
+      detailRow("Sector", company.sector || "—", false, sectorColor),
+      detailRow("Country / region", company.location || "—", true, locationColor),
       h("div", { style: { borderTop: "1px solid #2C2C2E", marginTop: 4, paddingTop: 14 } },
         h("div", { style: { fontSize: 12, fontWeight: 600, color: "#8e8e93", marginBottom: 8 } }, "Business description"),
         h("p", { style: { fontSize: 14, lineHeight: 1.65, color: "#d1d1d6", whiteSpace: "pre-line" } },
@@ -43,7 +45,7 @@ export function CompanyDetail({ company, onBack, cardStyle }) {
       )
     ),
 
-    (company.value != null || company.weight != null) && h("div", { style: { background: "#1C1C1E", borderRadius: 12, padding: 16 } },
+    (company.value != null || company.weight != null) && h("div", { style: { background: "#1C1C1E", borderRadius: 12, padding: 16, borderTop: "1px solid #2C2C2E" } },
       h("div", { style: { fontSize: 14, fontWeight: 600, color: "#fff", marginBottom: 4 } }, "Portfolio exposure"),
       company.value != null && detailRow("Estimated value", `${formatNumber(company.value)} €`),
       company.pct != null && detailRow("Share of portfolio", `${Number(company.pct).toFixed(2)}%`),
