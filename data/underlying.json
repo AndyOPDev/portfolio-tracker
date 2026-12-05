@@ -3,8 +3,8 @@
     {
       "ticker": "BTC",
       "name": "Bitcoin",
-      "value": 2386.17,
-      "pct": 7.65,
+      "value": 2324.99,
+      "pct": 7.46,
       "sector": "Crypto",
       "location": "Global"
     },
@@ -12,15 +12,23 @@
       "ticker": "AAPL",
       "name": "APPLE",
       "value": 1820.18,
-      "pct": 5.83,
+      "pct": 5.84,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "NVDA",
       "name": "Nvidia Corp",
-      "value": 1580.11,
-      "pct": 5.06,
+      "value": 1559.19,
+      "pct": 5.01,
+      "sector": "Information Technology",
+      "location": "United States"
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices Inc",
+      "value": 1323.77,
+      "pct": 4.25,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -28,30 +36,22 @@
       "ticker": "MSFT",
       "name": "MICROSOFT",
       "value": 1308.87,
-      "pct": 4.19,
-      "sector": "Information Technology",
-      "location": "United States"
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices Inc",
-      "value": 1303.94,
-      "pct": 4.18,
-      "sector": "Information Technology",
-      "location": "United States"
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc",
-      "value": 1186.25,
-      "pct": 3.8,
+      "pct": 4.2,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "MU",
       "name": "Micron Technology Inc",
-      "value": 1169.11,
+      "value": 1178.47,
+      "pct": 3.78,
+      "sector": "Information Technology",
+      "location": "United States"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc",
+      "value": 1169.18,
       "pct": 3.75,
       "sector": "Information Technology",
       "location": "United States"
@@ -59,8 +59,8 @@
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Co L",
-      "value": 1145.24,
-      "pct": 3.67,
+      "value": 1131.47,
+      "pct": 3.63,
       "sector": "Information Technology",
       "location": "Taiwan"
     },
@@ -73,20 +73,20 @@
       "location": "United States"
     },
     {
+      "ticker": "HYNIX",
+      "name": "Sk Hynix Inc",
+      "value": 664.6,
+      "pct": 2.13,
+      "sector": "Information Technology",
+      "location": "Korea"
+    },
+    {
       "ticker": "TSLA",
       "name": "TESLA INC",
       "value": 661.34,
       "pct": 2.12,
       "sector": "Consumer Discretionary",
       "location": "United States"
-    },
-    {
-      "ticker": "HYNIX",
-      "name": "Sk Hynix Inc",
-      "value": 650.29,
-      "pct": 2.08,
-      "sector": "Information Technology",
-      "location": "Korea"
     },
     {
       "ticker": "WMT",
@@ -107,8 +107,8 @@
     {
       "ticker": "ASML",
       "name": "Asml Holding Nv",
-      "value": 570.87,
-      "pct": 1.83,
+      "value": 573.62,
+      "pct": 1.84,
       "sector": "Information Technology",
       "location": "Europe"
     },
@@ -124,7 +124,7 @@
       "ticker": "SPCX",
       "name": "SPACE EXPLORATION TECHNOLOGIES COR",
       "value": 550.79,
-      "pct": 1.76,
+      "pct": 1.77,
       "sector": "Communication",
       "location": "United States"
     },
@@ -139,8 +139,8 @@
     {
       "ticker": "INTC",
       "name": "Intel Corp",
-      "value": 521.56,
-      "pct": 1.67,
+      "value": 522.67,
+      "pct": 1.68,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -148,14 +148,14 @@
       "ticker": "COST",
       "name": "COSTCO WHOLESALE CORP",
       "value": 491.57,
-      "pct": 1.57,
+      "pct": 1.58,
       "sector": "Consumer Staples",
       "location": "United States"
     },
     {
       "ticker": "AMAT",
       "name": "Applied Materials Inc",
-      "value": 452.3,
+      "value": 452.86,
       "pct": 1.45,
       "sector": "Information Technology",
       "location": "United States"
@@ -163,7 +163,7 @@
     {
       "ticker": "TXN",
       "name": "Texas Instruments Inc",
-      "value": 452.08,
+      "value": 451.53,
       "pct": 1.45,
       "sector": "Information Technology",
       "location": "United States"
@@ -171,8 +171,8 @@
     {
       "ticker": "LRCX",
       "name": "Lam Research Corp",
-      "value": 429.22,
-      "pct": 1.38,
+      "value": 433.07,
+      "pct": 1.39,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -195,23 +195,23 @@
     {
       "ticker": "KLAC",
       "name": "Kla Corp",
-      "value": 309.0,
-      "pct": 0.99,
+      "value": 310.66,
+      "pct": 1.0,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "ADI",
       "name": "Analog Devices Inc",
-      "value": 306.57,
-      "pct": 0.98,
+      "value": 307.12,
+      "pct": 0.99,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "QCOM",
       "name": "Qualcomm Inc",
-      "value": 288.44,
+      "value": 285.14,
       "pct": 0.92,
       "sector": "Information Technology",
       "location": "United States"
@@ -267,7 +267,7 @@
     {
       "ticker": "MRVL",
       "name": "Marvell Technology Inc",
-      "value": 208.8,
+      "value": 209.9,
       "pct": 0.67,
       "sector": "Information Technology",
       "location": "United States"
@@ -276,7 +276,7 @@
       "ticker": "GILD",
       "name": "GILEAD SCIENCES",
       "value": 207.29,
-      "pct": 0.66,
+      "pct": 0.67,
       "sector": "Health Care",
       "location": "United States"
     },
@@ -307,15 +307,7 @@
     {
       "ticker": "CDNS",
       "name": "Cadence Design Systems Inc",
-      "value": 145.83,
-      "pct": 0.47,
-      "sector": "Information Technology",
-      "location": "United States"
-    },
-    {
-      "ticker": "SNPS",
-      "name": "Synopsys Inc",
-      "value": 142.75,
+      "value": 143.07,
       "pct": 0.46,
       "sector": "Information Technology",
       "location": "United States"
@@ -326,6 +318,14 @@
       "value": 142.14,
       "pct": 0.46,
       "sector": "Health Care",
+      "location": "United States"
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys Inc",
+      "value": 140.0,
+      "pct": 0.45,
+      "sector": "Information Technology",
       "location": "United States"
     },
     {
@@ -385,28 +385,28 @@
       "location": "United States"
     },
     {
-      "ticker": "STX",
-      "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
-      "value": 104.63,
-      "pct": 0.34,
-      "sector": "Information Technology",
-      "location": "United States"
-    },
-    {
       "ticker": "MPWR",
       "name": "Monolithic Power Systems Inc",
-      "value": 104.06,
-      "pct": 0.33,
+      "value": 105.16,
+      "pct": 0.34,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "NXPI",
       "name": "Nxp Semiconductors Nv",
-      "value": 102.73,
-      "pct": 0.33,
+      "value": 104.93,
+      "pct": 0.34,
       "sector": "Information Technology",
       "location": "Europe"
+    },
+    {
+      "ticker": "STX",
+      "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
+      "value": 104.63,
+      "pct": 0.34,
+      "sector": "Information Technology",
+      "location": "United States"
     },
     {
       "ticker": "WDC",
@@ -452,7 +452,7 @@
       "ticker": "CMCSA",
       "name": "COMCAST CLASS A",
       "value": 88.84,
-      "pct": 0.28,
+      "pct": 0.29,
       "sector": "Communication",
       "location": "United States"
     },
@@ -460,7 +460,7 @@
       "ticker": "CTAS",
       "name": "CINTAS",
       "value": 88.84,
-      "pct": 0.28,
+      "pct": 0.29,
       "sector": "Industrials",
       "location": "United States"
     },
@@ -595,8 +595,8 @@
     {
       "ticker": "TER",
       "name": "Teradyne Inc",
-      "value": 60.77,
-      "pct": 0.19,
+      "value": 61.32,
+      "pct": 0.2,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -611,7 +611,7 @@
     {
       "ticker": "ALAB",
       "name": "Astera Labs Inc",
-      "value": 56.92,
+      "value": 57.47,
       "pct": 0.18,
       "sector": "Information Technology",
       "location": "United States"
@@ -627,7 +627,7 @@
     {
       "ticker": "MCHP",
       "name": "Microchip Technology Inc",
-      "value": 53.84,
+      "value": 54.39,
       "pct": 0.17,
       "sector": "Information Technology",
       "location": "Europe"
@@ -820,9 +820,17 @@
       "ticker": "DXCM",
       "name": "DEXCOM INC",
       "value": 29.61,
-      "pct": 0.09,
+      "pct": 0.1,
       "sector": "Health Care",
       "location": "United States"
+    },
+    {
+      "ticker": "STM",
+      "name": "Stmicroelectronics Nv",
+      "value": 28.63,
+      "pct": 0.09,
+      "sector": "Information Technology",
+      "location": "Europe"
     },
     {
       "ticker": "2317",
@@ -831,14 +839,6 @@
       "pct": 0.09,
       "sector": "Information Technology",
       "location": "Taiwan"
-    },
-    {
-      "ticker": "STM",
-      "name": "Stmicroelectronics Nv",
-      "value": 28.08,
-      "pct": 0.09,
-      "sector": "Information Technology",
-      "location": "Europe"
     },
     {
       "ticker": "MSTR",
@@ -1017,6 +1017,14 @@
       "location": "Middle East"
     },
     {
+      "ticker": "ENTG",
+      "name": "Entegris Inc",
+      "value": 15.42,
+      "pct": 0.05,
+      "sector": "Information Technology",
+      "location": "United States"
+    },
+    {
       "ticker": "2318",
       "name": "PING AN INSURANCE (GROUP) CO OF CH",
       "value": 15.02,
@@ -1031,14 +1039,6 @@
       "pct": 0.05,
       "sector": "Financials",
       "location": "China"
-    },
-    {
-      "ticker": "ENTG",
-      "name": "Entegris Inc",
-      "value": 14.32,
-      "pct": 0.05,
-      "sector": "Information Technology",
-      "location": "United States"
     },
     {
       "ticker": "ITUB4",
@@ -8689,6 +8689,6 @@
       "location": "United States"
     }
   ],
-  "total_value": 31211.74,
-  "updated": "2026-12-04T23:31:18.973896"
+  "total_value": 31150.56,
+  "updated": "2026-12-05T11:18:00.610012"
 }
