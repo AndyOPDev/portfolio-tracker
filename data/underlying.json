@@ -3,39 +3,39 @@
     {
       "ticker": "BTC",
       "name": "Bitcoin",
-      "value": 2391.94,
-      "pct": 7.66,
+      "value": 2490.4,
+      "pct": 8.03,
       "sector": "Crypto",
       "location": "Global"
     },
     {
       "ticker": "AAPL",
       "name": "APPLE",
-      "value": 1820.18,
-      "pct": 5.83,
+      "value": 1806.27,
+      "pct": 5.82,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "NVDA",
       "name": "Nvidia Corp",
-      "value": 1559.19,
-      "pct": 4.99,
+      "value": 1538.88,
+      "pct": 4.96,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices Inc",
-      "value": 1323.77,
-      "pct": 4.24,
+      "value": 1302.12,
+      "pct": 4.2,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "MSFT",
       "name": "MICROSOFT",
-      "value": 1308.87,
+      "value": 1298.87,
       "pct": 4.19,
       "sector": "Information Technology",
       "location": "United States"
@@ -43,55 +43,55 @@
     {
       "ticker": "MU",
       "name": "Micron Technology Inc",
-      "value": 1178.47,
-      "pct": 3.78,
+      "value": 1160.24,
+      "pct": 3.74,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc",
-      "value": 1169.18,
-      "pct": 3.75,
+      "value": 1148.47,
+      "pct": 3.7,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Co L",
-      "value": 1131.47,
-      "pct": 3.62,
+      "value": 1116.22,
+      "pct": 3.6,
       "sector": "Information Technology",
       "location": "Taiwan"
     },
     {
       "ticker": "AMZN",
       "name": "AMAZON.COM INC",
-      "value": 969.31,
-      "pct": 3.11,
+      "value": 961.91,
+      "pct": 3.1,
+      "sector": "Consumer Discretionary",
+      "location": "United States"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "TESLA INC",
+      "value": 656.29,
+      "pct": 2.12,
       "sector": "Consumer Discretionary",
       "location": "United States"
     },
     {
       "ticker": "HYNIX",
       "name": "Sk Hynix Inc",
-      "value": 664.6,
-      "pct": 2.13,
+      "value": 652.11,
+      "pct": 2.1,
       "sector": "Information Technology",
       "location": "Korea"
     },
     {
-      "ticker": "TSLA",
-      "name": "TESLA INC",
-      "value": 661.34,
-      "pct": 2.12,
-      "sector": "Consumer Discretionary",
-      "location": "United States"
-    },
-    {
       "ticker": "WMT",
       "name": "WALMART",
-      "value": 625.81,
+      "value": 621.03,
       "pct": 2.0,
       "sector": "Consumer Staples",
       "location": "United States"
@@ -99,31 +99,31 @@
     {
       "ticker": "META",
       "name": "META PLATFORMS CLASS A",
-      "value": 608.04,
+      "value": 603.4,
       "pct": 1.95,
+      "sector": "Communication",
+      "location": "United States"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "ALPHABET CLASS A",
+      "value": 562.26,
+      "pct": 1.81,
       "sector": "Communication",
       "location": "United States"
     },
     {
       "ticker": "ASML",
       "name": "Asml Holding Nv",
-      "value": 573.62,
-      "pct": 1.84,
+      "value": 560.93,
+      "pct": 1.81,
       "sector": "Information Technology",
       "location": "Europe"
     },
     {
-      "ticker": "GOOGL",
-      "name": "ALPHABET CLASS A",
-      "value": 566.58,
-      "pct": 1.81,
-      "sector": "Communication",
-      "location": "United States"
-    },
-    {
       "ticker": "SPCX",
       "name": "SPACE EXPLORATION TECHNOLOGIES COR",
-      "value": 550.79,
+      "value": 546.58,
       "pct": 1.76,
       "sector": "Communication",
       "location": "United States"
@@ -131,7 +131,7 @@
     {
       "ticker": "GOOG",
       "name": "ALPHABET CLASS C",
-      "value": 531.05,
+      "value": 526.99,
       "pct": 1.7,
       "sector": "Communication",
       "location": "United States"
@@ -139,15 +139,15 @@
     {
       "ticker": "INTC",
       "name": "Intel Corp",
-      "value": 522.67,
-      "pct": 1.67,
+      "value": 514.05,
+      "pct": 1.66,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "COST",
       "name": "COSTCO WHOLESALE CORP",
-      "value": 491.57,
+      "value": 487.81,
       "pct": 1.57,
       "sector": "Consumer Staples",
       "location": "United States"
@@ -155,31 +155,31 @@
     {
       "ticker": "AMAT",
       "name": "Applied Materials Inc",
-      "value": 452.86,
-      "pct": 1.45,
+      "value": 445.51,
+      "pct": 1.44,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "TXN",
       "name": "Texas Instruments Inc",
-      "value": 451.53,
-      "pct": 1.45,
+      "value": 444.25,
+      "pct": 1.43,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "LRCX",
       "name": "Lam Research Corp",
-      "value": 433.07,
-      "pct": 1.39,
+      "value": 426.06,
+      "pct": 1.37,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "CSCO",
       "name": "CISCO SYSTEMS INC",
-      "value": 359.3,
+      "value": 356.55,
       "pct": 1.15,
       "sector": "Information Technology",
       "location": "United States"
@@ -187,7 +187,7 @@
     {
       "ticker": "PLTR",
       "name": "PALANTIR TECHNOLOGIES CLASS A",
-      "value": 331.66,
+      "value": 329.13,
       "pct": 1.06,
       "sector": "Information Technology",
       "location": "United States"
@@ -195,31 +195,31 @@
     {
       "ticker": "KLAC",
       "name": "Kla Corp",
-      "value": 310.66,
-      "pct": 1.0,
+      "value": 305.62,
+      "pct": 0.99,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "ADI",
       "name": "Analog Devices Inc",
-      "value": 307.12,
-      "pct": 0.98,
+      "value": 302.22,
+      "pct": 0.97,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "QCOM",
       "name": "Qualcomm Inc",
-      "value": 285.14,
-      "pct": 0.91,
+      "value": 280.63,
+      "pct": 0.9,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "PANW",
       "name": "PALO ALTO NETWORKS",
-      "value": 280.33,
+      "value": 278.19,
       "pct": 0.9,
       "sector": "Information Technology",
       "location": "United States"
@@ -227,15 +227,15 @@
     {
       "ticker": "NFLX",
       "name": "NETFLIX",
-      "value": 238.87,
-      "pct": 0.77,
+      "value": 237.05,
+      "pct": 0.76,
       "sector": "Communication",
       "location": "United States"
     },
     {
       "ticker": "CRWD",
       "name": "CROWDSTRIKE HOLDINGS CLASS A",
-      "value": 236.9,
+      "value": 235.09,
       "pct": 0.76,
       "sector": "Information Technology",
       "location": "United States"
@@ -243,7 +243,7 @@
     {
       "ticker": "AMGN",
       "name": "AMGEN INC",
-      "value": 236.9,
+      "value": 235.09,
       "pct": 0.76,
       "sector": "Health Care",
       "location": "United States"
@@ -251,7 +251,7 @@
     {
       "ticker": "LIN",
       "name": "LINDE PLC",
-      "value": 232.95,
+      "value": 231.17,
       "pct": 0.75,
       "sector": "Materials",
       "location": "United States"
@@ -267,7 +267,7 @@
     {
       "ticker": "MRVL",
       "name": "Marvell Technology Inc",
-      "value": 209.9,
+      "value": 206.44,
       "pct": 0.67,
       "sector": "Information Technology",
       "location": "United States"
@@ -275,7 +275,7 @@
     {
       "ticker": "GILD",
       "name": "GILEAD SCIENCES",
-      "value": 207.29,
+      "value": 205.7,
       "pct": 0.66,
       "sector": "Health Care",
       "location": "United States"
@@ -283,7 +283,7 @@
     {
       "ticker": "PEP",
       "name": "PEPSICO",
-      "value": 193.47,
+      "value": 191.99,
       "pct": 0.62,
       "sector": "Consumer Staples",
       "location": "United States"
@@ -291,47 +291,47 @@
     {
       "ticker": "TMUS",
       "name": "T MOBILE US INC",
-      "value": 179.65,
-      "pct": 0.58,
+      "value": 178.28,
+      "pct": 0.57,
       "sector": "Communication",
       "location": "United States"
     },
     {
       "ticker": "SHOP",
       "name": "SHOPIFY SUBORDINATE VOTING CLASS A",
-      "value": 150.04,
+      "value": 148.89,
       "pct": 0.48,
       "sector": "Information Technology",
       "location": "Canada"
     },
     {
-      "ticker": "CDNS",
-      "name": "Cadence Design Systems Inc",
-      "value": 143.07,
-      "pct": 0.46,
-      "sector": "Information Technology",
+      "ticker": "ISRG",
+      "name": "INTUITIVE SURGICAL",
+      "value": 141.05,
+      "pct": 0.45,
+      "sector": "Health Care",
       "location": "United States"
     },
     {
-      "ticker": "ISRG",
-      "name": "INTUITIVE SURGICAL",
-      "value": 142.14,
-      "pct": 0.46,
-      "sector": "Health Care",
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems Inc",
+      "value": 140.77,
+      "pct": 0.45,
+      "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "SNPS",
       "name": "Synopsys Inc",
-      "value": 140.0,
-      "pct": 0.45,
+      "value": 137.74,
+      "pct": 0.44,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "VRTX",
       "name": "VERTEX PHARMACEUTICALS",
-      "value": 132.27,
+      "value": 131.26,
       "pct": 0.42,
       "sector": "Health Care",
       "location": "United States"
@@ -339,7 +339,7 @@
     {
       "ticker": "ADP",
       "name": "AUTOMATIC DATA PROCESSING INC",
-      "value": 120.42,
+      "value": 119.5,
       "pct": 0.39,
       "sector": "Industrials",
       "location": "United States"
@@ -347,16 +347,8 @@
     {
       "ticker": "SBUX",
       "name": "STARBUCKS CORP",
-      "value": 118.45,
+      "value": 117.54,
       "pct": 0.38,
-      "sector": "Consumer Discretionary",
-      "location": "United States"
-    },
-    {
-      "ticker": "BKNG",
-      "name": "BOOKING HOLDINGS",
-      "value": 110.55,
-      "pct": 0.35,
       "sector": "Consumer Discretionary",
       "location": "United States"
     },
@@ -364,14 +356,22 @@
       "ticker": "TENCENT",
       "name": "TENCENT HOLDINGS LTD",
       "value": 110.18,
-      "pct": 0.35,
+      "pct": 0.36,
       "sector": "Communication",
       "location": "China"
     },
     {
+      "ticker": "BKNG",
+      "name": "BOOKING HOLDINGS",
+      "value": 109.71,
+      "pct": 0.35,
+      "sector": "Consumer Discretionary",
+      "location": "United States"
+    },
+    {
       "ticker": "MAR",
       "name": "MARRIOTT INTERNATIONAL CLASS A",
-      "value": 106.6,
+      "value": 105.79,
       "pct": 0.34,
       "sector": "Consumer Discretionary",
       "location": "United States"
@@ -379,39 +379,39 @@
     {
       "ticker": "APP",
       "name": "APPLOVIN CLASS A",
-      "value": 106.6,
+      "value": 105.79,
       "pct": 0.34,
       "sector": "Communication",
       "location": "United States"
     },
     {
+      "ticker": "STX",
+      "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
+      "value": 103.83,
+      "pct": 0.33,
+      "sector": "Information Technology",
+      "location": "United States"
+    },
+    {
       "ticker": "MPWR",
       "name": "Monolithic Power Systems Inc",
-      "value": 105.16,
-      "pct": 0.34,
+      "value": 103.48,
+      "pct": 0.33,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "NXPI",
       "name": "Nxp Semiconductors Nv",
-      "value": 104.93,
-      "pct": 0.34,
+      "value": 103.29,
+      "pct": 0.33,
       "sector": "Information Technology",
       "location": "Europe"
     },
     {
-      "ticker": "STX",
-      "name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
-      "value": 104.63,
-      "pct": 0.34,
-      "sector": "Information Technology",
-      "location": "United States"
-    },
-    {
       "ticker": "WDC",
       "name": "WESTERN DIGITAL CORP",
-      "value": 94.76,
+      "value": 94.04,
       "pct": 0.3,
       "sector": "Information Technology",
       "location": "United States"
@@ -419,7 +419,7 @@
     {
       "ticker": "REGN",
       "name": "REGENERON PHARMACEUTICALS",
-      "value": 92.79,
+      "value": 92.08,
       "pct": 0.3,
       "sector": "Health Care",
       "location": "United States"
@@ -427,7 +427,7 @@
     {
       "ticker": "SNDK",
       "name": "SANDISK",
-      "value": 92.79,
+      "value": 92.08,
       "pct": 0.3,
       "sector": "Information Technology",
       "location": "United States"
@@ -435,7 +435,7 @@
     {
       "ticker": "FTNT",
       "name": "FORTINET",
-      "value": 92.79,
+      "value": 92.08,
       "pct": 0.3,
       "sector": "Information Technology",
       "location": "United States"
@@ -443,7 +443,7 @@
     {
       "ticker": "CSX",
       "name": "CSX",
-      "value": 90.81,
+      "value": 90.12,
       "pct": 0.29,
       "sector": "Industrials",
       "location": "United States"
@@ -451,7 +451,7 @@
     {
       "ticker": "CMCSA",
       "name": "COMCAST CLASS A",
-      "value": 88.84,
+      "value": 88.16,
       "pct": 0.28,
       "sector": "Communication",
       "location": "United States"
@@ -459,7 +459,7 @@
     {
       "ticker": "CTAS",
       "name": "CINTAS",
-      "value": 88.84,
+      "value": 88.16,
       "pct": 0.28,
       "sector": "Industrials",
       "location": "United States"
@@ -467,7 +467,7 @@
     {
       "ticker": "ADBE",
       "name": "ADOBE INC",
-      "value": 86.86,
+      "value": 86.2,
       "pct": 0.28,
       "sector": "Information Technology",
       "location": "United States"
@@ -475,7 +475,7 @@
     {
       "ticker": "MNST",
       "name": "MONSTER BEVERAGE",
-      "value": 86.86,
+      "value": 86.2,
       "pct": 0.28,
       "sector": "Consumer Staples",
       "location": "United States"
@@ -483,7 +483,7 @@
     {
       "ticker": "MDLZ",
       "name": "MONDELEZ INTERNATIONAL CLASS A",
-      "value": 84.89,
+      "value": 84.24,
       "pct": 0.27,
       "sector": "Consumer Staples",
       "location": "United States"
@@ -491,7 +491,7 @@
     {
       "ticker": "CEG",
       "name": "CONSTELLATION ENERGY CORP",
-      "value": 84.89,
+      "value": 84.24,
       "pct": 0.27,
       "sector": "Utilities",
       "location": "United States"
@@ -499,7 +499,7 @@
     {
       "ticker": "MRNA",
       "name": "MODERNA",
-      "value": 76.99,
+      "value": 76.4,
       "pct": 0.25,
       "sector": "Health Care",
       "location": "United States"
@@ -515,7 +515,7 @@
     {
       "ticker": "ORLY",
       "name": "OREILLY AUTOMOTIVE INC",
-      "value": 75.02,
+      "value": 74.45,
       "pct": 0.24,
       "sector": "Consumer Discretionary",
       "location": "United States"
@@ -523,7 +523,7 @@
     {
       "ticker": "INTU",
       "name": "INTUIT",
-      "value": 75.02,
+      "value": 74.45,
       "pct": 0.24,
       "sector": "Information Technology",
       "location": "United States"
@@ -531,7 +531,7 @@
     {
       "ticker": "ABNB",
       "name": "AIRBNB CLASS A",
-      "value": 71.07,
+      "value": 70.53,
       "pct": 0.23,
       "sector": "Consumer Discretionary",
       "location": "United States"
@@ -539,7 +539,7 @@
     {
       "ticker": "PDD",
       "name": "PDD HOLDINGS ADS",
-      "value": 70.66,
+      "value": 70.24,
       "pct": 0.23,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -547,7 +547,7 @@
     {
       "ticker": "MELI",
       "name": "MERCADOLIBRE",
-      "value": 69.1,
+      "value": 68.57,
       "pct": 0.22,
       "sector": "Consumer Discretionary",
       "location": "United States"
@@ -555,7 +555,7 @@
     {
       "ticker": "ROST",
       "name": "ROSS STORES INC",
-      "value": 69.1,
+      "value": 68.57,
       "pct": 0.22,
       "sector": "Consumer Discretionary",
       "location": "United States"
@@ -563,7 +563,7 @@
     {
       "ticker": "AEP",
       "name": "AMERICAN ELECTRIC POWER INC",
-      "value": 69.1,
+      "value": 68.57,
       "pct": 0.22,
       "sector": "Utilities",
       "location": "United States"
@@ -571,23 +571,23 @@
     {
       "ticker": "HON",
       "name": "HONEYWELL INTERNATIONAL INC",
-      "value": 67.12,
-      "pct": 0.22,
+      "value": 66.61,
+      "pct": 0.21,
       "sector": "Industrials",
       "location": "United States"
     },
     {
       "ticker": "ARM",
       "name": "ARM HOLDINGS AMERICAN DEPOSITARY S",
-      "value": 67.12,
-      "pct": 0.22,
+      "value": 66.61,
+      "pct": 0.21,
       "sector": "Information Technology",
       "location": "United Kingdom"
     },
     {
       "ticker": "DASH",
       "name": "DOORDASH CLASS A",
-      "value": 63.17,
+      "value": 62.69,
       "pct": 0.2,
       "sector": "Consumer Discretionary",
       "location": "United States"
@@ -595,15 +595,15 @@
     {
       "ticker": "TER",
       "name": "Teradyne Inc",
-      "value": 61.32,
-      "pct": 0.2,
+      "value": 60.31,
+      "pct": 0.19,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "FAST",
       "name": "FASTENAL",
-      "value": 59.22,
+      "value": 58.77,
       "pct": 0.19,
       "sector": "Industrials",
       "location": "United States"
@@ -611,7 +611,7 @@
     {
       "ticker": "ALAB",
       "name": "Astera Labs Inc",
-      "value": 57.47,
+      "value": 56.55,
       "pct": 0.18,
       "sector": "Information Technology",
       "location": "United States"
@@ -619,7 +619,7 @@
     {
       "ticker": "PCAR",
       "name": "PACCAR INC",
-      "value": 55.28,
+      "value": 54.85,
       "pct": 0.18,
       "sector": "Industrials",
       "location": "United States"
@@ -627,7 +627,7 @@
     {
       "ticker": "MCHP",
       "name": "Microchip Technology Inc",
-      "value": 54.39,
+      "value": 53.52,
       "pct": 0.17,
       "sector": "Information Technology",
       "location": "Europe"
@@ -635,7 +635,7 @@
     {
       "ticker": "IDXX",
       "name": "IDEXX LABORATORIES",
-      "value": 53.3,
+      "value": 52.9,
       "pct": 0.17,
       "sector": "Health Care",
       "location": "United States"
@@ -643,7 +643,7 @@
     {
       "ticker": "DDOG",
       "name": "DATADOG INC CLASS A",
-      "value": 53.3,
+      "value": 52.9,
       "pct": 0.17,
       "sector": "Information Technology",
       "location": "United States"
@@ -651,7 +651,7 @@
     {
       "ticker": "ADSK",
       "name": "AUTODESK",
-      "value": 51.33,
+      "value": 50.94,
       "pct": 0.16,
       "sector": "Information Technology",
       "location": "United States"
@@ -659,7 +659,7 @@
     {
       "ticker": "CCEP",
       "name": "COCA COLA EUROPACIFIC PARTNERS PLC",
-      "value": 51.33,
+      "value": 50.94,
       "pct": 0.16,
       "sector": "Consumer Staples",
       "location": "Europe"
@@ -667,7 +667,7 @@
     {
       "ticker": "XEL",
       "name": "XCEL ENERGY INC",
-      "value": 49.35,
+      "value": 48.98,
       "pct": 0.16,
       "sector": "Utilities",
       "location": "United States"
@@ -675,7 +675,7 @@
     {
       "ticker": "FANG",
       "name": "DIAMONDBACK ENERGY",
-      "value": 49.35,
+      "value": 48.98,
       "pct": 0.16,
       "sector": "Energy",
       "location": "United States"
@@ -683,7 +683,7 @@
     {
       "ticker": "KDP",
       "name": "KEURIG DR PEPPER INC",
-      "value": 47.38,
+      "value": 47.02,
       "pct": 0.15,
       "sector": "Consumer Staples",
       "location": "United States"
@@ -691,7 +691,7 @@
     {
       "ticker": "EXC",
       "name": "EXELON CORP",
-      "value": 47.38,
+      "value": 47.02,
       "pct": 0.15,
       "sector": "Utilities",
       "location": "United States"
@@ -699,7 +699,7 @@
     {
       "ticker": "HONA",
       "name": "HONEYWELL AEROSPACE INC",
-      "value": 47.38,
+      "value": 47.02,
       "pct": 0.15,
       "sector": "Industrials",
       "location": "United States"
@@ -715,7 +715,7 @@
     {
       "ticker": "PYPL",
       "name": "PAYPAL HOLDINGS",
-      "value": 45.41,
+      "value": 45.06,
       "pct": 0.15,
       "sector": "Financials",
       "location": "United States"
@@ -723,7 +723,7 @@
     {
       "ticker": "ROP",
       "name": "ROPER TECHNOLOGIES",
-      "value": 45.41,
+      "value": 45.06,
       "pct": 0.15,
       "sector": "Information Technology",
       "location": "United States"
@@ -731,7 +731,7 @@
     {
       "ticker": "BKR",
       "name": "BAKER HUGHES CLASS A",
-      "value": 45.41,
+      "value": 45.06,
       "pct": 0.15,
       "sector": "Energy",
       "location": "United States"
@@ -739,7 +739,7 @@
     {
       "ticker": "FER",
       "name": "FERROVIAL NV",
-      "value": 41.46,
+      "value": 41.14,
       "pct": 0.13,
       "sector": "Industrials",
       "location": "Europe"
@@ -747,7 +747,7 @@
     {
       "ticker": "LITE",
       "name": "LUMENTUM HOLDINGS",
-      "value": 41.46,
+      "value": 41.14,
       "pct": 0.13,
       "sector": "Information Technology",
       "location": "United States"
@@ -755,7 +755,7 @@
     {
       "ticker": "PAYX",
       "name": "PAYCHEX",
-      "value": 39.48,
+      "value": 39.18,
       "pct": 0.13,
       "sector": "Industrials",
       "location": "United States"
@@ -763,7 +763,7 @@
     {
       "ticker": "TTWO",
       "name": "TAKE TWO INTERACTIVE SOFTWARE",
-      "value": 39.48,
+      "value": 39.18,
       "pct": 0.13,
       "sector": "Communication",
       "location": "United States"
@@ -771,7 +771,7 @@
     {
       "ticker": "TRI",
       "name": "THOMSON REUTERS CORP",
-      "value": 39.48,
+      "value": 39.18,
       "pct": 0.13,
       "sector": "Industrials",
       "location": "Canada"
@@ -779,7 +779,7 @@
     {
       "ticker": "GEHC",
       "name": "GE HEALTHCARE TECHNOLOGIES",
-      "value": 37.51,
+      "value": 37.22,
       "pct": 0.12,
       "sector": "Health Care",
       "location": "United States"
@@ -787,7 +787,7 @@
     {
       "ticker": "ODFL",
       "name": "OLD DOMINION FREIGHT LINE",
-      "value": 33.56,
+      "value": 33.3,
       "pct": 0.11,
       "sector": "Industrials",
       "location": "United States"
@@ -795,7 +795,7 @@
     {
       "ticker": "WDAY",
       "name": "WORKDAY CLASS A",
-      "value": 33.56,
+      "value": 33.3,
       "pct": 0.11,
       "sector": "Information Technology",
       "location": "United States"
@@ -819,18 +819,10 @@
     {
       "ticker": "DXCM",
       "name": "DEXCOM INC",
-      "value": 29.61,
+      "value": 29.39,
       "pct": 0.09,
       "sector": "Health Care",
       "location": "United States"
-    },
-    {
-      "ticker": "STM",
-      "name": "Stmicroelectronics Nv",
-      "value": 28.63,
-      "pct": 0.09,
-      "sector": "Information Technology",
-      "location": "Europe"
     },
     {
       "ticker": "2317",
@@ -841,9 +833,17 @@
       "location": "Taiwan"
     },
     {
+      "ticker": "STM",
+      "name": "Stmicroelectronics Nv",
+      "value": 27.89,
+      "pct": 0.09,
+      "sector": "Information Technology",
+      "location": "Europe"
+    },
+    {
       "ticker": "MSTR",
       "name": "STRATEGY INC CLASS A",
-      "value": 27.64,
+      "value": 27.43,
       "pct": 0.09,
       "sector": "Information Technology",
       "location": "United States"
@@ -851,7 +851,7 @@
     {
       "ticker": "CPRT",
       "name": "COPART INC",
-      "value": 27.64,
+      "value": 27.43,
       "pct": 0.09,
       "sector": "Industrials",
       "location": "United States"
@@ -859,7 +859,7 @@
     {
       "ticker": "RKLB",
       "name": "ROCKET LAB CORP",
-      "value": 27.64,
+      "value": 27.43,
       "pct": 0.09,
       "sector": "Industrials",
       "location": "United States"
@@ -899,7 +899,7 @@
     {
       "ticker": "AXON",
       "name": "AXON ENTERPRISE",
-      "value": 23.69,
+      "value": 23.51,
       "pct": 0.08,
       "sector": "Industrials",
       "location": "United States"
@@ -915,7 +915,7 @@
     {
       "ticker": "ALNY",
       "name": "ALNYLAM PHARMACEUTICALS",
-      "value": 19.74,
+      "value": 19.59,
       "pct": 0.06,
       "sector": "Health Care",
       "location": "United States"
@@ -923,7 +923,7 @@
     {
       "ticker": "NBIS",
       "name": "NEBIUS NV CLASS A",
-      "value": 19.74,
+      "value": 19.59,
       "pct": 0.06,
       "sector": "Information Technology",
       "location": "Europe"
@@ -971,7 +971,7 @@
     {
       "ticker": "CRWV",
       "name": "COREWEAVE CLASS A",
-      "value": 17.77,
+      "value": 17.63,
       "pct": 0.06,
       "sector": "Information Technology",
       "location": "United States"
@@ -993,20 +993,20 @@
       "location": "Latin America"
     },
     {
-      "ticker": "ON",
-      "name": "On Semiconductor Corp",
-      "value": 16.52,
-      "pct": 0.05,
-      "sector": "Information Technology",
-      "location": "United States"
-    },
-    {
       "ticker": "VALE3",
       "name": "CIA VALE DO RIO DOCE SH",
       "value": 16.46,
       "pct": 0.05,
       "sector": "Materials",
       "location": "Latin America"
+    },
+    {
+      "ticker": "ON",
+      "name": "On Semiconductor Corp",
+      "value": 16.09,
+      "pct": 0.05,
+      "sector": "Information Technology",
+      "location": "United States"
     },
     {
       "ticker": "1120",
@@ -1019,7 +1019,7 @@
     {
       "ticker": "ENTG",
       "name": "Entegris Inc",
-      "value": 15.42,
+      "value": 15.02,
       "pct": 0.05,
       "sector": "Information Technology",
       "location": "United States"
@@ -8683,12 +8683,12 @@
     {
       "ticker": "USD",
       "name": "USD CASH",
-      "value": -0.13,
+      "value": -0.24,
       "pct": -0.0,
       "sector": "Cash",
       "location": "United States"
     }
   ],
-  "total_value": 31217.51,
-  "updated": "2026-12-06T11:05:31.464988"
+  "total_value": 31022.04,
+  "updated": "2026-12-07T12:19:22.878330"
 }
