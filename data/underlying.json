@@ -3,8 +3,8 @@
     {
       "ticker": "BTC",
       "name": "Bitcoin",
-      "value": 2534.36,
-      "pct": 8.22,
+      "value": 2518.1,
+      "pct": 8.18,
       "sector": "Crypto",
       "location": "Global"
     },
@@ -36,7 +36,7 @@
       "ticker": "AMD",
       "name": "Advanced Micro Devices Inc",
       "value": 1261.9,
-      "pct": 4.09,
+      "pct": 4.1,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -44,7 +44,7 @@
       "ticker": "AVGO",
       "name": "Broadcom Inc",
       "value": 1184.72,
-      "pct": 3.84,
+      "pct": 3.85,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -68,7 +68,7 @@
       "ticker": "AMZN",
       "name": "AMAZON.COM INC",
       "value": 953.66,
-      "pct": 3.09,
+      "pct": 3.1,
       "sector": "Consumer Discretionary",
       "location": "United States"
     },
@@ -220,7 +220,7 @@
       "ticker": "PANW",
       "name": "PALO ALTO NETWORKS",
       "value": 275.8,
-      "pct": 0.89,
+      "pct": 0.9,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -260,7 +260,7 @@
       "ticker": "SMSN",
       "name": "SAMSUNG ELECTRONICS LTD",
       "value": 214.16,
-      "pct": 0.69,
+      "pct": 0.7,
       "sector": "Information Technology",
       "location": "Korea"
     },
@@ -716,7 +716,7 @@
       "ticker": "PYPL",
       "name": "PAYPAL HOLDINGS",
       "value": 44.67,
-      "pct": 0.14,
+      "pct": 0.15,
       "sector": "Financials",
       "location": "United States"
     },
@@ -724,7 +724,7 @@
       "ticker": "ROP",
       "name": "ROPER TECHNOLOGIES",
       "value": 44.67,
-      "pct": 0.14,
+      "pct": 0.15,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -732,7 +732,7 @@
       "ticker": "BKR",
       "name": "BAKER HUGHES CLASS A",
       "value": 44.67,
-      "pct": 0.14,
+      "pct": 0.15,
       "sector": "Energy",
       "location": "United States"
     },
@@ -1036,7 +1036,7 @@
       "ticker": "ITUB4",
       "name": "ITAU UNIBANCO HOLDING PREF SA",
       "value": 13.86,
-      "pct": 0.04,
+      "pct": 0.05,
       "sector": "Financials",
       "location": "Latin America"
     },
@@ -8689,6 +8689,6 @@
       "location": "United States"
     }
   ],
-  "total_value": 30816.27,
-  "updated": "2026-12-12T17:29:57.197566"
+  "total_value": 30800.01,
+  "updated": "2026-12-13T16:49:08.323585"
 }
