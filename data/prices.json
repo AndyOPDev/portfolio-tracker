@@ -6,18 +6,20 @@
       "moneda": "EUR"
     },
     {
-      "ticker": "VVSM",
-      "precio": 82.5,
-      "moneda": "EUR"
-    },
-    {
       "ticker": "XNAS",
       "precio": 59.14,
-      "moneda": "EUR"
+      "moneda": "EUR",
+      "nota": "precio_anterior"
+    },
+    {
+      "ticker": "VVSM",
+      "precio": 82.5,
+      "moneda": "EUR",
+      "nota": "precio_anterior"
     },
     {
       "ticker": "BTC",
-      "precio": 42196.61,
+      "precio": 41741.41,
       "moneda": "EUR"
     }
   ]
