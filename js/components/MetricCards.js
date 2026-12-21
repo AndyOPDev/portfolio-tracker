@@ -27,8 +27,6 @@ export function MetricCards({ totalValue, totalInvested, totalPL, totalPLPct, re
   },
     h("div", {
       style: {
-        background: "#1C1C1E",
-        borderRadius: 16,
         padding: "20px 16px",
         display: "flex",
         flexDirection: "column",
@@ -87,7 +85,6 @@ export function MetricCards({ totalValue, totalInvested, totalPL, totalPLPct, re
         h("div", { style: {
           textAlign: isMobile ? "left" : "right",
           gridColumn: isMobile ? "1 / -1" : "auto",
-          borderTop: isMobile ? "1px solid #2C2C2E" : "none",
           paddingTop: isMobile ? 12 : 0
         } },
           h("div", { style: {

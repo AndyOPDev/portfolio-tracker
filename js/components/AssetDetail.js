@@ -247,7 +247,7 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
       : null;
 
     return h(DetailSheet, sheetProps,
-      h("div", { style: { background: "#1C1C1E", borderRadius: 16, padding: 20, marginBottom: 16, textAlign: "center" } },
+      h("div", { style: { padding: "20px 0 16px", marginBottom: 16, textAlign: "center" } },
         h("div", { style: { fontSize: 13, color: "#636366", marginBottom: 8 } }, "Precio actual"),
         h("div", { style: { display: "flex", justifyContent: "center", alignItems: "baseline", flexWrap: "wrap", columnGap: 16, rowGap: 4, marginBottom: 8 } },
           h("span", { style: { fontSize: 32, fontWeight: 700, color: "#FF9F0A" } }, `€${fmt(currentPriceEur)}`),
@@ -266,17 +266,17 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
         )
       ),
       
-      h("div", { style: { background: "#1C1C1E", borderRadius: 16, padding: 16, marginBottom: 16 } },
+      h("div", { style: { padding: "16px 0", marginBottom: 16 } },
         h("div", { style: { fontSize: 14, fontWeight: 600, color: "#fff", marginBottom: 12 } }, "Información"),
-        h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "0.5px solid #2C2C2E" } },
+        h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0" } },
           h("span", { style: { color: "#636366" } }, "Unidades"),
           h("span", { style: { color: "#fff" } }, asset.units.toFixed(6))
         ),
-        h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "0.5px solid #2C2C2E" } },
+        h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0" } },
           h("span", { style: { color: "#636366" } }, "Invertido"),
           h("span", { style: { color: "#fff" } }, `€${formatNumber(asset.totalInvested)}`)
         ),
-        h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "0.5px solid #2C2C2E" } },
+        h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0" } },
           h("span", { style: { color: "#636366" } }, "P&L realizado"),
           h("span", { style: { color: (asset.realizedPL || 0) >= 0 ? "#30D158" : "#FF375F" } },
             `${(asset.realizedPL || 0) >= 0 ? "+" : "-"}€${formatNumber(Math.abs(asset.realizedPL || 0))}`
@@ -288,7 +288,7 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
         )
       ),
       
-      h("div", { style: { background: "#1C1C1E", borderRadius: 16, padding: 16 } },
+      h("div", { style: { padding: "16px 0" } },
         h("div", { style: { fontSize: 14, fontWeight: 600, color: "#fff", marginBottom: 12 } }, "Enlaces de interés"),
         h("a", { href: "https://www.coingecko.com/es/coins/bitcoin", target: "_blank", style: { color: "#0A84FF", textDecoration: "none", display: "block", marginBottom: 8 } }, "CoinGecko →"),
         h("a", { href: "https://www.kraken.com/prices/bitcoin", target: "_blank", style: { color: "#0A84FF", textDecoration: "none", display: "block" } }, "Kraken →")
@@ -305,22 +305,6 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
   
   // Pantalla de holdings
   return h(DetailSheet, sheetProps,
-    h("div", { style: { background: "#1C1C1E", borderRadius: 16, padding: 16, marginBottom: 16 } },
-      h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "0.5px solid #2C2C2E" } },
-        h("span", { style: { color: "#636366" } }, "Unidades"),
-        h("span", { style: { color: "#fff" } }, asset.units.toFixed(2))
-      ),
-      h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "0.5px solid #2C2C2E" } },
-        h("span", { style: { color: "#636366" } }, "Invertido"),
-        h("span", { style: { color: "#fff" } }, `€${formatNumber(asset.totalInvested)}`)
-      ),
-      h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0" } },
-        h("span", { style: { color: "#636366" } }, "P&L realizado"),
-        h("span", { style: { color: (asset.realizedPL || 0) >= 0 ? "#30D158" : "#FF375F" } },
-          `${(asset.realizedPL || 0) >= 0 ? "+" : "-"}€${formatNumber(Math.abs(asset.realizedPL || 0))}`
-        )
-      )
-    ),
     // Tabla de holdings - Desktop
     !isMobile && h("div", { style: { display: "flex", padding: "8px 0", borderBottom: "1px solid #2C2C2E", fontSize: 12, fontWeight: 600, color: "#636366" } },
       h("div", { style: { flex: 2.5 } },
@@ -345,11 +329,9 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
         const truncatedName = truncate(toTitleCase(item.name), isMobile ? 35 : 60);
         const truncatedSector = truncate(item.sector, isMobile ? 35 : 60);
         const truncatedLocation = truncate(item.location, isMobile ? 35 : 60);
-        const isLast = i === displayedData.length - 1;
-        
         // Desktop layout
         if (!isMobile) {
-          return h("div", { key: item.ticker || i, role: onSelectCompany ? "button" : undefined, tabIndex: onSelectCompany ? 0 : undefined, onClick: () => openCompany(item), onKeyDown: (event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openCompany(item); } }, style: { display: "flex", alignItems: "center", padding: "10px 0", borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none", cursor: onSelectCompany ? "pointer" : "default" } },
+          return h("div", { key: item.ticker || i, role: onSelectCompany ? "button" : undefined, tabIndex: onSelectCompany ? 0 : undefined, onClick: () => openCompany(item), onKeyDown: (event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openCompany(item); } }, style: { display: "flex", alignItems: "center", padding: "10px 0", cursor: onSelectCompany ? "pointer" : "default" } },
             h("div", { style: { flex: 2.5, minWidth: 0 } },
               h("div", { style: { fontSize: 13, fontWeight: 500, color: "#fff", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", title: item.name } }, truncatedName)
             ),
@@ -366,7 +348,7 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
         }
         
         // Mobile layout - todo en línea con ancho fijo para location
-        return h("div", { key: item.ticker || i, role: onSelectCompany ? "button" : undefined, tabIndex: onSelectCompany ? 0 : undefined, onClick: () => openCompany(item), onKeyDown: (event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openCompany(item); } }, style: { padding: "12px 0", borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none", cursor: onSelectCompany ? "pointer" : "default" } },
+        return h("div", { key: item.ticker || i, role: onSelectCompany ? "button" : undefined, tabIndex: onSelectCompany ? 0 : undefined, onClick: () => openCompany(item), onKeyDown: (event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openCompany(item); } }, style: { padding: "12px 0", cursor: onSelectCompany ? "pointer" : "default" } },
           h("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 4 } },
             h("div", { style: { fontSize: 14, fontWeight: 600, color: "#fff", flex: 1, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", title: item.name } }, truncatedName),
             h("div", { style: { fontSize: 13, fontWeight: 500, color: "#fff", marginLeft: 8, flexShrink: 0 } }, `${item.weight.toFixed(2)}%`)
@@ -386,7 +368,7 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
     ),
     
     // Botón "Mostrar más"
-    totalHoldings > 100 && h("div", { style: { padding: "16px 0", textAlign: "center", borderTop: "1px solid #2C2C2E", marginTop: 8 } },
+    totalHoldings > 100 && h("div", { style: { padding: "16px 0", textAlign: "center", marginTop: 8 } },
       h("button", {
         onClick: () => setShowAll(!showAll),
         style: { background: "#2C2C2E", border: "none", borderRadius: 8, padding: "8px 20px", color: "#fff", cursor: "pointer", fontSize: 13 }

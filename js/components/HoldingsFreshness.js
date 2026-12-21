@@ -16,10 +16,9 @@ export function HoldingsFreshness({ items, history, historyError }) {
   return h("section", {
     "aria-label": "ETF holdings update status",
     style: {
-      background: "#1C1C1E",
-      borderRadius: 16,
-      padding: 16,
-      marginBottom: 12
+      padding: "16px 0",
+      marginBottom: 12,
+      borderTop: "1px solid #2C2C2E"
     }
   },
     h("div", {
@@ -55,9 +54,7 @@ export function HoldingsFreshness({ items, history, historyError }) {
             justifyContent: "space-between",
             gap: 12,
             minWidth: 0,
-            padding: "10px 12px",
-            background: "#242426",
-            borderRadius: 10,
+            padding: "10px 0 10px 10px",
             borderLeft: `3px solid ${status.color}`
           }
         },

@@ -38,16 +38,13 @@ export function DashboardTab({
     return fmt(units, isBTC ? 6 : 2);
   };
 
-  // Shared card background
-  const cardBg = { background: "#1C1C1E", borderRadius: 16 };
-
   const handleAssetClick = (asset) => {
     if (onSelectAsset) {
       onSelectAsset(asset);
     }
   };
 
-  const holdingsCard = h("div", { style: { ...cardBg, marginBottom: 12, overflow: "hidden" } },
+  const holdingsCard = h("div", { style: { marginBottom: 12, overflow: "hidden" } },
     // Holdings header
     h("div", { style: { fontSize: 16, fontWeight: 600, padding: "16px 16px 8px 16px" } }, "Holdings"),
 
@@ -70,8 +67,6 @@ export function DashboardTab({
       const isPositive = plAmount >= 0;
       const realizedPL = p.realizedPL || 0;
       const isRealizedPositive = realizedPL >= 0;
-      const isLast = i === sortedHoldings.length - 1;
-
       // Desktop layout
       if (!isMobile) {
         return h("div", { 
@@ -80,7 +75,6 @@ export function DashboardTab({
             display: "flex", 
             alignItems: "center", 
             padding: "12px 16px",
-            borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none",
             cursor: "pointer",
             transition: "background 0.15s ease"
           },
@@ -142,7 +136,6 @@ export function DashboardTab({
         key: p.ticker, 
         style: { 
           padding: "14px 16px",
-          borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none",
           cursor: "pointer",
           transition: "background 0.15s ease"
         },
@@ -201,7 +194,7 @@ export function DashboardTab({
     return h("div", null, holdingsCard, updatesSection);
   }
 
-  const closedCard = h("div", { style: { ...cardBg, marginBottom: 12, overflow: "hidden" } },
+  const closedCard = h("div", { style: { marginBottom: 12, overflow: "hidden" } },
     h("button", {
       type: "button",
       "aria-expanded": showClosedPositions,
@@ -226,14 +219,13 @@ export function DashboardTab({
         showClosedPositions ? "−" : "+"
       )
     ),
-    showClosedPositions && h("div", { style: { borderTop: "1px solid #2C2C2E" } },
+    showClosedPositions && h("div", null,
       closedPositions.map(p => {
         const positive = p.realizedPL >= 0;
         return h("div", {
           key: p.originalTicker,
           style: {
-            padding: "12px 16px",
-            borderBottom: "1px solid #2C2C2E"
+            padding: "12px 16px"
           }
         },
           h("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 } },

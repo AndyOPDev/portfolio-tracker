@@ -176,7 +176,7 @@ export function UnderlyingTab({ cardStyle, emptyCard, onSelectCompany, onSelectA
 
   return h("div", { style: { ...cardStyle, padding: "4px 16px" } },
     // Header with timestamp and filter info
-    h("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "baseline", padding: "12px 0", borderBottom: "1px solid #2C2C2E", marginBottom: 8, flexWrap: "wrap", gap: 8 } },
+    h("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "baseline", padding: "12px 0", marginBottom: 8, flexWrap: "wrap", gap: 8 } },
       h("div", { style: { display: "flex", alignItems: "baseline", gap: 12 } },
         h("div", { style: { fontSize: 16, fontWeight: 600, color: "#fff" } }, "Real Portfolio Breakdown"),
         h("div", { 
@@ -271,8 +271,6 @@ export function UnderlyingTab({ cardStyle, emptyCard, onSelectCompany, onSelectA
         const sectorColor = getSectorColor(sector);
         const locationColor = getLocationColor(location);
         const tickerColor = getTickerColor(item.ticker, sector);
-        const isLast = i === displayHoldings.length - 1;
-        
         const truncatedName = truncate(toTitleCase(item.name), isMobile ? 30 : 50);
         const truncatedSector = isMobile ? truncate(sector, 35) : sector;
         const truncatedLocation = isMobile ? truncate(location, 15) : location;
@@ -298,7 +296,6 @@ export function UnderlyingTab({ cardStyle, emptyCard, onSelectCompany, onSelectA
               display: "flex", 
               alignItems: "center",
               padding: "10px 0",
-              borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none",
               transition: "background 0.15s ease",
               cursor: onSelectCompany ? "pointer" : "default"
             },
@@ -341,7 +338,6 @@ export function UnderlyingTab({ cardStyle, emptyCard, onSelectCompany, onSelectA
           key: item.ticker, 
           style: { 
             padding: "14px 0",
-            borderBottom: !isLast ? "0.5px solid #2C2C2E" : "none",
             cursor: onSelectCompany ? "pointer" : "default"
           },
           role: onSelectCompany ? "button" : undefined,

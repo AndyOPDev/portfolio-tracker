@@ -25,13 +25,18 @@ export function calcPortfolio(movements) {
     const isBuy = m.way === "BUY";
     const isSell = m.way === "SELL";
     if (!isBuy && !isSell) return;
-    const normalizedNotes = String(m.notes || "").toLowerCase();
+    const normalizedNotes = String(m.notes || "")
+      .toLowerCase()
+      .replace(/[-_]+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
     const isTransfer = m.excludeFromPosition === true
       || (
         originalTicker === "BTC"
         && isSell
         && (
           normalizedNotes.includes("fee transfer")
+          || normalizedNotes.includes("fee sent wallet")
           || normalizedNotes.includes("cold wallet")
           || normalizedNotes.includes("coldwallet")
           || normalizedNotes.includes("transfer")

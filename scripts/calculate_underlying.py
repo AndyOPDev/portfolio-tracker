@@ -150,13 +150,17 @@ def calculate_underlying():
         if way not in ("BUY", "SELL"):
             continue
         ticker = str(m.get("ticker", "")).strip().upper()
-        notes = str(m.get("notes", "")).lower()
+        notes = " ".join(
+            str(m.get("notes", "")).lower().replace("_", " ").replace("-", " ").split()
+        )
         is_transfer = (
             m.get("excludeFromPosition") is True
             or (
                 ticker == "BTC"
                 and way == "SELL"
-                and any(term in notes for term in ("fee transfer", "cold wallet", "coldwallet", "transfer"))
+                and any(term in notes for term in (
+                    "fee transfer", "fee sent wallet", "cold wallet", "coldwallet", "transfer"
+                ))
             )
         )
         if is_transfer:

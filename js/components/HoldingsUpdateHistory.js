@@ -56,10 +56,7 @@ function etfStatusRow(ticker, item, runs, compact = false) {
       justifyContent: "space-between",
       alignItems: "flex-start",
       gap: 12,
-      padding: compact ? "9px 0" : "10px 12px",
-      borderBottom: compact ? "1px solid #2C2C2E" : "none",
-      background: compact ? "transparent" : "#242426",
-      borderRadius: compact ? 0 : 10
+      padding: compact ? "9px 0" : "10px 0"
     }
   },
     h("div", { style: { minWidth: 0 } },
@@ -92,7 +89,7 @@ export function HoldingsUpdateHistory({ history, error }) {
   const latestRun = runs[0];
   const providerFailures = countRecentProviderFailures(runs);
 
-  return h("div", { style: { marginTop: 12, borderTop: "1px solid #2C2C2E", paddingTop: 10 } },
+  return h("div", { style: { marginTop: 12, paddingTop: 10 } },
     h("button", {
         type: "button",
         "aria-expanded": expanded,
@@ -152,10 +149,10 @@ export function HoldingsUpdateHistory({ history, error }) {
                   `Provider failures in the last ${runs.length} run${runs.length === 1 ? "" : "s"}: `,
                   providerFailures.map(([provider, count]) => `${provider} (${count} run${count === 1 ? "" : "s"})`).join(" · ")
                 ),
-                h("div", { style: { marginTop: 14, borderTop: "1px solid #2C2C2E" } },
+                h("div", { style: { marginTop: 14 } },
                   runs.map((run, index) => h("div", {
                     key: run.completed_at || run.started_at || index,
-                    style: { paddingTop: 12, marginTop: 10, borderTop: index === 0 ? "none" : "1px solid #2C2C2E" }
+                    style: { paddingTop: 12, marginTop: 10 }
                   },
                     h("div", { style: { marginBottom: 4, fontSize: 11, fontWeight: 600, color: "#D1D1D6" } },
                       formatRunTime(run.completed_at || run.started_at)

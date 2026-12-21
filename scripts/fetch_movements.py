@@ -104,12 +104,13 @@ def fetch_movements_from_sheets():
                     fee_cur = values[11].strip()
 
                 notes = values[13].strip() if len(values) > 13 else ""
-                normalized_notes = " ".join(notes.lower().replace("_", " ").split())
+                normalized_notes = " ".join(notes.lower().replace("_", " ").replace("-", " ").split())
                 is_transfer = (
                     way == "SELL"
                     and ticker.upper() == "BTC"
                     and (
                         "fee transfer" in normalized_notes
+                        or "fee sent wallet" in normalized_notes
                         or "cold wallet" in normalized_notes
                         or "coldwallet" in normalized_notes
                         or "transfer" in normalized_notes

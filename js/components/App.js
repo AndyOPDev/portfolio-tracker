@@ -311,25 +311,19 @@ export function App() {
     setTab(nextTab);
   };
 
-  const cardStyle = { background: "#1C1C1E", borderRadius: 16, padding: "4px 16px", marginBottom: 12 };
-  const cardFlatStyle = { background: "#1C1C1E", borderRadius: 16, padding: 16, marginBottom: 12 };
-  const rowStyle = (border) => ({ display: "flex", alignItems: "center", padding: "13px 0", borderBottom: border ? "0.5px solid #2C2C2E" : "none" });
+  const cardStyle = { padding: "4px 16px", marginBottom: 12 };
+  const cardFlatStyle = { padding: 16, marginBottom: 12 };
   const emptyCard = (msg) => h("div", { style: { ...cardFlatStyle, textAlign: "center", padding: "40px 20px", color: "#636366", fontSize: 15 } }, msg);
   const isMobile = window.innerWidth < 768;
-  const tabBarStyle = isMobile
-    ? { display: "flex", gap: 6, margin: "0 16px 16px" }
-    : { position: "relative", display: "flex", background: "#1C1C1E", borderRadius: 12, padding: 3, margin: "0 16px 16px" };
+  const tabBarStyle = { display: "flex", gap: isMobile ? 6 : 24, margin: "0 16px 16px" };
   const segBtn = (active) => ({
-    position: "relative",
-    zIndex: 1,
     flex: 1,
     padding: isMobile ? "9px 2px" : "8px 4px",
-    border: isMobile ? `1px solid ${active ? "#0A84FF" : "#2C2C2E"}` : "none",
-    borderRadius: 10,
-    fontSize: isMobile ? 12 : 13,
-    fontWeight: active ? 600 : 400,
-    background: isMobile ? (active ? "#0A84FF" : "#1C1C1E") : "transparent",
-    color: active ? "#fff" : isMobile ? "#8E8E93" : "#636366",
+    border: "none",
+    fontSize: 14,
+    fontWeight: active ? 700 : 400,
+    background: "transparent",
+    color: active ? "#fff" : "#636366",
     transition: "color 0.2s ease, font-weight 0.2s ease",
     cursor: "pointer"
   });
@@ -357,21 +351,6 @@ export function App() {
       !isMobile && dataQualityAlert,
       !isMobile && metricCards,
       h("div", { style: tabBarStyle },
-        !isMobile && h("div", {
-          className: "tab-indicator",
-          "aria-hidden": "true",
-          style: {
-            position: "absolute",
-            top: 3,
-            bottom: 3,
-            left: 3,
-            width: "calc((100% - 6px) / 3)",
-            borderRadius: 10,
-            background: "#2C2C2E",
-            boxShadow: "0 1px 4px rgba(0,0,0,0.5)",
-            transform: `translateX(${tabIndex * 100}%)`
-          }
-        }),
         tabs.map(t => h("button", {
           key: t,
           type: "button",
@@ -392,7 +371,6 @@ export function App() {
             enriched,
             closedPositions,
             cardStyle,
-            rowStyle,
             emptyCard,
             onSelectAsset: setSelectedAsset,
             holdingsFreshness,
