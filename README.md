@@ -151,6 +151,14 @@ underlying.json:
   "total_value": 9876.54
 }
 
+## Data Validation
+
+The dashboard displays a persistent warning when imported or ETF holdings data needs attention. It checks that each ETF's holding weights total 100% within 0.5 percentage points, reports duplicate holdings with the same ticker and company name, and flags missing/invalid holding tickers or weights. Negative cash/derivative weights and the `Other/Cash` residual row are allowed.
+
+Movements imported from Google Sheets are checked for a valid date, ticker, transaction type, positive quantity and amount, non-negative fees, duplicate transactions, and a matching price. Invalid rows are excluded from calculations and recorded in `movements.json` under `validation_issues` so the app can show the source row and reason. If every imported row is invalid, the previous valid movements are retained while the warning is shown. Exact duplicate transactions are ignored after the first occurrence.
+
+ETF update history is stored in `data/holdings_update_history.json` and keeps the last 30 runs. At the bottom of the Dashboard, the ETF holdings card has a button to reveal the latest run and prior results, including provider fallback failures. Failed downloads are recorded while preserving the previous holdings CSV; the GitHub Actions run still reports a final failure after pushing the history.
+
 ## GitHub Actions Workflows
 
 - refresh_prices.yml: Every 30 minutes, updates prices.json (ETFs)

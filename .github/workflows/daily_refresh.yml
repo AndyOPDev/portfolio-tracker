@@ -32,6 +32,8 @@ jobs:
       
       # Fetch ETF holdings (diario porque los pesos cambian con precios)
       - name: Fetch ETF holdings
+        id: fetch_holdings
+        continue-on-error: true
         run: python scripts/fetch_holdings.py
       
       # Calculate underlying portfolio
@@ -46,3 +48,9 @@ jobs:
           git add data/
           git diff --quiet && git diff --staged --quiet || git commit -m "📊 Daily update $(date +'%Y-%m-%d')"
           git push
+
+      - name: Report ETF holdings fetch failures
+        if: steps.fetch_holdings.outcome == 'failure'
+        run: |
+          echo "One or more ETF holdings sources failed; see data/holdings_update_history.json"
+          exit 1

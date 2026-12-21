@@ -19,6 +19,10 @@ export const HOLDINGS_URLS = {
   VVSM: isLocal ? '/data/holdings/VVSM_holdings.csv' : 'https://raw.githubusercontent.com/AndyOPDev/portfolio-tracker/main/data/holdings/VVSM_holdings.csv'
 };
 
+export const HOLDINGS_UPDATE_HISTORY_URL = isLocal
+  ? '/data/holdings_update_history.json'
+  : 'https://raw.githubusercontent.com/AndyOPDev/portfolio-tracker/main/data/holdings_update_history.json';
+
 export const COMPANY_INFO_URL = isLocal
   ? '/data/company_info.json'
   : 'https://raw.githubusercontent.com/AndyOPDev/portfolio-tracker/main/data/company_info.json';

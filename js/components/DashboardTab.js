@@ -1,12 +1,30 @@
 import { getDisplayName, fmt, fmtEur, pct, formatNumber } from '../utils.js';
+import { HoldingsFreshness } from './HoldingsFreshness.js';
 
 const { createElement: h, useState } = React;
 
-export function DashboardTab({ enriched, closedPositions = [], cardStyle, emptyCard, onSelectAsset }) {
+export function DashboardTab({
+  enriched,
+  closedPositions = [],
+  cardStyle,
+  emptyCard,
+  onSelectAsset,
+  holdingsFreshness,
+  holdingsUpdateHistory,
+  holdingsUpdateHistoryError
+}) {
   const [showClosedPositions, setShowClosedPositions] = useState(false);
 
+  const updatesSection = h("div", { style: { marginTop: 16 } },
+    h(HoldingsFreshness, {
+      items: holdingsFreshness || [],
+      history: holdingsUpdateHistory,
+      historyError: holdingsUpdateHistoryError
+    })
+  );
+
   if (enriched.length === 0 && closedPositions.length === 0) {
-    return emptyCard("No positions found. Check your movements sheet.");
+    return h("div", null, emptyCard("No positions found. Check your movements sheet."), updatesSection);
   }
 
   // Sort by current value (highest first)
@@ -179,7 +197,9 @@ export function DashboardTab({ enriched, closedPositions = [], cardStyle, emptyC
     })
   );
 
-  if (closedPositions.length === 0) return holdingsCard;
+  if (closedPositions.length === 0) {
+    return h("div", null, holdingsCard, updatesSection);
+  }
 
   const closedCard = h("div", { style: { ...cardBg, marginBottom: 12, overflow: "hidden" } },
     h("button", {
@@ -242,5 +262,5 @@ export function DashboardTab({ enriched, closedPositions = [], cardStyle, emptyC
     )
   );
 
-  return h("div", null, holdingsCard, closedCard);
+  return h("div", null, holdingsCard, closedCard, updatesSection);
 }

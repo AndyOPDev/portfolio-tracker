@@ -305,20 +305,6 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
   
   // Pantalla de holdings
   return h(DetailSheet, sheetProps,
-    isMobile && formattedDate && h("div", {
-      style: {
-        marginBottom: 12,
-        padding: "10px 12px",
-        borderRadius: 10,
-        background: "#1C1C1E",
-        display: "flex",
-        justifyContent: "space-between",
-        alignItems: "center"
-      }
-    },
-      h("span", { style: { color: "#636366", fontSize: 12 } }, "Holdings update"),
-      h("span", { style: { color: "#fff", fontSize: 12, fontWeight: 600 } }, formattedDate)
-    ),
     h("div", { style: { background: "#1C1C1E", borderRadius: 16, padding: 16, marginBottom: 16 } },
       h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "0.5px solid #2C2C2E" } },
         h("span", { style: { color: "#636366" } }, "Unidades"),

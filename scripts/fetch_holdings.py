@@ -3,7 +3,11 @@ import requests
 import os
 import io
 import re
-from urllib.parse import urljoin
+import json
+import hashlib
+import sys
+from datetime import datetime, timezone
+from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
 
 # URLs de los holdings
@@ -26,6 +30,8 @@ FUND_PAGES = {
 }
 
 OUTPUT_DIR = "data/holdings"
+UPDATE_HISTORY_FILE = "data/holdings_update_history.json"
+UPDATE_HISTORY_LIMIT = 30
 
 
 # ------------------------
@@ -72,11 +78,20 @@ def classify_region(ticker):
     return REGION_MAP.get(ticker, "United States")
 
 
-def discover_blackrock_fallback_urls(etf_ticker):
+def provider_name(url):
+    return (urlparse(url).hostname or "unknown provider").removeprefix("www.")
+
+
+def discover_blackrock_fallback_urls(etf_ticker, attempts):
     page_url = FUND_PAGES.get(etf_ticker)
     if not page_url:
         return []
 
+    attempt = {
+        "provider": provider_name(page_url),
+        "method": "fallback discovery",
+        "status": "failed"
+    }
     try:
         response = requests.get(
             page_url,
@@ -98,18 +113,30 @@ def discover_blackrock_fallback_urls(etf_ticker):
                 if absolute_url not in discovered:
                     discovered.append(absolute_url)
 
+        if discovered:
+            attempt["status"] = "success"
+        else:
+            attempt["error"] = "No holdings fallback links found"
         print(f"   🔎 Discovered {len(discovered)} fallback link(s) for {etf_ticker}")
         return discovered
     except Exception as e:
+        attempt["error"] = str(e)[:240]
         print(f"   ⚠️ Could not discover fallback links for {etf_ticker}: {e}")
         return []
+    finally:
+        attempts.append(attempt)
 
 
 # ------------------------
 # BLACKROCK CSV
 # ------------------------
 
-def fetch_blackrock_csv(url, etf_ticker):
+def fetch_blackrock_csv(url, etf_ticker, attempt):
+    attempt.update({
+        "provider": provider_name(url),
+        "method": "holdings download",
+        "status": "failed"
+    })
     try:
         print(f"📊 Fetching {etf_ticker} holdings...")
 
@@ -127,8 +154,7 @@ def fetch_blackrock_csv(url, etf_ticker):
                 break
 
         if header_line_idx is None:
-            print(f"⚠️ No header found in {etf_ticker}")
-            return None
+            raise ValueError("Holdings CSV header not found")
 
         as_of = ""
         date_match = re.search(
@@ -151,8 +177,7 @@ def fetch_blackrock_csv(url, etf_ticker):
         location_col = find_column(df, ["Location", "Country"])
 
         if not ticker_col or not weight_col:
-            print(f"⚠️ Missing required columns in {etf_ticker}")
-            return None
+            raise ValueError("Holdings CSV is missing ticker or weight columns")
 
         holdings = []
 
@@ -181,10 +206,14 @@ def fetch_blackrock_csv(url, etf_ticker):
                 "as_of": as_of
             })
 
+        if not holdings:
+            raise ValueError("No valid holdings found")
+        attempt["status"] = "success"
         print(f"   ✅ Loaded {len(holdings)} holdings from {etf_ticker}")
         return holdings
 
     except Exception as e:
+        attempt["error"] = str(e)[:240]
         print(f"❌ Error fetching {etf_ticker}: {e}")
         return None
 
@@ -201,7 +230,12 @@ def find_header_row(df):
     return None
 
 
-def fetch_vaneck_xlsx(url, etf_ticker):
+def fetch_vaneck_xlsx(url, etf_ticker, attempt):
+    attempt.update({
+        "provider": provider_name(url),
+        "method": "holdings download",
+        "status": "failed"
+    })
     try:
         print(f"📊 Fetching {etf_ticker} holdings (VanEck)...")
 
@@ -221,8 +255,7 @@ def fetch_vaneck_xlsx(url, etf_ticker):
 
         header_row = find_header_row(raw_df)
         if header_row is None:
-            print("❌ Header not found in XLSX")
-            return None
+            raise ValueError("Holdings XLSX header not found")
 
         df = pd.read_excel(io.BytesIO(response.content), skiprows=header_row)
         df.columns = df.columns.str.strip()
@@ -235,8 +268,7 @@ def fetch_vaneck_xlsx(url, etf_ticker):
         weight_col = find_col(["%", "weight"])
 
         if not ticker_col or not weight_col:
-            print("⚠️ Missing required columns in VVSM")
-            return None
+            raise ValueError("Holdings XLSX is missing ticker or weight columns")
 
         holdings = []
 
@@ -266,10 +298,14 @@ def fetch_vaneck_xlsx(url, etf_ticker):
                     "as_of": as_of
             })
 
+        if not holdings:
+            raise ValueError("No valid holdings found")
+        attempt["status"] = "success"
         print(f"   ✅ Loaded {len(holdings)} holdings from {etf_ticker}")
         return holdings
 
     except Exception as e:
+        attempt["error"] = str(e)[:240]
         print(f"❌ Error fetching {etf_ticker}: {e}")
         return None
 
@@ -280,7 +316,7 @@ def fetch_vaneck_xlsx(url, etf_ticker):
 
 def save_holdings(holdings, etf_ticker):
     if not holdings:
-        return
+        raise ValueError(f"No holdings to save for {etf_ticker}")
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
@@ -291,6 +327,59 @@ def save_holdings(holdings, etf_ticker):
     df.to_csv(output_file, index=False)
 
     print(f"   💾 Saved to {output_file}")
+    return output_file
+
+
+def file_hash(path):
+    if not os.path.exists(path):
+        return None
+    with open(path, "rb") as file:
+        return hashlib.sha256(file.read()).hexdigest()
+
+
+def fetch_etf_holdings(etf_ticker, urls, attempts):
+    if etf_ticker == "VVSM":
+        attempt = {}
+        holdings = fetch_vaneck_xlsx(urls[0], etf_ticker, attempt)
+        attempts.append(attempt)
+        return holdings
+
+    holdings = None
+    for candidate_url in urls:
+        attempt = {}
+        holdings = fetch_blackrock_csv(candidate_url, etf_ticker, attempt)
+        attempts.append(attempt)
+        if holdings:
+            return holdings
+
+    for discovered_url in discover_blackrock_fallback_urls(etf_ticker, attempts):
+        if discovered_url in urls:
+            continue
+        attempt = {}
+        holdings = fetch_blackrock_csv(discovered_url, etf_ticker, attempt)
+        attempts.append(attempt)
+        if holdings:
+            return holdings
+
+    return None
+
+
+def append_update_history(run):
+    os.makedirs(os.path.dirname(UPDATE_HISTORY_FILE), exist_ok=True)
+    try:
+        with open(UPDATE_HISTORY_FILE, "r", encoding="utf-8") as file:
+            history = json.load(file)
+    except FileNotFoundError:
+        history = {"runs": []}
+
+    runs = history.get("runs", [])
+    if not isinstance(runs, list):
+        raise ValueError("Update history has an invalid runs field")
+    history["runs"] = [run, *runs][:UPDATE_HISTORY_LIMIT]
+
+    with open(UPDATE_HISTORY_FILE, "w", encoding="utf-8") as file:
+        json.dump(history, file, indent=2, ensure_ascii=False)
+        file.write("\n")
 
 
 # ------------------------
@@ -302,34 +391,61 @@ def main():
     print("🔄 FETCHING ETF HOLDINGS")
     print("=" * 50)
 
+    started_at = datetime.now(timezone.utc).isoformat()
+    run = {"started_at": started_at, "etfs": {}}
+    failed_etfs = []
+
     for etf_ticker, url in HOLDINGS_URLS.items():
         print(f"\n📈 Processing {etf_ticker}...")
+        output_file = os.path.join(OUTPUT_DIR, f"{etf_ticker}_holdings.csv")
+        previous_hash = file_hash(output_file)
+        attempts = []
+        status = "failed"
+        data_changed = False
+        as_of = None
 
-        if etf_ticker == "VVSM":
-            holdings = fetch_vaneck_xlsx(url[0], etf_ticker)
-        else:
-            candidate_urls = list(url)
-            holdings = None
-            for candidate_url in candidate_urls:
-                holdings = fetch_blackrock_csv(candidate_url, etf_ticker)
-                if holdings:
-                    break
+        try:
+            holdings = fetch_etf_holdings(etf_ticker, url, attempts)
+            if holdings:
+                output_file = save_holdings(holdings, etf_ticker)
+                data_changed = previous_hash != file_hash(output_file)
+                status = "updated" if data_changed else "unchanged"
+                as_of = holdings[0].get("as_of") or None
+            else:
+                failed_etfs.append(etf_ticker)
+                print(f"⚠️ All holdings sources failed for {etf_ticker}; previous CSV retained")
+        except Exception as e:
+            failed_etfs.append(etf_ticker)
+            attempts.append({
+                "provider": "local processing",
+                "method": "save holdings",
+                "status": "failed",
+                "error": str(e)[:240]
+            })
+            print(f"❌ Error processing {etf_ticker}: {e}")
 
-            if not holdings:
-                for discovered_url in discover_blackrock_fallback_urls(etf_ticker):
-                    if discovered_url in candidate_urls:
-                        continue
-                    holdings = fetch_blackrock_csv(discovered_url, etf_ticker)
-                    if holdings:
-                        break
+        run["etfs"][etf_ticker] = {
+            "status": status,
+            "checked_at": datetime.now(timezone.utc).isoformat(),
+            "provider": next(
+                (attempt["provider"] for attempt in reversed(attempts) if attempt.get("status") == "success"),
+                None
+            ),
+            "as_of": as_of,
+            "data_changed": data_changed,
+            "attempts": attempts
+        }
 
-        if holdings:
-            save_holdings(holdings, etf_ticker)
-
+    run["completed_at"] = datetime.now(timezone.utc).isoformat()
+    append_update_history(run)
     print("\n" + "=" * 50)
-    print("✅ Holdings fetch completed")
+    if failed_etfs:
+        print(f"⚠️ Holdings fetch failed for: {', '.join(failed_etfs)}")
+    else:
+        print("✅ Holdings fetch completed")
     print("=" * 50)
+    return 1 if failed_etfs else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

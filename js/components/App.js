@@ -1,5 +1,5 @@
 // App.js
-import { PRICES_URL, MOVEMENTS_URL, UNDERLYING_URL, HOLDINGS_URLS, COMPANY_INFO_URL, WORKER_URL, COLORS, COMPANY_TICKER_ALIASES } from '../config.js';
+import { PRICES_URL, MOVEMENTS_URL, UNDERLYING_URL, HOLDINGS_URLS, HOLDINGS_UPDATE_HISTORY_URL, COMPANY_INFO_URL, WORKER_URL, COLORS, COMPANY_TICKER_ALIASES } from '../config.js';
 import { getDisplayName, fmt, pct, formatNumber } from '../utils.js';
 import { calcPortfolio } from '../calculations.js';
 import { MetricCards } from './MetricCards.js';
@@ -9,42 +9,57 @@ import { UnderlyingTab } from './UnderlyingTab.js';
 import { AssetDetail } from './AssetDetail.js';
 import { CompanyDetail } from './CompanyDetail.js';
 import { getTickerColor } from '../config.js';
+import { DataQualityAlert } from './DataQualityAlert.js';
+import { parseHoldingsAsOf, validateHoldingsCsv, validateMovements } from '../dataValidation.js';
 
 const { createElement: h, useState, useEffect, useCallback } = React;
 
+const HOLDING_TICKERS = ["XNAS", "EMRG", "VVSM"];
+const WARNING_HOLDINGS_DAYS = 4;
 const STALE_HOLDINGS_DAYS = 7;
 
-function parseHoldingsAsOf(text) {
-  const lines = text.trim().split('\n');
-  if (lines.length < 2) return null;
+function getHoldingsAgeDays(date) {
+  const now = new Date();
+  const todayUtc = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  const asOfUtc = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate());
+  return Math.max(0, Math.floor((todayUtc - asOfUtc) / (24 * 60 * 60 * 1000)));
+}
 
-  const headers = lines[0].split(',').map(header => header.trim().replace(/"/g, '').toLowerCase());
-  const asOfIndex = headers.findIndex(header => header === 'as_of' || header.includes('as of'));
-  if (asOfIndex < 0) return null;
+function getHoldingsStatus(ageDays) {
+  if (ageDays >= STALE_HOLDINGS_DAYS) return "stale";
+  if (ageDays >= WARNING_HOLDINGS_DAYS) return "aging";
+  return "fresh";
+}
 
-  const values = lines[1].match(/("([^"]|"")*"|[^,]+)/g) || [];
-  const rawDate = (values[asOfIndex] || '').replace(/"/g, '').trim();
-  if (!rawDate) return null;
+async function fetchHoldingsFreshness(ticker) {
+  try {
+    const url = `${HOLDINGS_URLS[ticker]}?t=${Date.now()}`;
+    const response = await fetch(url, { cache: "no-store" });
+    if (!response.ok) throw new Error(`${ticker} holdings HTTP ${response.status}`);
 
-  let match = rawDate.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
-  if (match) return new Date(match[3], match[2] - 1, match[1]);
+    const text = await response.text();
+    const date = parseHoldingsAsOf(text);
+    if (!date) throw new Error(`${ticker} holdings have no valid as_of date`);
 
-  match = rawDate.match(/^(\d{1,2})[\/\-]([A-Za-z]{3})[\/\-](\d{4})$/);
-  if (match) {
-    const months = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
-    const month = months[match[2].toLowerCase()];
-    if (month !== undefined) return new Date(match[3], month, match[1]);
+    const ageDays = getHoldingsAgeDays(date);
+    return {
+      ticker,
+      date,
+      ageDays,
+      status: getHoldingsStatus(ageDays),
+      issues: validateHoldingsCsv(text, ticker)
+    };
+  } catch (error) {
+    console.error(`Could not read ${ticker} holdings freshness:`, error);
+    return {
+      ticker,
+      date: null,
+      ageDays: null,
+      status: "unavailable",
+      error: error.message,
+      issues: [`${ticker}: holdings data could not be validated (${error.message})`]
+    };
   }
-
-  const usMatch = rawDate.match(/^([A-Za-z]{3})\s+(\d{1,2}),?\s+(\d{4})$/);
-  if (usMatch) {
-    const months = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
-    const month = months[usMatch[1].toLowerCase()];
-    if (month !== undefined) return new Date(usMatch[3], month, usMatch[2]);
-  }
-
-  const parsed = new Date(rawDate);
-  return Number.isNaN(parsed.getTime()) ? null : parsed;
 }
 
 export function App() {
@@ -54,8 +69,12 @@ export function App() {
   const [positions, setPositions] = useState([]);
   const [realizedPL, setRealizedPL] = useState(0);
   const [closedPositions, setClosedPositions] = useState([]);
-  const [staleHoldings, setStaleHoldings] = useState([]);
-  const [holdingsAlertDismissed, setHoldingsAlertDismissed] = useState(false);
+  const [dataQualityIssues, setDataQualityIssues] = useState([]);
+  const [holdingsFreshness, setHoldingsFreshness] = useState(
+    HOLDING_TICKERS.map(ticker => ({ ticker, date: null, ageDays: null, status: "loading" }))
+  );
+  const [holdingsUpdateHistory, setHoldingsUpdateHistory] = useState(null);
+  const [holdingsUpdateHistoryError, setHoldingsUpdateHistoryError] = useState(null);
   const [underlying, setUnderlying] = useState([]);
   const [companyInfo, setCompanyInfo] = useState({});
   const [loading, setLoading] = useState(false);
@@ -138,22 +157,15 @@ export function App() {
     setLoading(true);
     setError(null);
     try {
-      const [pricesRes, movsRes, undRes, xnasRes, emrgRes, vvsmRes] = await Promise.all([
-        fetch(PRICES_URL),
-        fetch(MOVEMENTS_URL),
-        fetch(UNDERLYING_URL),
-        fetch(HOLDINGS_URLS.XNAS),
-        fetch(HOLDINGS_URLS.EMRG),
-        fetch(HOLDINGS_URLS.VVSM)
+      const [pricesRes, movsRes, undRes] = await Promise.all([
+        fetch(`${PRICES_URL}?t=${Date.now()}`, { cache: "no-store" }),
+        fetch(`${MOVEMENTS_URL}?t=${Date.now()}`, { cache: "no-store" }),
+        fetch(`${UNDERLYING_URL}?t=${Date.now()}`, { cache: "no-store" })
       ]);
 
       if (!pricesRes.ok) throw new Error(`Prices HTTP ${pricesRes.status}`);
       if (!movsRes.ok) throw new Error(`Movements HTTP ${movsRes.status}`);
       if (!undRes.ok) throw new Error(`Underlying HTTP ${undRes.status}`);
-      if (!xnasRes.ok) throw new Error(`XNAS holdings HTTP ${xnasRes.status}`);
-      if (!emrgRes.ok) throw new Error(`EMRG holdings HTTP ${emrgRes.status}`);
-      if (!vvsmRes.ok) throw new Error(`VVSM holdings HTTP ${vvsmRes.status}`);
-
       const lastModified = pricesRes.headers.get('last-modified');
       const gitHubDate = lastModified ? new Date(lastModified) : null;
       setLastGitHubUpdate(gitHubDate);
@@ -161,28 +173,15 @@ export function App() {
       const pricesData = await pricesRes.json();
       const movsData = await movsRes.json();
       const underlyingData = await undRes.json();
-      const holdingsText = await Promise.all([
-        xnasRes.text(),
-        emrgRes.text(),
-        vvsmRes.text()
-      ]);
-
-      const stale = ['XNAS', 'EMRG', 'VVSM'].map((ticker, index) => {
-        const date = parseHoldingsAsOf(holdingsText[index]);
-        if (!date) return null;
-
-        const ageInDays = Math.floor((Date.now() - date.getTime()) / (24 * 60 * 60 * 1000));
-        return ageInDays >= STALE_HOLDINGS_DAYS
-          ? { ticker, date, ageInDays }
-          : null;
-      }).filter(Boolean);
+      const freshness = await Promise.all(HOLDING_TICKERS.map(fetchHoldingsFreshness));
       const previewStaleHoldings = new URLSearchParams(window.location.search).get('previewStaleHoldings') === '1';
-      setStaleHoldings(previewStaleHoldings
+      setHoldingsFreshness(previewStaleHoldings
         ? [
-            { ticker: 'XNAS', date: new Date(2026, 11, 13), ageInDays: 8 },
-            { ticker: 'EMRG', date: new Date(2026, 11, 10), ageInDays: 11 }
+            { ticker: 'XNAS', date: new Date(2026, 11, 13), ageDays: 8, status: "stale" },
+            { ticker: 'EMRG', date: new Date(2026, 11, 10), ageDays: 11, status: "stale" },
+            { ticker: 'VVSM', date: new Date(2026, 11, 18), ageDays: 3, status: "fresh" }
           ]
-        : stale);
+        : freshness);
 
       const priceMap = {};
       (pricesData.precios || []).forEach(({ ticker, precio, moneda }) => {
@@ -197,6 +196,10 @@ export function App() {
       setRealizedPL(portfolio.realizedPL);
       setClosedPositions(portfolio.closedPositions);
       setUnderlying(underlyingData.underlying || []);
+      setDataQualityIssues([
+        ...freshness.flatMap(item => item.issues || []),
+        ...validateMovements(movsData.movements, movsData.validation_issues, pricesData.precios)
+      ]);
 
       console.log(`✅ Data loaded: ${Object.keys(priceMap).length} prices, ${(movsData.movements || []).length} movements`);
     } catch (e) {
@@ -209,6 +212,27 @@ export function App() {
   useEffect(() => {
     fetchAll();
     fetchLivePrices();
+  }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch(`${HOLDINGS_UPDATE_HISTORY_URL}?t=${Date.now()}`, { cache: "no-store" })
+      .then(response => {
+        if (!response.ok) throw new Error(`Update history HTTP ${response.status}`);
+        return response.json();
+      })
+      .then(history => {
+        if (!cancelled) {
+          setHoldingsUpdateHistory(history);
+          setHoldingsUpdateHistoryError(null);
+        }
+      })
+      .catch(error => {
+        console.error("Could not load ETF update history:", error);
+        if (!cancelled) setHoldingsUpdateHistoryError(error.message);
+      });
+
+    return () => { cancelled = true; };
   }, []);
 
   useEffect(() => {
@@ -299,37 +323,7 @@ export function App() {
   return h("div", { style: { minHeight: "100vh" } },
     h("div", { key: "portfolio-page", style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
       error && h("div", { style: { margin: "0 16px 12px", background: "#2C1A1A", borderRadius: 12, padding: "12px 14px", fontSize: 13, color: "#FF375F" } }, error),
-      staleHoldings.length > 0 && !holdingsAlertDismissed && h("div", {
-        role: "alert",
-        style: {
-          margin: "0 16px 12px",
-          background: "#2C2418",
-          border: "1px solid #5C4A25",
-          borderRadius: 12,
-          padding: "12px 14px",
-          display: "flex",
-          alignItems: "flex-start",
-          justifyContent: "space-between",
-          gap: 12,
-          color: "#FF9F0A",
-          fontSize: 13
-        }
-      },
-        h("div", null,
-          h("div", { style: { fontWeight: 700, marginBottom: 4 } }, "Holdings may be outdated"),
-          h("div", { style: { color: "#D7C58F", lineHeight: 1.4 } },
-            staleHoldings.map(item =>
-              `${item.ticker}: ${item.ageInDays} days since ${item.date.toLocaleDateString("es-ES")}`
-            ).join(" · ")
-          )
-        ),
-        h("button", {
-          type: "button",
-          "aria-label": "Cerrar alerta",
-          onClick: () => setHoldingsAlertDismissed(true),
-          style: { border: "none", background: "transparent", color: "#FF9F0A", fontSize: 18, lineHeight: 1, cursor: "pointer", padding: 0 }
-        }, "×")
-      ),
+      h(DataQualityAlert, { issues: dataQualityIssues }),
       h(MetricCards, {
         totalValue,
         totalInvested,
@@ -369,7 +363,17 @@ export function App() {
           key: tab,
           className: tabDirection > 0 ? "tab-content-forward" : tabDirection < 0 ? "tab-content-backward" : ""
         },
-          tab === "Dashboard" && h(DashboardTab, { enriched, closedPositions, cardStyle, rowStyle, emptyCard, onSelectAsset: setSelectedAsset }),
+          tab === "Dashboard" && h(DashboardTab, {
+            enriched,
+            closedPositions,
+            cardStyle,
+            rowStyle,
+            emptyCard,
+            onSelectAsset: setSelectedAsset,
+            holdingsFreshness,
+            holdingsUpdateHistory,
+            holdingsUpdateHistoryError
+          }),
           tab === "Distribution" && h(DistributionTab, { enriched, totalValue, cardFlatStyle, emptyCard, underlying }),
           tab === "Underlying" && h(UnderlyingTab, { cardStyle, emptyCard, onSelectCompany: setSelectedCompany, onSelectAsset: setSelectedAsset, bitcoinAsset: enriched.find(p => p.ticker === "BTC") })
         )
