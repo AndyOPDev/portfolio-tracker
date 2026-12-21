@@ -13,6 +13,12 @@ export const UNDERLYING_URL = isLocal
   ? '/data/underlying.json'
   : 'https://raw.githubusercontent.com/AndyOPDev/portfolio-tracker/main/data/underlying.json';
 
+export const HOLDINGS_URLS = {
+  XNAS: isLocal ? '/data/holdings/XNAS_holdings.csv' : 'https://raw.githubusercontent.com/AndyOPDev/portfolio-tracker/main/data/holdings/XNAS_holdings.csv',
+  EMRG: isLocal ? '/data/holdings/EMRG_holdings.csv' : 'https://raw.githubusercontent.com/AndyOPDev/portfolio-tracker/main/data/holdings/EMRG_holdings.csv',
+  VVSM: isLocal ? '/data/holdings/VVSM_holdings.csv' : 'https://raw.githubusercontent.com/AndyOPDev/portfolio-tracker/main/data/holdings/VVSM_holdings.csv'
+};
+
 export const COMPANY_INFO_URL = isLocal
   ? '/data/company_info.json'
   : 'https://raw.githubusercontent.com/AndyOPDev/portfolio-tracker/main/data/company_info.json';
