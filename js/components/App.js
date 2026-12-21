@@ -315,27 +315,49 @@ export function App() {
   const cardFlatStyle = { background: "#1C1C1E", borderRadius: 16, padding: 16, marginBottom: 12 };
   const rowStyle = (border) => ({ display: "flex", alignItems: "center", padding: "13px 0", borderBottom: border ? "0.5px solid #2C2C2E" : "none" });
   const emptyCard = (msg) => h("div", { style: { ...cardFlatStyle, textAlign: "center", padding: "40px 20px", color: "#636366", fontSize: 15 } }, msg);
-  const segBtn = (active) => ({ position: "relative", zIndex: 1, flex: 1, padding: "8px 4px", border: "none", borderRadius: 10, fontSize: 13, fontWeight: active ? 600 : 400, background: "transparent", color: active ? "#fff" : "#636366", transition: "color 0.2s ease, font-weight 0.2s ease", cursor: "pointer" });
+  const isMobile = window.innerWidth < 768;
+  const tabBarStyle = isMobile
+    ? { display: "flex", gap: 6, margin: "0 16px 16px" }
+    : { position: "relative", display: "flex", background: "#1C1C1E", borderRadius: 12, padding: 3, margin: "0 16px 16px" };
+  const segBtn = (active) => ({
+    position: "relative",
+    zIndex: 1,
+    flex: 1,
+    padding: isMobile ? "9px 2px" : "8px 4px",
+    border: isMobile ? `1px solid ${active ? "#0A84FF" : "#2C2C2E"}` : "none",
+    borderRadius: 10,
+    fontSize: isMobile ? 12 : 13,
+    fontWeight: active ? 600 : 400,
+    background: isMobile ? (active ? "#0A84FF" : "#1C1C1E") : "transparent",
+    color: active ? "#fff" : isMobile ? "#8E8E93" : "#636366",
+    transition: "color 0.2s ease, font-weight 0.2s ease",
+    cursor: "pointer"
+  });
 
   const companyTicker = selectedCompany?.ticker?.toUpperCase();
   const companyInfoTicker = COMPANY_TICKER_ALIASES[companyTicker] || companyTicker;
+  const errorAlert = error && h("div", {
+    style: { margin: "0 16px 12px", background: "#2C1A1A", borderRadius: 12, padding: "12px 14px", fontSize: 13, color: "#FF375F" }
+  }, error);
+  const dataQualityAlert = h(DataQualityAlert, { issues: dataQualityIssues });
+  const metricCards = h(MetricCards, {
+    totalValue,
+    totalInvested,
+    totalPL,
+    totalPLPct,
+    realizedPL,
+    hasLivePrices,
+    livePricesLoading,
+    livePricesError
+  });
 
   return h("div", { style: { minHeight: "100vh" } },
     h("div", { key: "portfolio-page", style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
-      error && h("div", { style: { margin: "0 16px 12px", background: "#2C1A1A", borderRadius: 12, padding: "12px 14px", fontSize: 13, color: "#FF375F" } }, error),
-      h(DataQualityAlert, { issues: dataQualityIssues }),
-      h(MetricCards, {
-        totalValue,
-        totalInvested,
-        totalPL,
-        totalPLPct,
-        realizedPL,
-        hasLivePrices,
-        livePricesLoading,
-        livePricesError
-      }),
-      h("div", { style: { position: "relative", display: "flex", background: "#1C1C1E", borderRadius: 12, padding: 3, margin: "0 16px 16px" } },
-        h("div", {
+      !isMobile && errorAlert,
+      !isMobile && dataQualityAlert,
+      !isMobile && metricCards,
+      h("div", { style: tabBarStyle },
+        !isMobile && h("div", {
           className: "tab-indicator",
           "aria-hidden": "true",
           style: {
@@ -358,11 +380,14 @@ export function App() {
           style: segBtn(tab === t)
         }, t))
       ),
+      isMobile && errorAlert,
+      isMobile && dataQualityAlert,
       h("div", { style: { padding: "0 16px", overflow: "hidden" } },
         h("div", {
           key: tab,
           className: tabDirection > 0 ? "tab-content-forward" : tabDirection < 0 ? "tab-content-backward" : ""
         },
+          tab === "Dashboard" && isMobile && metricCards,
           tab === "Dashboard" && h(DashboardTab, {
             enriched,
             closedPositions,

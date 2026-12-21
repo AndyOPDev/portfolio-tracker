@@ -22,7 +22,7 @@ export function MetricCards({ totalValue, totalInvested, totalPL, totalPLPct, re
 
   return h("div", {
     style: {
-      padding: "0 16px 16px"
+      padding: isMobile ? "0 0 16px" : "0 16px 16px"
     }
   },
     h("div", {
