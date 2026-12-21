@@ -12,6 +12,36 @@ const truncate = (text, maxLength) => {
   return text.slice(0, maxLength - 3) + "...";
 };
 
+function parseHoldingsDate(value) {
+  if (!value) return null;
+
+  const text = value.trim();
+  let match = text.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
+  if (match) return new Date(match[3], match[2] - 1, match[1]);
+
+  match = text.match(/^(\d{1,2})[\/\-]([A-Za-z]{3})[\/\-](\d{4})$/);
+  if (match) {
+    const months = {
+      jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5,
+      jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11
+    };
+    const month = months[match[2].toLowerCase()];
+    if (month !== undefined) return new Date(match[3], month, match[1]);
+  }
+
+  const usMatch = text.match(/^([A-Za-z]{3})\s+(\d{1,2}),?\s+(\d{4})$/);
+  if (usMatch) {
+    const months = {
+      jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5,
+      jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11
+    };
+    const month = months[usMatch[1].toLowerCase()];
+    if (month !== undefined) return new Date(usMatch[3], month, usMatch[2]);
+  }
+
+  return null;
+}
+
 export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioValue, stackLevel = 0 }) {
   const [holdings, setHoldings] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -86,6 +116,11 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
         const sectorIdx = headers.findIndex(h => h.includes('sector') || h.includes('Sector'));
         const locationIdx = headers.findIndex(h => h.includes('location') || h.includes('Location') || h.includes('country'));
         const weightIdx = headers.findIndex(h => h.includes('weight') || h.includes('Weight'));
+        const asOfIdx = headers.findIndex(h => h.toLowerCase().includes('as_of') || h.toLowerCase().includes('as of'));
+
+        const asOfValue = asOfIdx !== -1 ? lines[1]?.split(',')[asOfIdx]?.replace(/"/g, '') : null;
+        if (asOfValue) setCsvDate(parseHoldingsDate(asOfValue));
+        else setCsvDate(null);
         
         const data = [];
         for (let i = 1; i < lines.length; i++) {
@@ -270,6 +305,20 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
   
   // Pantalla de holdings
   return h(DetailSheet, sheetProps,
+    isMobile && formattedDate && h("div", {
+      style: {
+        marginBottom: 12,
+        padding: "10px 12px",
+        borderRadius: 10,
+        background: "#1C1C1E",
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center"
+      }
+    },
+      h("span", { style: { color: "#636366", fontSize: 12 } }, "Holdings update"),
+      h("span", { style: { color: "#fff", fontSize: 12, fontWeight: 600 } }, formattedDate)
+    ),
     h("div", { style: { background: "#1C1C1E", borderRadius: 16, padding: 16, marginBottom: 16 } },
       h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "0.5px solid #2C2C2E" } },
         h("span", { style: { color: "#636366" } }, "Unidades"),

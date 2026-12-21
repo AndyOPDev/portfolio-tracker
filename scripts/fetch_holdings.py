@@ -2,12 +2,27 @@ import pandas as pd
 import requests
 import os
 import io
+import re
+from urllib.parse import urljoin
+from bs4 import BeautifulSoup
 
 # URLs de los holdings
 HOLDINGS_URLS = {
-    "XNAS": "https://www.blackrock.com/uk/individual/products/253741/fund/1472631233320.ajax?fileType=csv&fileName=CNDX_holdings&dataType=fund",
-    "EMRG": "https://www.ishares.com/uk/professional/en/products/239637/ishares-msci-emerging-markets-etf/1506575576011.ajax?fileType=csv&fileName=EEM_holdings&dataType=fund",
-    "VVSM": "https://www.vaneck.com/uk/en/investments/semiconductor-etf/downloads/holdings/"
+    "XNAS": [
+        "https://www.blackrock.com/varnish-api/uk-retail01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=ishares-uk&locale=en_GB&portfolioId=253741&component=holdings&userType=individual"
+    ],
+    "EMRG": [
+        "https://www.blackrock.com/varnish-api/uk-retail01-product-data/product-data/api/v1/get-fund-document?appType=PRODUCT_PAGE&appSubType=ISHARES&targetSite=ishares-uk&locale=en_GB&portfolioId=239637&component=holdings&userType=institutional",
+        "https://www.ishares.com/us/products/239637/ishares-msci-emerging-markets-etf/latest-holdings.csv"
+    ],
+    "VVSM": [
+        "https://www.vaneck.com/uk/en/investments/semiconductor-etf/downloads/holdings/"
+    ]
+}
+
+FUND_PAGES = {
+    "XNAS": "https://www.ishares.com/uk/individual/en/products/253741/ishares-nasdaq-100-ucits-etf",
+    "EMRG": "https://www.ishares.com/uk/professional/en/products/239637/ishares-msci-emerging-markets-etf"
 }
 
 OUTPUT_DIR = "data/holdings"
@@ -57,6 +72,39 @@ def classify_region(ticker):
     return REGION_MAP.get(ticker, "United States")
 
 
+def discover_blackrock_fallback_urls(etf_ticker):
+    page_url = FUND_PAGES.get(etf_ticker)
+    if not page_url:
+        return []
+
+    try:
+        response = requests.get(
+            page_url,
+            headers={'User-Agent': 'Mozilla/5.0'},
+            timeout=30
+        )
+        response.raise_for_status()
+
+        soup = BeautifulSoup(response.text, "html.parser")
+        discovered = []
+        for anchor in soup.find_all("a", href=True):
+            href = anchor["href"].strip()
+            lower_href = href.lower()
+            if (
+                "latest-holdings.csv" in lower_href
+                or ("get-fund-document" in lower_href and "component=holdings" in lower_href)
+            ):
+                absolute_url = urljoin(response.url, href)
+                if absolute_url not in discovered:
+                    discovered.append(absolute_url)
+
+        print(f"   🔎 Discovered {len(discovered)} fallback link(s) for {etf_ticker}")
+        return discovered
+    except Exception as e:
+        print(f"   ⚠️ Could not discover fallback links for {etf_ticker}: {e}")
+        return []
+
+
 # ------------------------
 # BLACKROCK CSV
 # ------------------------
@@ -81,6 +129,15 @@ def fetch_blackrock_csv(url, etf_ticker):
         if header_line_idx is None:
             print(f"⚠️ No header found in {etf_ticker}")
             return None
+
+        as_of = ""
+        date_match = re.search(
+            r'Fund Holdings as of\s*,?\s*["]?([^"\n]+)',
+            content,
+            flags=re.IGNORECASE
+        )
+        if date_match:
+            as_of = date_match.group(1).strip().rstrip('"')
 
         csv_content = '\n'.join(lines[header_line_idx:])
         df = pd.read_csv(io.StringIO(csv_content))
@@ -120,7 +177,8 @@ def fetch_blackrock_csv(url, etf_ticker):
                 "name": name,
                 "weight_pct": round(weight, 2),
                 "sector": sector,
-                "location": location
+                "location": location,
+                "as_of": as_of
             })
 
         print(f"   ✅ Loaded {len(holdings)} holdings from {etf_ticker}")
@@ -150,7 +208,16 @@ def fetch_vaneck_xlsx(url, etf_ticker):
         response = requests.get(url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=30)
         response.raise_for_status()
 
-        raw_df = pd.read_excel(io.BytesIO(response.content), header=None)
+        workbook = pd.ExcelFile(io.BytesIO(response.content))
+        raw_df = pd.read_excel(workbook, header=None)
+
+        as_of = ""
+        for sheet_name in workbook.sheet_names:
+            date_match = re.search(r'asof[_-]?(\d{8})', str(sheet_name), re.IGNORECASE)
+            if date_match:
+                date_value = date_match.group(1)
+                as_of = f"{date_value[6:8]}/{date_value[4:6]}/{date_value[:4]}"
+                break
 
         header_row = find_header_row(raw_df)
         if header_row is None:
@@ -195,7 +262,8 @@ def fetch_vaneck_xlsx(url, etf_ticker):
                 "name": name,
                 "weight_pct": round(weight, 2),
                 "sector": "Information Technology",
-                "location": classify_region(ticker)
+                    "location": classify_region(ticker),
+                    "as_of": as_of
             })
 
         print(f"   ✅ Loaded {len(holdings)} holdings from {etf_ticker}")
@@ -238,9 +306,22 @@ def main():
         print(f"\n📈 Processing {etf_ticker}...")
 
         if etf_ticker == "VVSM":
-            holdings = fetch_vaneck_xlsx(url, etf_ticker)
+            holdings = fetch_vaneck_xlsx(url[0], etf_ticker)
         else:
-            holdings = fetch_blackrock_csv(url, etf_ticker)
+            candidate_urls = list(url)
+            holdings = None
+            for candidate_url in candidate_urls:
+                holdings = fetch_blackrock_csv(candidate_url, etf_ticker)
+                if holdings:
+                    break
+
+            if not holdings:
+                for discovered_url in discover_blackrock_fallback_urls(etf_ticker):
+                    if discovered_url in candidate_urls:
+                        continue
+                    holdings = fetch_blackrock_csv(discovered_url, etf_ticker)
+                    if holdings:
+                        break
 
         if holdings:
             save_holdings(holdings, etf_ticker)

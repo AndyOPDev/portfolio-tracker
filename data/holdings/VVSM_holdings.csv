@@ -1,27 +1,27 @@
-etf,ticker,name,weight_pct,sector,location
-VVSM,AVGO,Broadcom Inc,13.0,Information Technology,United States
-VVSM,AMD,Advanced Micro Devices Inc,11.65,Information Technology,United States
-VVSM,MU,Micron Technology Inc,10.19,Information Technology,United States
-VVSM,TSM,Taiwan Semiconductor Manufacturing Co L,9.99,Information Technology,Taiwan
-VVSM,SKHY,Sk Hynix Inc,8.39,Information Technology,Korea
-VVSM,ASML,Asml Holding Nv,8.28,Information Technology,Europe
-VVSM,NVDA,Nvidia Corp,7.5,Information Technology,United States
-VVSM,INTC,Intel Corp,4.19,Information Technology,United States
-VVSM,TXN,Texas Instruments Inc,3.69,Information Technology,United States
-VVSM,AMAT,Applied Materials Inc,3.6,Information Technology,United States
-VVSM,LRCX,Lam Research Corp,3.43,Information Technology,United States
-VVSM,KLAC,Kla Corp,2.54,Information Technology,United States
-VVSM,ADI,Analog Devices Inc,2.47,Information Technology,United States
-VVSM,QCOM,Qualcomm Inc,2.27,Information Technology,United States
-VVSM,MRVL,Marvell Technology Inc,1.99,Information Technology,United States
-VVSM,SNPS,Synopsys Inc,1.29,Information Technology,United States
-VVSM,CDNS,Cadence Design Systems Inc,1.25,Information Technology,United States
-VVSM,MPWR,Monolithic Power Systems Inc,0.91,Information Technology,United States
-VVSM,NXPI,Nxp Semiconductors Nv,0.78,Information Technology,Europe
-VVSM,TER,Teradyne Inc,0.53,Information Technology,United States
-VVSM,STM,Stmicroelectronics Nv,0.53,Information Technology,Europe
-VVSM,ALAB,Astera Labs Inc,0.5,Information Technology,United States
-VVSM,MCHP,Microchip Technology Inc,0.43,Information Technology,Europe
-VVSM,ON,On Semiconductor Corp,0.29,Information Technology,United States
-VVSM,ENTG,Entegris Inc,0.26,Information Technology,United States
-VVSM,--,Other/Cash,0.05,Information Technology,United States
+etf,ticker,name,weight_pct,sector,location,as_of
+VVSM,AVGO,Broadcom Inc,13.0,Information Technology,United States,18/12/2026
+VVSM,AMD,Advanced Micro Devices Inc,11.65,Information Technology,United States,18/12/2026
+VVSM,MU,Micron Technology Inc,10.19,Information Technology,United States,18/12/2026
+VVSM,TSM,Taiwan Semiconductor Manufacturing Co L,9.99,Information Technology,Taiwan,18/12/2026
+VVSM,SKHY,Sk Hynix Inc,8.39,Information Technology,Korea,18/12/2026
+VVSM,ASML,Asml Holding Nv,8.28,Information Technology,Europe,18/12/2026
+VVSM,NVDA,Nvidia Corp,7.5,Information Technology,United States,18/12/2026
+VVSM,INTC,Intel Corp,4.19,Information Technology,United States,18/12/2026
+VVSM,TXN,Texas Instruments Inc,3.69,Information Technology,United States,18/12/2026
+VVSM,AMAT,Applied Materials Inc,3.6,Information Technology,United States,18/12/2026
+VVSM,LRCX,Lam Research Corp,3.43,Information Technology,United States,18/12/2026
+VVSM,KLAC,Kla Corp,2.54,Information Technology,United States,18/12/2026
+VVSM,ADI,Analog Devices Inc,2.47,Information Technology,United States,18/12/2026
+VVSM,QCOM,Qualcomm Inc,2.27,Information Technology,United States,18/12/2026
+VVSM,MRVL,Marvell Technology Inc,1.99,Information Technology,United States,18/12/2026
+VVSM,SNPS,Synopsys Inc,1.29,Information Technology,United States,18/12/2026
+VVSM,CDNS,Cadence Design Systems Inc,1.25,Information Technology,United States,18/12/2026
+VVSM,MPWR,Monolithic Power Systems Inc,0.91,Information Technology,United States,18/12/2026
+VVSM,NXPI,Nxp Semiconductors Nv,0.78,Information Technology,Europe,18/12/2026
+VVSM,TER,Teradyne Inc,0.53,Information Technology,United States,18/12/2026
+VVSM,STM,Stmicroelectronics Nv,0.53,Information Technology,Europe,18/12/2026
+VVSM,ALAB,Astera Labs Inc,0.5,Information Technology,United States,18/12/2026
+VVSM,MCHP,Microchip Technology Inc,0.43,Information Technology,Europe,18/12/2026
+VVSM,ON,On Semiconductor Corp,0.29,Information Technology,United States,18/12/2026
+VVSM,ENTG,Entegris Inc,0.26,Information Technology,United States,18/12/2026
+VVSM,--,Other/Cash,0.05,Information Technology,United States,18/12/2026
