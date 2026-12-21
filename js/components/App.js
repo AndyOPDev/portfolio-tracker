@@ -1,7 +1,7 @@
 // App.js
 import { PRICES_URL, MOVEMENTS_URL, UNDERLYING_URL, COMPANY_INFO_URL, WORKER_URL, COLORS, COMPANY_TICKER_ALIASES } from '../config.js';
 import { getDisplayName, fmt, pct, formatNumber } from '../utils.js';
-import { calcPositions } from '../calculations.js';
+import { calcPortfolio } from '../calculations.js';
 import { MetricCards } from './MetricCards.js';
 import { DashboardTab } from './DashboardTab.js';
 import { DistributionTab } from './DistributionTab.js';
@@ -17,6 +17,8 @@ export function App() {
   const [tabDirection, setTabDirection] = useState(0);
   const [prices, setPrices] = useState({});
   const [positions, setPositions] = useState([]);
+  const [realizedPL, setRealizedPL] = useState(0);
+  const [closedPositions, setClosedPositions] = useState([]);
   const [underlying, setUnderlying] = useState([]);
   const [companyInfo, setCompanyInfo] = useState({});
   const [loading, setLoading] = useState(false);
@@ -125,7 +127,10 @@ export function App() {
       });
 
       setPrices(priceMap);
-      setPositions(calcPositions(movsData.movements || []));
+      const portfolio = calcPortfolio(movsData.movements || []);
+      setPositions(portfolio.positions);
+      setRealizedPL(portfolio.realizedPL);
+      setClosedPositions(portfolio.closedPositions);
       setUnderlying(underlyingData.underlying || []);
 
       console.log(`✅ Data loaded: ${Object.keys(priceMap).length} prices, ${(movsData.movements || []).length} movements`);
@@ -234,6 +239,7 @@ export function App() {
         totalInvested,
         totalPL,
         totalPLPct,
+        realizedPL,
         hasLivePrices,
         livePricesLoading,
         livePricesError
@@ -267,7 +273,7 @@ export function App() {
           key: tab,
           className: tabDirection > 0 ? "tab-content-forward" : tabDirection < 0 ? "tab-content-backward" : ""
         },
-          tab === "Dashboard" && h(DashboardTab, { enriched, cardStyle, rowStyle, emptyCard, onSelectAsset: setSelectedAsset }),
+          tab === "Dashboard" && h(DashboardTab, { enriched, closedPositions, cardStyle, rowStyle, emptyCard, onSelectAsset: setSelectedAsset }),
           tab === "Distribution" && h(DistributionTab, { enriched, totalValue, cardFlatStyle, emptyCard, underlying }),
           tab === "Underlying" && h(UnderlyingTab, { cardStyle, emptyCard, onSelectCompany: setSelectedCompany, onSelectAsset: setSelectedAsset, bitcoinAsset: enriched.find(p => p.ticker === "BTC") })
         )

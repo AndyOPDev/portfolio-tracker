@@ -214,7 +214,9 @@
       "quoteAmt": 1.42,
       "feeAmt": 0,
       "feeCur": "EUR",
-      "date": "2025-09-23"
+      "date": "2025-09-23",
+      "notes": "Fee transfer",
+      "excludeFromPosition": true
     },
     {
       "ticker": "IE00BYWYCC39",
@@ -727,7 +729,9 @@
       "quoteAmt": 0.17,
       "feeAmt": 0,
       "feeCur": "EUR",
-      "date": "2026-09-15"
+      "date": "2026-09-15",
+      "notes": "Fee transfer",
+      "excludeFromPosition": true
     },
     {
       "ticker": "BTC",
@@ -736,7 +740,9 @@
       "quoteAmt": 0.98,
       "feeAmt": 0,
       "feeCur": "EUR",
-      "date": "2026-09-15"
+      "date": "2026-09-15",
+      "notes": "Fee transfer",
+      "excludeFromPosition": true
     },
     {
       "ticker": "BTC",
@@ -872,9 +878,18 @@
       "feeAmt": 0,
       "feeCur": "EUR",
       "date": "2026-12-04"
+    },
+    {
+      "ticker": "IE00BYWYCC39",
+      "way": "SELL",
+      "baseAmt": 186.607141,
+      "quoteAmt": 3577.2588929700005,
+      "feeAmt": 0,
+      "feeCur": "EUR",
+      "date": "2026-12-21"
     }
   ],
-  "updated": "2026-12-05T06:25:38.578165",
+  "updated": "2026-12-21T16:51:02.383+01:00",
   "source": "google_sheets",
-  "total_movements": 97
+  "total_movements": 98
 }

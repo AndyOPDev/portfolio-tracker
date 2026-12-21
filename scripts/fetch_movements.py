@@ -1,6 +1,8 @@
 import requests
 import json
 import os
+import csv
+import io
 from datetime import datetime
 
 # ============================================
@@ -24,7 +26,7 @@ def fetch_movements_from_sheets():
         response = requests.get(MOVEMENTS_URL, timeout=30)
         response.raise_for_status()
         
-        lines = response.text.strip().split('\n')
+        lines = list(csv.reader(io.StringIO(response.text)))
         if len(lines) < 2:
             print("⚠️ No hay datos en la hoja")
             return []
@@ -33,12 +35,10 @@ def fetch_movements_from_sheets():
         movements = []
         errores = 0
         
-        for i, line in enumerate(lines[1:], start=2):
-            if not line.strip():
+        for i, values in enumerate(lines[1:], start=2):
+            if not values or not any(value.strip() for value in values):
                 continue
-            
-            values = line.split(',')
-            
+
             # Mapear columnas según el orden de tu CSV
             # 0: Date, 1: Way, 2: Base amount, 3: Base currency, 4: Base type, 
             # 5: Quote amount, 6: Quote currency, ...
@@ -76,6 +76,19 @@ def fetch_movements_from_sheets():
                         fee_amt = 0
                 if len(values) > 11 and values[11]:
                     fee_cur = values[11].strip()
+
+                notes = values[13].strip() if len(values) > 13 else ""
+                normalized_notes = " ".join(notes.lower().replace("_", " ").split())
+                is_transfer = (
+                    way == "SELL"
+                    and ticker.upper() == "BTC"
+                    and (
+                        "fee transfer" in normalized_notes
+                        or "cold wallet" in normalized_notes
+                        or "coldwallet" in normalized_notes
+                        or "transfer" in normalized_notes
+                    )
+                )
                 
                 # Si el ticker está vacío, intentar usar Base type
                 if not ticker or ticker == "":
@@ -88,7 +101,9 @@ def fetch_movements_from_sheets():
                     "quoteAmt": quote_amt,
                     "feeAmt": fee_amt,
                     "feeCur": fee_cur,
-                    "date": date
+                    "date": date,
+                    "notes": notes,
+                    "excludeFromPosition": is_transfer
                 }
                 movements.append(movement)
                 print(f"   ✅ Fila {i}: {ticker} - {way} - {base_amt} unidades - €{quote_amt}")

@@ -241,6 +241,12 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
           h("span", { style: { color: "#636366" } }, "Invertido"),
           h("span", { style: { color: "#fff" } }, `€${formatNumber(asset.totalInvested)}`)
         ),
+        h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "0.5px solid #2C2C2E" } },
+          h("span", { style: { color: "#636366" } }, "P&L realizado"),
+          h("span", { style: { color: (asset.realizedPL || 0) >= 0 ? "#30D158" : "#FF375F" } },
+            `${(asset.realizedPL || 0) >= 0 ? "+" : "-"}€${formatNumber(Math.abs(asset.realizedPL || 0))}`
+          )
+        ),
         h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0" } },
           h("span", { style: { color: "#636366" } }, "Valor actual"),
           h("span", { style: { color: "#fff" } }, `€${formatNumber(asset.currentValue)}`)
@@ -264,6 +270,22 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
   
   // Pantalla de holdings
   return h(DetailSheet, sheetProps,
+    h("div", { style: { background: "#1C1C1E", borderRadius: 16, padding: 16, marginBottom: 16 } },
+      h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "0.5px solid #2C2C2E" } },
+        h("span", { style: { color: "#636366" } }, "Unidades"),
+        h("span", { style: { color: "#fff" } }, asset.units.toFixed(2))
+      ),
+      h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "0.5px solid #2C2C2E" } },
+        h("span", { style: { color: "#636366" } }, "Invertido"),
+        h("span", { style: { color: "#fff" } }, `€${formatNumber(asset.totalInvested)}`)
+      ),
+      h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0" } },
+        h("span", { style: { color: "#636366" } }, "P&L realizado"),
+        h("span", { style: { color: (asset.realizedPL || 0) >= 0 ? "#30D158" : "#FF375F" } },
+          `${(asset.realizedPL || 0) >= 0 ? "+" : "-"}€${formatNumber(Math.abs(asset.realizedPL || 0))}`
+        )
+      )
+    ),
     // Tabla de holdings - Desktop
     !isMobile && h("div", { style: { display: "flex", padding: "8px 0", borderBottom: "1px solid #2C2C2E", fontSize: 12, fontWeight: 600, color: "#636366" } },
       h("div", { style: { flex: 2.5 } },

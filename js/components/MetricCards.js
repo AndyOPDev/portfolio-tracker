@@ -2,8 +2,11 @@ import { fmt, pct, formatNumber } from '../utils.js';
 
 const { createElement: h } = React;
 
-export function MetricCards({ totalValue, totalInvested, totalPL, totalPLPct, hasLivePrices, livePricesLoading, livePricesError }) {
+export function MetricCards({ totalValue, totalInvested, totalPL, totalPLPct, realizedPL, hasLivePrices, livePricesLoading, livePricesError }) {
   const isPositive = totalPL >= 0;
+  const isRealizedPositive = realizedPL >= 0;
+  const isMobile = window.innerWidth < 768;
+  const showMobileRealized = !isMobile || Math.abs(realizedPL) >= 0.005;
   
   // Determinar qué mostrar en el indicador de actualización
   let statusText = null;
@@ -57,8 +60,10 @@ export function MetricCards({ totalValue, totalInvested, totalPL, totalPLPct, ha
       h("div", {
         style: {
           display: "grid",
-          gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
-          gap: 12,
+          gridTemplateColumns: isMobile
+            ? (showMobileRealized ? "repeat(2, minmax(0, 1fr))" : "1fr")
+            : "repeat(3, minmax(0, 1fr))",
+          gap: isMobile ? 14 : 12,
           width: "100%",
           marginTop: 16,
           paddingTop: 14,
@@ -68,14 +73,37 @@ export function MetricCards({ totalValue, totalInvested, totalPL, totalPLPct, ha
       },
         h("div", null,
           h("div", { style: { fontSize: 11, color: "#636366", marginBottom: 5 } }, "Total invested"),
-          h("div", { style: { fontSize: 17, fontWeight: 600, color: "#fff" } }, `${formatNumber(totalInvested)} €`)
+          h("div", { style: { fontSize: isMobile ? 15 : 17, fontWeight: 600, color: "#fff" } }, `${formatNumber(totalInvested)} €`)
         ),
-        h("div", { style: { textAlign: "right" } },
-          h("div", { style: { fontSize: 11, color: "#636366", marginBottom: 5 } }, "Total P&L"),
-          h("div", { style: { display: "flex", justifyContent: "flex-end", alignItems: "center", flexWrap: "wrap", gap: 6 } },
+        showMobileRealized && h("div", { style: {
+          textAlign: isMobile ? "right" : "center",
+          gridColumn: isMobile ? "2" : "auto"
+        } },
+          h("div", { style: { fontSize: 11, color: "#636366", marginBottom: 5 } }, "Realized P&L"),
+          h("div", { style: { fontSize: isMobile ? 15 : 17, fontWeight: 700, color: isRealizedPositive ? "#30D158" : "#FF375F" } },
+            `${realizedPL >= 0 ? "+" : "-"}${formatNumber(Math.abs(realizedPL))} €`
+          )
+        ),
+        h("div", { style: {
+          textAlign: isMobile ? "left" : "right",
+          gridColumn: isMobile ? "1 / -1" : "auto",
+          borderTop: isMobile ? "1px solid #2C2C2E" : "none",
+          paddingTop: isMobile ? 12 : 0
+        } },
+          h("div", { style: {
+            display: "flex",
+            flexDirection: isMobile ? "row" : "column",
+            justifyContent: isMobile ? "space-between" : "flex-end",
+            alignItems: isMobile ? "center" : "flex-end",
+            gap: 8
+          } },
+            h("div", null,
+              h("div", { style: { fontSize: 11, color: "#636366", marginBottom: 5 } }, "Total P&L")
+            ),
+            h("div", { style: { display: "flex", justifyContent: "flex-end", alignItems: "center", flexWrap: "wrap", gap: 6 } },
             h("span", {
               style: {
-                fontSize: 17,
+                fontSize: isMobile ? 15 : 17,
                 fontWeight: 700,
                 color: isPositive ? "#30D158" : "#FF375F"
               }
@@ -90,6 +118,7 @@ export function MetricCards({ totalValue, totalInvested, totalPL, totalPLPct, ha
                 color: isPositive ? "#30D158" : "#FF375F"
               }
             }, pct(totalPLPct))
+            )
           )
         )
       )

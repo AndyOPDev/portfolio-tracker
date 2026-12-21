@@ -140,15 +140,53 @@ def calculate_underlying():
     # POSITIONS
     # ------------------------
     positions = {}
-    for m in movs.get("movements", []):
-        if m["way"] != "BUY":
+    movements = movs.get("movements", [])
+    movements = sorted(
+        movements,
+        key=lambda movement: str(movement.get("date", ""))
+    )
+    for m in movements:
+        way = str(m.get("way", "")).upper()
+        if way not in ("BUY", "SELL"):
             continue
-        t = normalize_etf(m["ticker"])
+        ticker = str(m.get("ticker", "")).strip().upper()
+        notes = str(m.get("notes", "")).lower()
+        is_transfer = (
+            m.get("excludeFromPosition") is True
+            or (
+                ticker == "BTC"
+                and way == "SELL"
+                and any(term in notes for term in ("fee transfer", "cold wallet", "coldwallet", "transfer"))
+            )
+        )
+        if is_transfer:
+            continue
+        t = normalize_etf(ticker)
         if t not in positions:
             positions[t] = {"units": 0, "invested": 0}
-        positions[t]["units"] += m["baseAmt"]
-        positions[t]["invested"] += m["quoteAmt"]
 
+        base_amt = float(m.get("baseAmt", 0) or 0)
+        quote_amt = float(m.get("quoteAmt", 0) or 0)
+        fee_amt = float(m.get("feeAmt", 0) or 0)
+        fee_cur = str(m.get("feeCur", "EUR")).strip().upper()
+
+        if way == "BUY":
+            units_received = base_amt - fee_amt if fee_cur == ticker else base_amt
+            invested = quote_amt + fee_amt if fee_cur == "EUR" else quote_amt
+            positions[t]["units"] += units_received
+            positions[t]["invested"] += invested
+        else:
+            units_disposed = base_amt + fee_amt if fee_cur == ticker else base_amt
+            positions[t]["units"] = max(
+                positions[t]["units"] - units_disposed,
+                0
+            )
+
+    positions = {
+        ticker: position
+        for ticker, position in positions.items()
+        if position["units"] > 0.000001
+    }
     print("📊 ETFs en cartera:", list(positions.keys()))
 
     # ------------------------
