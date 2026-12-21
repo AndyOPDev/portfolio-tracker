@@ -325,7 +325,7 @@ export function App() {
     flex: 1,
     padding: isMobile ? "9px 2px" : "8px 4px",
     border: "none",
-    fontSize: 14,
+    fontSize: 16,
     fontWeight: active ? 700 : 400,
     background: "transparent",
     color: active ? "#fff" : "#636366",
