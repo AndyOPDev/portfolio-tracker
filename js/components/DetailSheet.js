@@ -187,7 +187,7 @@ export function DetailSheet({ title, ticker, tickerColor = "#8e8e93", headerRigh
           className: "detail-sheet-handle",
           role: "button",
           tabIndex: 0,
-          "aria-label": "Desliza hacia abajo para volver",
+          "aria-label": "Swipe down to go back",
           onPointerDown: startDrag,
           onPointerMove: moveDrag,
           onPointerUp: finishDrag,
@@ -240,7 +240,7 @@ export function DetailSheet({ title, ticker, tickerColor = "#8e8e93", headerRigh
             }
           },
             h("span", { "aria-hidden": "true", style: { fontSize: 24, lineHeight: "16px" } }, "‹"),
-            h("span", null, "Volver")
+            h("span", null, "Back")
           ),
           h("div", { style: { minWidth: 0 } },
             h("div", {

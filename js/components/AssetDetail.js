@@ -241,6 +241,8 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
   
   // Pantalla de Bitcoin
   if (asset.ticker === 'BTC') {
+    const realizedPL = asset.realizedPL || 0;
+    const showRealizedPL = Math.abs(realizedPL) >= 0.005;
     const currentPriceEur = asset.currentPrice || (asset.units > 0 ? asset.currentValue / asset.units : 0);
     const avgPriceUsd = btcUsdPrice !== null && currentPriceEur > 0
       ? asset.avgPrice * btcUsdPrice / currentPriceEur
@@ -248,51 +250,44 @@ export function AssetDetail({ asset, onDismiss, onSelectCompany, totalPortfolioV
 
     return h(DetailSheet, sheetProps,
       h("div", { style: { padding: "20px 0 16px", marginBottom: 16, textAlign: "center" } },
-        h("div", { style: { fontSize: 13, color: "#636366", marginBottom: 8 } }, "Precio actual"),
+        h("div", { style: { fontSize: 13, color: "#636366", marginBottom: 8 } }, "Current price"),
         h("div", { style: { display: "flex", justifyContent: "center", alignItems: "baseline", flexWrap: "wrap", columnGap: 16, rowGap: 4, marginBottom: 8 } },
-          h("span", { style: { fontSize: 32, fontWeight: 700, color: "#FF9F0A" } }, `€${fmt(currentPriceEur)}`),
-          h("span", { style: { fontSize: 32, fontWeight: 700, color: "#fff" } }, btcUsdPrice === null ? "$—" : `$${fmt(btcUsdPrice)}`)
+          h("span", { style: { fontSize: 32, fontWeight: 700, color: "#FF9F0A" } }, `€${fmt(currentPriceEur, 0)}`),
+          h("span", { style: { fontSize: 32, fontWeight: 700, color: "#fff" } }, btcUsdPrice === null ? "$—" : `$${fmt(btcUsdPrice, 0)}`)
         ),
         h("div", { style: { fontSize: 14, color: asset.pl >= 0 ? "#30D158" : "#FF375F" } },
           `${asset.pl >= 0 ? "+" : "-"}€${formatNumber(Math.abs(asset.pl))} (${asset.plPct.toFixed(2)}%)`
         ),
         h("div", { style: { marginTop: 16, paddingTop: 14, borderTop: "1px solid #2C2C2E" } },
-          h("div", { style: { fontSize: 13, color: "#636366", marginBottom: 8 } }, "Precio de compra medio"),
+          h("div", { style: { fontSize: 13, color: "#636366", marginBottom: 8 } }, "Average purchase price"),
           h("div", { style: { display: "flex", justifyContent: "center", flexWrap: "wrap", gap: 16, fontSize: 16, fontWeight: 600, color: "#fff" } },
-            h("span", null, `€${fmt(asset.avgPrice)}`),
-            h("span", null, avgPriceUsd === null ? "$—" : `$${fmt(avgPriceUsd)}`)
-          ),
-          h("div", { style: { fontSize: 11, color: "#636366", marginTop: 6 } }, "USD convertido al tipo actual BTC/USD y BTC/EUR")
+            h("span", null, `€${fmt(asset.avgPrice, 0)}`),
+            h("span", null, avgPriceUsd === null ? "$—" : `$${fmt(avgPriceUsd, 0)}`)
+          )
         )
       ),
       
       h("div", { style: { padding: "16px 0", marginBottom: 16 } },
-        h("div", { style: { fontSize: 14, fontWeight: 600, color: "#fff", marginBottom: 12 } }, "Información"),
+        h("div", { style: { fontSize: 14, fontWeight: 600, color: "#fff", marginBottom: 12 } }, "Information"),
         h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0" } },
-          h("span", { style: { color: "#636366" } }, "Unidades"),
+          h("span", { style: { color: "#636366" } }, "Units"),
           h("span", { style: { color: "#fff" } }, asset.units.toFixed(6))
         ),
         h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0" } },
-          h("span", { style: { color: "#636366" } }, "Invertido"),
+          h("span", { style: { color: "#636366" } }, "Invested"),
           h("span", { style: { color: "#fff" } }, `€${formatNumber(asset.totalInvested)}`)
         ),
-        h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0" } },
-          h("span", { style: { color: "#636366" } }, "P&L realizado"),
-          h("span", { style: { color: (asset.realizedPL || 0) >= 0 ? "#30D158" : "#FF375F" } },
-            `${(asset.realizedPL || 0) >= 0 ? "+" : "-"}€${formatNumber(Math.abs(asset.realizedPL || 0))}`
+        showRealizedPL && h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0" } },
+          h("span", { style: { color: "#636366" } }, "Realized P&L"),
+          h("span", { style: { color: realizedPL >= 0 ? "#30D158" : "#FF375F" } },
+            `${realizedPL >= 0 ? "+" : "-"}€${formatNumber(Math.abs(realizedPL))}`
           )
         ),
         h("div", { style: { display: "flex", justifyContent: "space-between", padding: "8px 0" } },
-          h("span", { style: { color: "#636366" } }, "Valor actual"),
+          h("span", { style: { color: "#636366" } }, "Current value"),
           h("span", { style: { color: "#fff" } }, `€${formatNumber(asset.currentValue)}`)
         )
       ),
-      
-      h("div", { style: { padding: "16px 0" } },
-        h("div", { style: { fontSize: 14, fontWeight: 600, color: "#fff", marginBottom: 12 } }, "Enlaces de interés"),
-        h("a", { href: "https://www.coingecko.com/es/coins/bitcoin", target: "_blank", style: { color: "#0A84FF", textDecoration: "none", display: "block", marginBottom: 8 } }, "CoinGecko →"),
-        h("a", { href: "https://www.kraken.com/prices/bitcoin", target: "_blank", style: { color: "#0A84FF", textDecoration: "none", display: "block" } }, "Kraken →")
-      )
     );
   }
   
