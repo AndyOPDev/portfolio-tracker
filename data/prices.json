@@ -1,8 +1,8 @@
 {
   "precios": [
     {
-      "ticker": "IE00BYWYCC39",
-      "precio": 18.45,
+      "ticker": "BTC",
+      "precio": 42188.0,
       "moneda": "EUR"
     },
     {
@@ -16,8 +16,8 @@
       "moneda": "EUR"
     },
     {
-      "ticker": "BTC",
-      "precio": 42092.36,
+      "ticker": "IE00BYWYCC39",
+      "precio": 18.45,
       "moneda": "EUR"
     }
   ]
