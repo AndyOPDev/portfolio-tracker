@@ -318,7 +318,8 @@ export function App() {
   const tabBarStyle = {
     display: "flex",
     gap: isMobile ? 6 : 24,
-    margin: isMobile ? "env(safe-area-inset-top) 16px 16px" : "0 16px 16px"
+    margin: "0 16px 16px",
+    paddingTop: isMobile ? "max(24px, calc(env(safe-area-inset-top) + 8px))" : 0
   };
   const segBtn = (active) => ({
     flex: 1,

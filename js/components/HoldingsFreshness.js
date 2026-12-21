@@ -1,6 +1,6 @@
 import { HoldingsUpdateHistory } from './HoldingsUpdateHistory.js';
 
-const { createElement: h } = React;
+const { createElement: h, useState } = React;
 
 const STATUS_STYLES = {
   fresh: { color: "#30D158", label: "Fresh" },
@@ -11,25 +11,41 @@ const STATUS_STYLES = {
 };
 
 export function HoldingsFreshness({ items, history, historyError }) {
+  const [expanded, setExpanded] = useState(false);
   const isMobile = window.innerWidth < 768;
 
   return h("section", {
     "aria-label": "ETF holdings update status",
     style: {
-      padding: "16px 0",
+      padding: "12px 0 0",
       margin: "0 16px 12px",
       borderTop: "1px solid #2C2C2E"
     }
   },
-    h("div", {
+    h("button", {
+      type: "button",
+      "aria-expanded": expanded,
+      "aria-controls": expanded ? "holdings-freshness-content" : undefined,
+      onClick: () => setExpanded(!expanded),
       style: {
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "space-between",
+        width: "100%",
+        border: "none",
+        background: "transparent",
+        padding: "4px 0 12px",
+        textAlign: "left",
         fontSize: 14,
         fontWeight: 600,
-        color: "#fff",
-        marginBottom: 12
+        color: "#fff"
       }
-    }, "ETF holdings update"),
-    h("div", {
+    },
+      h("span", null, "ETF holdings update"),
+      h("span", { "aria-hidden": "true", style: { color: "#636366", fontSize: 18 } }, expanded ? "−" : "+")
+    ),
+    expanded && h("div", {
+      id: "holdings-freshness-content",
       style: {
         display: "grid",
         gridTemplateColumns: isMobile ? "1fr" : "repeat(3, minmax(0, 1fr))",
@@ -78,6 +94,6 @@ export function HoldingsFreshness({ items, history, historyError }) {
         );
       })
     ),
-    h(HoldingsUpdateHistory, { history, error: historyError })
+    expanded && h(HoldingsUpdateHistory, { history, error: historyError })
   );
 }
