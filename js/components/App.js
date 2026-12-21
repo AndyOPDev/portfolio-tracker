@@ -315,7 +315,11 @@ export function App() {
   const cardFlatStyle = { padding: 16, marginBottom: 12 };
   const emptyCard = (msg) => h("div", { style: { ...cardFlatStyle, textAlign: "center", padding: "40px 20px", color: "#636366", fontSize: 15 } }, msg);
   const isMobile = window.innerWidth < 768;
-  const tabBarStyle = { display: "flex", gap: isMobile ? 6 : 24, margin: "0 16px 16px" };
+  const tabBarStyle = {
+    display: "flex",
+    gap: isMobile ? 6 : 24,
+    margin: isMobile ? "env(safe-area-inset-top) 16px 16px" : "0 16px 16px"
+  };
   const segBtn = (active) => ({
     flex: 1,
     padding: isMobile ? "9px 2px" : "8px 4px",

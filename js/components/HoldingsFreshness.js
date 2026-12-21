@@ -17,7 +17,7 @@ export function HoldingsFreshness({ items, history, historyError }) {
     "aria-label": "ETF holdings update status",
     style: {
       padding: "16px 0",
-      marginBottom: 12,
+      margin: "0 16px 12px",
       borderTop: "1px solid #2C2C2E"
     }
   },
