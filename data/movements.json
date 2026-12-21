@@ -262,7 +262,7 @@
       "feeCur": "EUR",
       "date": "2025-09-23",
       "notes": "Fee-Sent Wallet",
-      "excludeFromPosition": false
+      "excludeFromPosition": true
     },
     {
       "ticker": "IE00BYWYCC39",
@@ -1068,7 +1068,8 @@
       "excludeFromPosition": false
     }
   ],
-  "updated": "2026-12-21T17:04:26.332663",
+  "updated": "2026-12-21T23:43:26.965634",
   "source": "google_sheets",
-  "total_movements": 97
+  "total_movements": 97,
+  "validation_issues": []
 }
