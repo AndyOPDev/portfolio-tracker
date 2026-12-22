@@ -1,8 +1,8 @@
 {
   "precios": [
     {
-      "ticker": "BTC",
-      "precio": 41984.91,
+      "ticker": "XNAS",
+      "precio": 60.38,
       "moneda": "EUR"
     },
     {
@@ -16,8 +16,8 @@
       "moneda": "EUR"
     },
     {
-      "ticker": "XNAS",
-      "precio": 60.38,
+      "ticker": "BTC",
+      "precio": 42714.24,
       "moneda": "EUR"
     }
   ]
