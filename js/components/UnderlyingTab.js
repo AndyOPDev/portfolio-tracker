@@ -18,6 +18,22 @@ const abbreviateCountry = (country, isMobile) => {
 
 const { createElement: h, useState, useEffect, useCallback } = React;
 
+function combineAlphabetClasses(items, totalValue) {
+  const classA = items.find(item => item.ticker === "GOOGL");
+  const classC = items.find(item => item.ticker === "GOOG");
+  if (!classA || !classC) return items;
+
+  const value = classA.value + classC.value;
+  const alphabet = {
+    ...classA,
+    name: "Alphabet Inc. (Class A + Class C)",
+    value,
+    pct: totalValue > 0 ? (value / totalValue) * 100 : classA.pct + classC.pct
+  };
+
+  return [...items.filter(item => item.ticker !== "GOOGL" && item.ticker !== "GOOG"), alphabet];
+}
+
 export function UnderlyingTab({ cardStyle, emptyCard, onSelectCompany, onSelectAsset, bitcoinAsset }) {
   const [underlying, setUnderlying] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -49,8 +65,9 @@ export function UnderlyingTab({ cardStyle, emptyCard, onSelectCompany, onSelectA
       const response = await fetch(UNDERLYING_URL);
       if (response.ok) {
         const data = await response.json();
-        setUnderlying(data.underlying || []);
-        setTotalValue(data.total_value || 0);
+        const totalValue = data.total_value || 0;
+        setUnderlying(combineAlphabetClasses(data.underlying || [], totalValue));
+        setTotalValue(totalValue);
         setLastUpdate(data.updated);
       }
     } catch (error) {

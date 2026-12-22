@@ -59,7 +59,7 @@ export function HoldingsFreshness({ items, history, historyError }) {
           : item.status === "loading" ? "Reading publication date..." : "No publication date available";
         const ageText = item.ageDays === null || item.ageDays === undefined
           ? item.error || ""
-          : item.ageDays === 0 ? "Updated today" : `${item.ageDays} days ago`;
+          : item.ageDays === 0 ? "Updated today" : `${item.ageDays} ${item.ageDays === 1 ? "day" : "days"} ago`;
 
         return h("div", {
           key: item.ticker,
