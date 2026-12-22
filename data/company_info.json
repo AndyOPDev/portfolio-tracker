@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:47:22+00:00",
+  "updated_at": "2026-12-21T19:05:36+00:00",
   "companies": {
     "AAPL": {
       "name": "APPLE",
@@ -2747,6 +2747,56 @@
       "description": "",
       "source": "Yahoo Finance",
       "checked_at": "2026-12-04T23:47:22+00:00"
+    },
+    "ANT": {
+      "name": "ANTHROPIC CLASS A",
+      "sector": "Information Technology",
+      "location": "United States",
+      "description": "Anthropic, PBC develops and maintains advanced artificial intelligence (AI) models in the United States and internationally. The company's Claude Platform lets developers and businesses build, manage, and deploy agentic AI applications on infrastructure. Its direct applications and integrations include Claude Code, a coding agent that handles multi-step software development tasks; Claude Cowork, a work agent that has computer-use capability and enables it to work with professionals on end-to-end business tasks; Claude.ai, a conversational product for enterprises, teams, and individuals; Claude Security, a defensive cybersecurity product; Claude Duet, a proactive agent that monitors connected applications, provide daily briefings, perform tasks, and builds web applications while operating on a cloud-based virtual machine; Claude Tag, a collaborative agent that works alongside teams in productivity tools; Claude Design, which enables users to create polished designs, prototypes, presentations, and other visual work through natural language conversation and direct editing; and Claude Science, an AI workbench for scientific research that brings literature analysis, data processing, and manuscript preparation into a single desktop environment. The company serves financial services, healthcare, life sciences, law, and education industries. Anthropic, PBC was incorporated in 2021 and is based in San Francisco, California.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-21T19:05:36+00:00",
+      "updated_at": "2026-12-21T19:05:36+00:00",
+      "yahoo_symbol": "ANT"
+    },
+    "HLT": {
+      "name": "HILTON WORLDWIDE HOLDINGS",
+      "sector": "Consumer Discretionary",
+      "location": "United States",
+      "description": "Hilton Worldwide Holdings Inc., a hospitality company, engages in managing, franchising, and leasing hotels and resorts. It operates in two segments, Management and Franchise, and Ownership. The company engages in the hotel management and licensing of its brand names, trademarks, and service marks. It operates a brand portfolio of luxury, lifestyle, full service, focused service, all-suites hotel, and timeshare under the Waldorf Astoria Hotels & Resorts, LXR Hotels & Resorts, Conrad Hotels & Resorts, Signia by Hilton, NoMad, Canopy by Hilton, Graduate by Hilton, Tempo by Hilton, Motto by Hilton, Hilton Hotels & Resorts, DoubleTree by Hilton, Curio Collection by Hilton, Tapestry Collection by Hilton, Outset Collection by Hilton, Embassy Suites by Hilton, Homewood Suites by Hilton, Home2 Suites by Hilton, LivSmart Studios by Hilton, Hilton Garden Inn, Hampton by Hilton, Tru by Hilton, Spark by Hilton, Hilton Grand Vacations, Small Luxury Hotels of the World, AutoCamp, and Hilton Honors brand names. The company has operations in North America, South America, and Central America, including various Caribbean nations; Europe, the Middle East, and Africa; and the Asia Pacific. Hilton Worldwide Holdings Inc. was founded in 1919 and is headquartered in McLean, Virginia.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-21T19:05:36+00:00",
+      "updated_at": "2026-12-21T19:05:36+00:00",
+      "yahoo_symbol": "HLT"
+    },
+    "GM": {
+      "name": "GENERAL MOTORS",
+      "sector": "Consumer Discretionary",
+      "location": "United States",
+      "description": "General Motors Company designs, builds, and sells trucks, crossovers, cars, and automobile parts worldwide. It operates through GM North America, GM International, and GM Financial segments. The company markets its vehicles primarily under the Buick, Cadillac, Chevrolet, GMC, Baojun, and Wuling brand names. In addition, it sells trucks, crossovers, cars, and automobile parts through retail dealers, distributors and dealers, as well as to fleet customers, including daily rental car companies, commercial fleet customers, leasing companies, and governments. Further, the company offers various range of after-sale services through dealer network, such as maintenance, light repairs, collision repairs, vehicle accessories, and extended service warranties. Additionally, it provides automotive financing; and software-enabled services and subscriptions. General Motors Company was founded in 1908 and is based in Detroit, Michigan.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-21T19:05:36+00:00",
+      "updated_at": "2026-12-21T19:05:36+00:00",
+      "yahoo_symbol": "GM"
+    },
+    "KMB": {
+      "name": "KIMBERLY CLARK",
+      "sector": "Consumer Staples",
+      "location": "United States",
+      "description": "Kimberly-Clark Corporation, together with its subsidiaries, manufactures and markets personal care products in the United States. It operates in two segments, North America and International Personal Care. The North America segment offers disposable diapers, training and youth pants, swimpants, baby wipes, feminine and incontinence care products, reusable underwear, facial and bathroom tissue, paper towels, napkins, wipers, tissue, towels, soaps and sanitizers, and other related products under the Huggies, Pull-Ups, Goodnites, Kotex, Poise, Depend, Kleenex, Scott, Cottonelle, Viva, Wypall, and other brand names. Its International Personal Care segment provides baby and child care, adult care and feminine care, including disposable diapers, training and youth pants, swimpants, baby wipes, feminine and incontinence care products, reusable underwear, and other related products under the Huggies, Kotex, Goodfeel, Intimus, Depend, and other brand names. The company sells its household use products directly to supermarkets, mass merchandisers, drugstores, warehouse clubs, variety and department stores, and other retail outlets, as well as through other distributors and e-commerce. It also sells its professional use products through distributors directly to manufacturing, lodging, office building, food service, and high-volume public facilities, as well as through e-commerce. Kimberly-Clark Corporation was founded in 1872 and is headquartered in Dallas, Texas.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-21T19:05:36+00:00",
+      "updated_at": "2026-12-21T19:05:36+00:00",
+      "yahoo_symbol": "KMB"
+    },
+    "MDLN": {
+      "name": "MEDLINE CLASS A",
+      "sector": "Health Care",
+      "location": "United States",
+      "description": "Medline Inc. manufactures med-surg products serving the hospital, surgery centers, physician offices, post-acute facilities, and nursing home sites of care in the United States and Internationally. It operates through two segments: Medline Brand and Supply Chain Solutions. The Medline Brand segment procures and manufactures products from three product categories include surgical solutions, front line care, and laboratory and diagnostics. Its front line care offers med-surg products for patient-facing needs, including wound care products, exam gloves, skin care and incontinence products, environment cleaning supplies, textiles, hand sanitizer, durable medical equipment, patient plastics, and decolonization and infection control products. Its surgical solutions provide operating room and perioperative environment product solutions, including surgical procedure trays, drapes and gowns, personal protective equipment, sterile wraps, surgical instruments, surgeon's gloves, procedure kits, and orthopedic implants. Its laboratory and diagnostics offer laboratory and diagnostic product solutions, including point of care testing, analyzers and instrumentation, lab and diagnostic consumables, diagnostic instruments, vital signs monitors, and anatomic pathology and phlebotomy products. It provides its products to domestic and international consumers. The Supply Chain Solutions segment procures and distributes a variety of third-party products from national brands. It provides logistics and supply chain optimization services to domestic and international consumers. It also provides supply chain optimization services, such as consulting engagements, outsourced warehouse and technology management, put-away-ready packaging, third-party logistics, inventory rationalization, and route planning. The company was founded in 1966 and is based in Northfield, Illinois.",
+      "source": "Yahoo Finance",
+      "checked_at": "2026-12-21T19:05:36+00:00",
+      "updated_at": "2026-12-21T19:05:36+00:00",
+      "yahoo_symbol": "MDLN"
     }
   }
 }
