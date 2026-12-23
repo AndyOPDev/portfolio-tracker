@@ -1,27 +1,26 @@
 etf,ticker,name,weight_pct,sector,location,as_of
-VVSM,AVGO,Broadcom Inc,13.09,Information Technology,United States,21/12/2026
-VVSM,AMD,Advanced Micro Devices Inc,11.8,Information Technology,United States,21/12/2026
-VVSM,TSM,Taiwan Semiconductor Manufacturing Co L,9.95,Information Technology,Taiwan,21/12/2026
-VVSM,MU,Micron Technology Inc,9.57,Information Technology,United States,21/12/2026
-VVSM,ASML,Asml Holding Nv,8.52,Information Technology,Europe,21/12/2026
-VVSM,SKHY,Sk Hynix Inc,8.12,Information Technology,Korea,21/12/2026
-VVSM,NVDA,Nvidia Corp,7.7,Information Technology,United States,21/12/2026
-VVSM,INTC,Intel Corp,4.22,Information Technology,United States,21/12/2026
-VVSM,TXN,Texas Instruments Inc,3.81,Information Technology,United States,21/12/2026
-VVSM,AMAT,Applied Materials Inc,3.63,Information Technology,United States,21/12/2026
-VVSM,LRCX,Lam Research Corp,3.39,Information Technology,United States,21/12/2026
-VVSM,KLAC,Kla Corp,2.57,Information Technology,United States,21/12/2026
-VVSM,ADI,Analog Devices Inc,2.51,Information Technology,United States,21/12/2026
-VVSM,QCOM,Qualcomm Inc,2.28,Information Technology,United States,21/12/2026
-VVSM,MRVL,Marvell Technology Inc,1.98,Information Technology,United States,21/12/2026
-VVSM,SNPS,Synopsys Inc,1.31,Information Technology,United States,21/12/2026
-VVSM,CDNS,Cadence Design Systems Inc,1.26,Information Technology,United States,21/12/2026
-VVSM,MPWR,Monolithic Power Systems Inc,0.91,Information Technology,United States,21/12/2026
-VVSM,NXPI,Nxp Semiconductors Nv,0.78,Information Technology,Europe,21/12/2026
-VVSM,STM,Stmicroelectronics Nv,0.54,Information Technology,Europe,21/12/2026
-VVSM,TER,Teradyne Inc,0.51,Information Technology,United States,21/12/2026
-VVSM,ALAB,Astera Labs Inc,0.51,Information Technology,United States,21/12/2026
-VVSM,MCHP,Microchip Technology Inc,0.43,Information Technology,Europe,21/12/2026
-VVSM,ON,On Semiconductor Corp,0.3,Information Technology,United States,21/12/2026
-VVSM,ENTG,Entegris Inc,0.26,Information Technology,United States,21/12/2026
-VVSM,--,Other/Cash,0.04,Information Technology,United States,21/12/2026
+VVSM,AVGO,Broadcom Inc,11.72,Information Technology,United States,22/12/2026
+VVSM,AMD,Advanced Micro Devices Inc,10.7,Information Technology,United States,22/12/2026
+VVSM,MU,Micron Technology Inc,10.04,Information Technology,United States,22/12/2026
+VVSM,NVDA,Nvidia Corp,9.88,Information Technology,United States,22/12/2026
+VVSM,TSM,Taiwan Semiconductor Manufacturing Co L,9.73,Information Technology,Taiwan,22/12/2026
+VVSM,SKHY,Sk Hynix Inc,9.11,Information Technology,Korea,22/12/2026
+VVSM,ASML,Asml Holding Nv,8.3,Information Technology,Europe,22/12/2026
+VVSM,INTC,Intel Corp,4.23,Information Technology,United States,22/12/2026
+VVSM,TXN,Texas Instruments Inc,3.77,Information Technology,United States,22/12/2026
+VVSM,AMAT,Applied Materials Inc,3.48,Information Technology,United States,22/12/2026
+VVSM,LRCX,Lam Research Corp,3.21,Information Technology,United States,22/12/2026
+VVSM,QCOM,Qualcomm Inc,2.44,Information Technology,United States,22/12/2026
+VVSM,ADI,Analog Devices Inc,2.42,Information Technology,United States,22/12/2026
+VVSM,KLAC,Kla Corp,2.38,Information Technology,United States,22/12/2026
+VVSM,MRVL,Marvell Technology Inc,1.96,Information Technology,United States,22/12/2026
+VVSM,SNPS,Synopsys Inc,1.26,Information Technology,United States,22/12/2026
+VVSM,CDNS,Cadence Design Systems Inc,1.22,Information Technology,United States,22/12/2026
+VVSM,NXPI,Nxp Semiconductors Nv,0.8,Information Technology,Europe,22/12/2026
+VVSM,MPWR,Monolithic Power Systems Inc,0.8,Information Technology,United States,22/12/2026
+VVSM,STM,Stmicroelectronics Nv,0.53,Information Technology,Europe,22/12/2026
+VVSM,ALAB,Astera Labs Inc,0.5,Information Technology,United States,22/12/2026
+VVSM,TER,Teradyne Inc,0.5,Information Technology,United States,22/12/2026
+VVSM,MCHP,Microchip Technology Inc,0.45,Information Technology,Europe,22/12/2026
+VVSM,ON,On Semiconductor Corp,0.32,Information Technology,United States,22/12/2026
+VVSM,ENTG,Entegris Inc,0.25,Information Technology,United States,22/12/2026
