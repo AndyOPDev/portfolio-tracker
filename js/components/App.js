@@ -47,6 +47,7 @@ async function fetchHoldingsFreshness(ticker) {
       date,
       ageDays,
       status: getHoldingsStatus(ageDays),
+      csvText: text,
       issues: validateHoldingsCsv(text, ticker)
     };
   } catch (error) {
@@ -66,6 +67,7 @@ export function App() {
   const [tab, setTab] = useState("Dashboard");
   const [tabDirection, setTabDirection] = useState(0);
   const [prices, setPrices] = useState({});
+  const [movementRecords, setMovementRecords] = useState([]);
   const [positions, setPositions] = useState([]);
   const [realizedPL, setRealizedPL] = useState(0);
   const [closedPositions, setClosedPositions] = useState([]);
@@ -73,9 +75,11 @@ export function App() {
   const [holdingsFreshness, setHoldingsFreshness] = useState(
     HOLDING_TICKERS.map(ticker => ({ ticker, date: null, ageDays: null, status: "loading" }))
   );
+  const [holdingsCsv, setHoldingsCsv] = useState({});
   const [holdingsUpdateHistory, setHoldingsUpdateHistory] = useState(null);
   const [holdingsUpdateHistoryError, setHoldingsUpdateHistoryError] = useState(null);
   const [underlying, setUnderlying] = useState([]);
+  const [underlyingSource, setUnderlyingSource] = useState({ totalValue: 0, updated: null });
   const [companyInfo, setCompanyInfo] = useState({});
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
@@ -175,13 +179,16 @@ export function App() {
       const underlyingData = await undRes.json();
       const freshness = await Promise.all(HOLDING_TICKERS.map(fetchHoldingsFreshness));
       const previewStaleHoldings = new URLSearchParams(window.location.search).get('previewStaleHoldings') === '1';
+      setHoldingsCsv(Object.fromEntries(
+        freshness.filter(item => item.csvText).map(({ ticker, csvText }) => [ticker, csvText])
+      ));
       setHoldingsFreshness(previewStaleHoldings
         ? [
             { ticker: 'XNAS', date: new Date(2026, 11, 13), ageDays: 8, status: "stale" },
             { ticker: 'EMRG', date: new Date(2026, 11, 10), ageDays: 11, status: "stale" },
             { ticker: 'VVSM', date: new Date(2026, 11, 18), ageDays: 3, status: "fresh" }
           ]
-        : freshness);
+        : freshness.map(({ csvText, ...item }) => item));
 
       const priceMap = {};
       (pricesData.precios || []).forEach(({ ticker, precio, moneda }) => {
@@ -191,11 +198,16 @@ export function App() {
       });
 
       setPrices(priceMap);
+      setMovementRecords(movsData.movements || []);
       const portfolio = calcPortfolio(movsData.movements || []);
       setPositions(portfolio.positions);
       setRealizedPL(portfolio.realizedPL);
       setClosedPositions(portfolio.closedPositions);
       setUnderlying(underlyingData.underlying || []);
+      setUnderlyingSource({
+        totalValue: underlyingData.total_value || 0,
+        updated: underlyingData.updated || null
+      });
       setDataQualityIssues([
         ...freshness.flatMap(item => item.issues || []),
         ...validateMovements(movsData.movements, movsData.validation_issues, pricesData.precios)
@@ -349,6 +361,51 @@ export function App() {
     livePricesLoading,
     livePricesError
   });
+  const exportData = {
+    currency: "EUR",
+    portfolio: {
+      totalValue,
+      totalInvested,
+      unrealizedPL: totalPL,
+      unrealizedPLPct: totalPLPct,
+      realizedPL,
+      positions: enriched.map(({
+        ticker, originalTicker, units, avgPrice, totalInvested: invested, currentPrice, currentValue, pl, plPct: positionPLPct, realizedPL: positionRealizedPL, isLive
+      }) => ({
+        ticker,
+        originalTicker,
+        units,
+        averagePrice: avgPrice,
+        invested,
+        currentPrice,
+        currentValue,
+        unrealizedPL: pl,
+        unrealizedPLPct: positionPLPct,
+        realizedPL: positionRealizedPL || 0,
+        priceIsLive: isLive
+      })),
+      closedPositions
+    },
+    prices: {
+      reference: prices,
+      live: livePrices,
+      liveUpdatedAt: lastLiveUpdate ? new Date(lastLiveUpdate).toISOString() : null,
+      repositoryUpdatedAt: lastGitHubUpdate?.toISOString() || null,
+      hasLivePrices,
+      livePricesError
+    },
+    underlying: {
+      totalValue: underlyingSource.totalValue,
+      updatedAt: underlyingSource.updated,
+      positions: underlying
+    },
+    holdingsFreshness,
+    holdingsUpdateHistory,
+    holdingsUpdateHistoryError,
+    dataQualityIssues,
+    movements: movementRecords,
+    etfHoldingsCsv: holdingsCsv
+  };
 
   return h("div", { style: { minHeight: "100vh" } },
     h("div", { key: "portfolio-page", style: { minHeight: "100vh", paddingBottom: 40, maxWidth: 1240, margin: "0 auto" } },
@@ -380,7 +437,9 @@ export function App() {
             onSelectAsset: setSelectedAsset,
             holdingsFreshness,
             holdingsUpdateHistory,
-            holdingsUpdateHistoryError
+            holdingsUpdateHistoryError,
+            exportData,
+            isLoading: loading
           }),
           tab === "Distribution" && h(DistributionTab, { enriched, totalValue, cardFlatStyle, emptyCard, underlying }),
           tab === "Underlying" && h(UnderlyingTab, { cardStyle, emptyCard, onSelectCompany: setSelectedCompany, onSelectAsset: setSelectedAsset, bitcoinAsset: enriched.find(p => p.ticker === "BTC") })

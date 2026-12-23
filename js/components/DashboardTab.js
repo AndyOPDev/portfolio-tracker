@@ -1,5 +1,6 @@
 import { getDisplayName, fmt, fmtEur, pct, formatNumber } from '../utils.js';
 import { HoldingsFreshness } from './HoldingsFreshness.js';
+import { ExportPortfolio } from './ExportPortfolio.js';
 
 const { createElement: h, useState } = React;
 
@@ -11,7 +12,9 @@ export function DashboardTab({
   onSelectAsset,
   holdingsFreshness,
   holdingsUpdateHistory,
-  holdingsUpdateHistoryError
+  holdingsUpdateHistoryError,
+  exportData,
+  isLoading
 }) {
   const [showClosedPositions, setShowClosedPositions] = useState(false);
 
@@ -22,9 +25,10 @@ export function DashboardTab({
       historyError: holdingsUpdateHistoryError
     })
   );
+  const exportControl = h(ExportPortfolio, { data: exportData, isLoading });
 
   if (enriched.length === 0 && closedPositions.length === 0) {
-    return h("div", null, emptyCard("No positions found. Check your movements sheet."), updatesSection);
+    return h("div", null, emptyCard("No positions found. Check your movements sheet."), updatesSection, exportControl);
   }
 
   // Sort by current value (highest first)
@@ -191,7 +195,7 @@ export function DashboardTab({
   );
 
   if (closedPositions.length === 0) {
-    return h("div", null, holdingsCard, updatesSection);
+    return h("div", null, holdingsCard, updatesSection, exportControl);
   }
 
   const closedCard = h("div", { style: { marginBottom: 12, overflow: "hidden" } },
@@ -254,5 +258,5 @@ export function DashboardTab({
     )
   );
 
-  return h("div", null, holdingsCard, closedCard, updatesSection);
+  return h("div", null, holdingsCard, closedCard, updatesSection, exportControl);
 }
