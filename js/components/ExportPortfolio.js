@@ -76,11 +76,15 @@ function getSummaryText(summary) {
     `Total invested: €${portfolio.totalInvested.toFixed(2)}`,
     `Unrealized P&L: €${portfolio.unrealizedPL.toFixed(2)} (${portfolio.unrealizedPLPct.toFixed(2)}%)`,
     `Realized P&L: €${portfolio.realizedPL.toFixed(2)}`,
-    `Reference prices updated: ${summary.dataUpdatedAt.prices || "unknown"}`,
+  ];
+  if (summary.dataUpdatedAt.prices) {
+    lines.push(`Reference prices updated: ${summary.dataUpdatedAt.prices}`);
+  }
+  lines.push(
     `Underlying data updated: ${summary.dataUpdatedAt.underlying || "unknown"}`,
     "",
     "Positions:"
-  ];
+  );
 
   portfolio.positions.forEach(position => {
     lines.push(`- ${position.ticker}: €${position.currentValue.toFixed(2)} (${position.portfolioWeightPct.toFixed(2)}%), ${position.units} units`);
@@ -141,7 +145,6 @@ export function ExportPortfolio({ data, isLoading }) {
     setStatus("");
     if (!isMobile) {
       downloadFile(createFile(JSON.stringify(summary, null, 2), `portfolio-summary-${date}.json`, "application/json"));
-      setStatus("Summary JSON downloaded.");
       return;
     }
 
@@ -156,11 +159,6 @@ export function ExportPortfolio({ data, isLoading }) {
   };
 
   const handleFullExport = async () => {
-    const confirmed = window.confirm(
-      "The full export includes dated transactions, amounts, fees, and notes, which may reveal sensitive financial information. Continue?"
-    );
-    if (!confirmed) return;
-
     setStatus("");
     try {
       const fullExport = {
@@ -206,9 +204,7 @@ export function ExportPortfolio({ data, isLoading }) {
         }
       } else {
         downloadFile(file);
-        setStatus(isMobile
-          ? "File sharing is not supported here; the full JSON was downloaded."
-          : "Full JSON downloaded.");
+        if (isMobile) setStatus("File sharing is not supported here; the full JSON was downloaded.");
       }
     } catch (error) {
       setStatus(error.message || "Could not create the full export.");
