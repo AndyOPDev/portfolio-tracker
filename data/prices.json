@@ -7,17 +7,17 @@
     },
     {
       "ticker": "BTC",
-      "precio": 44487.3,
-      "moneda": "EUR"
-    },
-    {
-      "ticker": "IE00BYWYCC39",
-      "precio": 18.45,
+      "precio": 45129.35,
       "moneda": "EUR"
     },
     {
       "ticker": "XNAS",
       "precio": 60.43,
+      "moneda": "EUR"
+    },
+    {
+      "ticker": "IE00BYWYCC39",
+      "precio": 18.45,
       "moneda": "EUR"
     }
   ]
