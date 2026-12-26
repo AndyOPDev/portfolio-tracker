@@ -1,6 +1,54 @@
 {
   "runs": [
     {
+      "started_at": "2026-12-26T09:12:56.871794+00:00",
+      "etfs": {
+        "XNAS": {
+          "status": "unchanged",
+          "checked_at": "2026-12-26T09:12:57.560618+00:00",
+          "provider": "blackrock.com",
+          "as_of": "24/Dec/2026",
+          "data_changed": false,
+          "attempts": [
+            {
+              "provider": "blackrock.com",
+              "method": "holdings download",
+              "status": "success"
+            }
+          ]
+        },
+        "EMRG": {
+          "status": "updated",
+          "checked_at": "2026-12-26T09:12:58.390909+00:00",
+          "provider": "blackrock.com",
+          "as_of": "24/Dec/2026",
+          "data_changed": true,
+          "attempts": [
+            {
+              "provider": "blackrock.com",
+              "method": "holdings download",
+              "status": "success"
+            }
+          ]
+        },
+        "VVSM": {
+          "status": "unchanged",
+          "checked_at": "2026-12-26T09:12:58.985944+00:00",
+          "provider": "vaneck.com",
+          "as_of": "24/12/2026",
+          "data_changed": false,
+          "attempts": [
+            {
+              "provider": "vaneck.com",
+              "method": "holdings download",
+              "status": "success"
+            }
+          ]
+        }
+      },
+      "completed_at": "2026-12-26T09:12:58.985972+00:00"
+    },
+    {
       "started_at": "2026-12-25T09:39:55.192345+00:00",
       "etfs": {
         "XNAS": {
