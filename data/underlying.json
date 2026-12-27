@@ -3,8 +3,8 @@
     {
       "ticker": "BTC",
       "name": "Bitcoin",
-      "value": 2617.47,
-      "pct": 8.04,
+      "value": 2646.93,
+      "pct": 8.13,
       "sector": "Crypto",
       "location": "Global"
     },
@@ -12,7 +12,7 @@
       "ticker": "NVDA",
       "name": "Nvidia Corp",
       "value": 1646.46,
-      "pct": 5.06,
+      "pct": 5.05,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -20,7 +20,7 @@
       "ticker": "AVGO",
       "name": "Broadcom Inc",
       "value": 1578.37,
-      "pct": 4.85,
+      "pct": 4.84,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -28,7 +28,7 @@
       "ticker": "AAPL",
       "name": "APPLE",
       "value": 1561.92,
-      "pct": 4.8,
+      "pct": 4.79,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -44,7 +44,7 @@
       "ticker": "MU",
       "name": "Micron Technology Inc",
       "value": 1291.27,
-      "pct": 3.97,
+      "pct": 3.96,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -52,7 +52,7 @@
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Co L",
       "value": 1078.98,
-      "pct": 3.32,
+      "pct": 3.31,
       "sector": "Information Technology",
       "location": "Taiwan"
     },
@@ -180,7 +180,7 @@
       "ticker": "COST",
       "name": "COSTCO WHOLESALE CORP",
       "value": 418.45,
-      "pct": 1.29,
+      "pct": 1.28,
       "sector": "Consumer Staples",
       "location": "United States"
     },
@@ -8377,6 +8377,6 @@
       "location": "China"
     }
   ],
-  "total_value": 32548.0,
-  "updated": "2026-12-26T09:12:59.412883"
+  "total_value": 32577.47,
+  "updated": "2026-12-27T09:37:22.839146"
 }
