@@ -1066,10 +1066,21 @@
       "date": "2026-12-04",
       "notes": "",
       "excludeFromPosition": false
+    },
+    {
+      "ticker": "BTC",
+      "way": "BUY",
+      "baseAmt": 0.001106,
+      "quoteAmt": 49.99,
+      "feeAmt": 0.2,
+      "feeCur": "EUR",
+      "date": "2026-12-28",
+      "notes": "",
+      "excludeFromPosition": false
     }
   ],
-  "updated": "2026-12-28T02:31:05.393231",
+  "updated": "2026-12-28T10:33:45.475500",
   "source": "google_sheets",
-  "total_movements": 97,
+  "total_movements": 98,
   "validation_issues": []
 }
