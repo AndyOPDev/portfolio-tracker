@@ -1077,10 +1077,21 @@
       "date": "2026-12-28",
       "notes": "",
       "excludeFromPosition": false
+    },
+    {
+      "ticker": "BTC",
+      "way": "SELL",
+      "baseAmt": 9.1e-07,
+      "quoteAmt": 0.04,
+      "feeAmt": 0,
+      "feeCur": "EUR",
+      "date": "2026-12-29",
+      "notes": "Fee Transfer",
+      "excludeFromPosition": true
     }
   ],
-  "updated": "2026-12-29T10:12:48.583631",
+  "updated": "2026-12-29T11:49:50.228328",
   "source": "google_sheets",
-  "total_movements": 98,
+  "total_movements": 99,
   "validation_issues": []
 }
