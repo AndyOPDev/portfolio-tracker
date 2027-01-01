@@ -3,24 +3,24 @@
     {
       "ticker": "BTC",
       "name": "Bitcoin",
-      "value": 2783.99,
-      "pct": 8.44,
+      "value": 2725.87,
+      "pct": 8.28,
       "sector": "Crypto",
       "location": "Global"
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA CORP",
-      "value": 1646.41,
-      "pct": 4.99,
+      "value": 1639.46,
+      "pct": 4.98,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "AVGO",
       "name": "BROADCOM INC",
-      "value": 1606.08,
-      "pct": 4.87,
+      "value": 1607.81,
+      "pct": 4.88,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -28,31 +28,31 @@
       "ticker": "AAPL",
       "name": "APPLE",
       "value": 1576.37,
-      "pct": 4.78,
+      "pct": 4.79,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "AMD",
       "name": "ADVANCED MICRO DEVICES",
-      "value": 1336.83,
-      "pct": 4.05,
+      "value": 1340.31,
+      "pct": 4.07,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "MU",
       "name": "MICRON TECHNOLOGY INC",
-      "value": 1220.18,
-      "pct": 3.7,
+      "value": 1216.12,
+      "pct": 3.69,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "TSM",
-      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING",
-      "value": 1100.71,
-      "pct": 3.34,
+      "name": "Taiwan Semiconductor Manufacturing Co L",
+      "value": 1107.07,
+      "pct": 3.36,
       "sector": "Information Technology",
       "location": "Taiwan"
     },
@@ -68,7 +68,7 @@
       "ticker": "AMZN",
       "name": "AMAZON.COM INC",
       "value": 937.87,
-      "pct": 2.84,
+      "pct": 2.85,
       "sector": "Consumer Discretionary",
       "location": "United States"
     },
@@ -92,14 +92,14 @@
       "ticker": "TSLA",
       "name": "TESLA INC",
       "value": 730.62,
-      "pct": 2.21,
+      "pct": 2.22,
       "sector": "Consumer Discretionary",
       "location": "United States"
     },
     {
       "ticker": "HYNIX",
-      "name": "SK HYNIX",
-      "value": 652.19,
+      "name": "Sk Hynix Inc",
+      "value": 653.68,
       "pct": 1.98,
       "sector": "Information Technology",
       "location": "Korea"
@@ -108,25 +108,25 @@
       "ticker": "WMT",
       "name": "WALMART",
       "value": 634.32,
-      "pct": 1.92,
+      "pct": 1.93,
       "sector": "Consumer Staples",
-      "location": "United States"
-    },
-    {
-      "ticker": "ANT",
-      "name": "ANTHROPIC CLASS A",
-      "value": 611.29,
-      "pct": 1.85,
-      "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "ASML",
       "name": "ASML HOLDING ADR REPRESENTING",
-      "value": 610.3,
-      "pct": 1.85,
+      "value": 613.77,
+      "pct": 1.86,
       "sector": "Information Technology",
       "location": "Europe"
+    },
+    {
+      "ticker": "ANT",
+      "name": "ANTHROPIC CLASS A",
+      "value": 611.29,
+      "pct": 1.86,
+      "sector": "Information Technology",
+      "location": "United States"
     },
     {
       "ticker": "GOOGL",
@@ -139,7 +139,7 @@
     {
       "ticker": "INTC",
       "name": "INTEL CORPORATION",
-      "value": 526.34,
+      "value": 525.76,
       "pct": 1.6,
       "sector": "Information Technology",
       "location": "United States"
@@ -156,14 +156,14 @@
       "ticker": "GOOG",
       "name": "ALPHABET CLASS C",
       "value": 496.15,
-      "pct": 1.5,
+      "pct": 1.51,
       "sector": "Communication",
       "location": "United States"
     },
     {
       "ticker": "TXN",
       "name": "TEXAS INSTRUMENT",
-      "value": 464.71,
+      "value": 463.55,
       "pct": 1.41,
       "sector": "Information Technology",
       "location": "United States"
@@ -187,8 +187,8 @@
     {
       "ticker": "AMAT",
       "name": "APPLIED MATERIAL",
-      "value": 412.03,
-      "pct": 1.25,
+      "value": 409.72,
+      "pct": 1.24,
       "sector": "Information Technology",
       "location": "United States"
     },
@@ -203,15 +203,15 @@
     {
       "ticker": "LRCX",
       "name": "LAM RESEARCH",
-      "value": 388.25,
-      "pct": 1.18,
+      "value": 385.36,
+      "pct": 1.17,
       "sector": "Information Technology",
       "location": "United States"
     },
     {
       "ticker": "QCOM",
       "name": "QUALCOMM",
-      "value": 305.52,
+      "value": 304.94,
       "pct": 0.93,
       "sector": "Information Technology",
       "location": "United States"
@@ -241,19 +241,19 @@
       "location": "United States"
     },
     {
+      "ticker": "MRVL",
+      "name": "MARVELL TECHNOLOGY",
+      "value": 237.08,
+      "pct": 0.72,
+      "sector": "Information Technology",
+      "location": "United States"
+    },
+    {
       "ticker": "AMGN",
       "name": "AMGEN",
       "value": 236.56,
       "pct": 0.72,
       "sector": "Health Care",
-      "location": "United States"
-    },
-    {
-      "ticker": "MRVL",
-      "name": "MARVELL TECHNOLOGY",
-      "value": 236.5,
-      "pct": 0.72,
-      "sector": "Information Technology",
       "location": "United States"
     },
     {
@@ -275,7 +275,7 @@
     {
       "ticker": "SMSN",
       "name": "SAMSUNG ELECTRONICS LTD",
-      "value": 204.05,
+      "value": 204.49,
       "pct": 0.62,
       "sector": "Information Technology",
       "location": "Korea"
@@ -323,7 +323,7 @@
     {
       "ticker": "SNPS",
       "name": "SYNOPSYS",
-      "value": 141.56,
+      "value": 140.98,
       "pct": 0.43,
       "sector": "Information Technology",
       "location": "United States"
@@ -347,7 +347,7 @@
     {
       "ticker": "CDNS",
       "name": "CADENCE DESIGN SYSTEMS",
-      "value": 133.32,
+      "value": 132.74,
       "pct": 0.4,
       "sector": "Information Technology",
       "location": "United States"
@@ -412,7 +412,7 @@
       "ticker": "BKNG",
       "name": "BOOKING HOLDINGS",
       "value": 100.49,
-      "pct": 0.3,
+      "pct": 0.31,
       "sector": "Consumer Discretionary",
       "location": "United States"
     },
@@ -451,7 +451,7 @@
     {
       "ticker": "TENCENT",
       "name": "TENCENT HOLDINGS",
-      "value": 91.23,
+      "value": 91.43,
       "pct": 0.28,
       "sector": "Communication",
       "location": "China"
@@ -579,7 +579,7 @@
     {
       "ticker": "PDD",
       "name": "PDD HOLDINGS ADS",
-      "value": 65.57,
+      "value": 65.6,
       "pct": 0.2,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -611,7 +611,7 @@
     {
       "ticker": "ALIBABA",
       "name": "ALIBABA GROUP HOLDING",
-      "value": 59.89,
+      "value": 60.02,
       "pct": 0.18,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -659,7 +659,7 @@
     {
       "ticker": "2454",
       "name": "MEDIATEK",
-      "value": 53.62,
+      "value": 53.74,
       "pct": 0.16,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -777,20 +777,20 @@
       "location": "Europe"
     },
     {
+      "ticker": "939",
+      "name": "CHINA CONSTRUCTION BANK CORP H",
+      "value": 37.69,
+      "pct": 0.11,
+      "sector": "Financials",
+      "location": "China"
+    },
+    {
       "ticker": "PAYX",
       "name": "PAYCHEX",
       "value": 37.68,
       "pct": 0.11,
       "sector": "Industrials",
       "location": "United States"
-    },
-    {
-      "ticker": "939",
-      "name": "CHINA CONSTRUCTION BANK CORP H",
-      "value": 37.61,
-      "pct": 0.11,
-      "sector": "Financials",
-      "location": "China"
     },
     {
       "ticker": "TRI",
@@ -835,7 +835,7 @@
     {
       "ticker": "HDFCBANK",
       "name": "HDFC BANK",
-      "value": 33.43,
+      "value": 33.5,
       "pct": 0.1,
       "sector": "Financials",
       "location": "India"
@@ -859,7 +859,7 @@
     {
       "ticker": "ICICIBANK",
       "name": "ICICI BANK",
-      "value": 29.95,
+      "value": 30.01,
       "pct": 0.09,
       "sector": "Financials",
       "location": "India"
@@ -883,7 +883,7 @@
     {
       "ticker": "005935",
       "name": "SAMSUNG ELECTRONICS NON VOTING PRE",
-      "value": 28.9,
+      "value": 28.96,
       "pct": 0.09,
       "sector": "Information Technology",
       "location": "Korea"
@@ -899,7 +899,7 @@
     {
       "ticker": "2317",
       "name": "HON HAI PRECISION INDUSTRY LTD",
-      "value": 27.51,
+      "value": 27.57,
       "pct": 0.08,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -907,8 +907,8 @@
     {
       "ticker": "RELIANCE",
       "name": "RELIANCE INDUSTRIES",
-      "value": 24.72,
-      "pct": 0.07,
+      "value": 24.78,
+      "pct": 0.08,
       "sector": "Energy",
       "location": "India"
     },
@@ -923,7 +923,7 @@
     {
       "ticker": "1398",
       "name": "INDUSTRIAL AND COMMERCIAL BANK OF",
-      "value": 22.29,
+      "value": 22.33,
       "pct": 0.07,
       "sector": "Financials",
       "location": "China"
@@ -931,7 +931,7 @@
     {
       "ticker": "2308",
       "name": "DELTA ELECTRONICS",
-      "value": 21.24,
+      "value": 21.29,
       "pct": 0.06,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -947,7 +947,7 @@
     {
       "ticker": "BHARTIARTL",
       "name": "BHARTI AIRTEL LTD",
-      "value": 19.5,
+      "value": 19.54,
       "pct": 0.06,
       "sector": "Communication",
       "location": "India"
@@ -963,7 +963,7 @@
     {
       "ticker": "1810",
       "name": "XIAOMI",
-      "value": 17.41,
+      "value": 17.45,
       "pct": 0.05,
       "sector": "Information Technology",
       "location": "China"
@@ -971,7 +971,7 @@
     {
       "ticker": "3988",
       "name": "BANK OF CHINA LTD H",
-      "value": 17.41,
+      "value": 17.45,
       "pct": 0.05,
       "sector": "Financials",
       "location": "China"
@@ -979,7 +979,7 @@
     {
       "ticker": "3711",
       "name": "ASE TECHNOLOGY HOLDING",
-      "value": 17.06,
+      "value": 17.1,
       "pct": 0.05,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -987,7 +987,7 @@
     {
       "ticker": "402340",
       "name": "SK SQUARE",
-      "value": 15.67,
+      "value": 15.7,
       "pct": 0.05,
       "sector": "Industrials",
       "location": "Korea"
@@ -995,7 +995,7 @@
     {
       "ticker": "NU",
       "name": "NU HOLDINGS CLASS A",
-      "value": 15.32,
+      "value": 15.35,
       "pct": 0.05,
       "sector": "Financials",
       "location": "Latin America"
@@ -1003,7 +1003,7 @@
     {
       "ticker": "1120",
       "name": "AL RAJHI BANK",
-      "value": 14.97,
+      "value": 15.01,
       "pct": 0.05,
       "sector": "Financials",
       "location": "Middle East"
@@ -1011,7 +1011,7 @@
     {
       "ticker": "3690",
       "name": "MEITUAN",
-      "value": 14.62,
+      "value": 14.66,
       "pct": 0.04,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -1019,7 +1019,7 @@
     {
       "ticker": "1211",
       "name": "BYD H",
-      "value": 14.62,
+      "value": 14.66,
       "pct": 0.04,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -1027,7 +1027,7 @@
     {
       "ticker": "2222",
       "name": "SAUDI ARABIAN OIL",
-      "value": 13.93,
+      "value": 13.96,
       "pct": 0.04,
       "sector": "Energy",
       "location": "Middle East"
@@ -1043,7 +1043,7 @@
     {
       "ticker": "2318",
       "name": "PING AN INSURANCE (GROUP) CO OF CH",
-      "value": 13.58,
+      "value": 13.61,
       "pct": 0.04,
       "sector": "Financials",
       "location": "China"
@@ -1051,7 +1051,7 @@
     {
       "ticker": "9999",
       "name": "NETEASE",
-      "value": 12.88,
+      "value": 12.91,
       "pct": 0.04,
       "sector": "Communication",
       "location": "China"
@@ -1059,7 +1059,7 @@
     {
       "ticker": "ANG",
       "name": "ANGLOGOLD ASHANTI PLC",
-      "value": 12.54,
+      "value": 12.56,
       "pct": 0.04,
       "sector": "Materials",
       "location": "Africa"
@@ -1067,7 +1067,7 @@
     {
       "ticker": "ITUB4",
       "name": "ITAU UNIBANCO HOLDING PREF SA",
-      "value": 12.54,
+      "value": 12.56,
       "pct": 0.04,
       "sector": "Financials",
       "location": "Latin America"
@@ -1075,7 +1075,7 @@
     {
       "ticker": "009150",
       "name": "SAMSUNG ELECTRO MECHANICS",
-      "value": 12.19,
+      "value": 12.21,
       "pct": 0.04,
       "sector": "Information Technology",
       "location": "Korea"
@@ -1083,7 +1083,7 @@
     {
       "ticker": "XTSLA",
       "name": "BLK CSH FND TREASURY SL AGENCY",
-      "value": 12.19,
+      "value": 12.21,
       "pct": 0.04,
       "sector": "Cash",
       "location": "United States"
@@ -1091,7 +1091,7 @@
     {
       "ticker": "105560",
       "name": "KB FINANCIAL GROUP",
-      "value": 11.84,
+      "value": 11.86,
       "pct": 0.04,
       "sector": "Financials",
       "location": "Korea"
@@ -1099,7 +1099,7 @@
     {
       "ticker": "INFY",
       "name": "INFOSYS",
-      "value": 11.49,
+      "value": 11.52,
       "pct": 0.03,
       "sector": "Information Technology",
       "location": "India"
@@ -1107,7 +1107,7 @@
     {
       "ticker": "VALE3",
       "name": "CIA VALE DO RIO DOCE SH",
-      "value": 11.49,
+      "value": 11.52,
       "pct": 0.03,
       "sector": "Materials",
       "location": "Latin America"
@@ -1115,7 +1115,7 @@
     {
       "ticker": "AXISBANK",
       "name": "AXIS BANK",
-      "value": 11.14,
+      "value": 11.17,
       "pct": 0.03,
       "sector": "Financials",
       "location": "India"
@@ -1123,7 +1123,7 @@
     {
       "ticker": "PETR4",
       "name": "PETROLEO BRASILEIRO PREF SA",
-      "value": 11.14,
+      "value": 11.17,
       "pct": 0.03,
       "sector": "Energy",
       "location": "Latin America"
@@ -1131,7 +1131,7 @@
     {
       "ticker": "GFI",
       "name": "GOLD FIELDS",
-      "value": 10.79,
+      "value": 10.82,
       "pct": 0.03,
       "sector": "Materials",
       "location": "Africa"
@@ -1139,7 +1139,7 @@
     {
       "ticker": "005380",
       "name": "HYUNDAI MOTOR",
-      "value": 10.45,
+      "value": 10.47,
       "pct": 0.03,
       "sector": "Consumer Discretionary",
       "location": "Korea"
@@ -1147,7 +1147,7 @@
     {
       "ticker": "2881",
       "name": "FUBON FINANCIAL HOLDING",
-      "value": 10.45,
+      "value": 10.47,
       "pct": 0.03,
       "sector": "Financials",
       "location": "Taiwan"
@@ -1155,7 +1155,7 @@
     {
       "ticker": "M&M",
       "name": "MAHINDRA AND MAHINDRA LTD",
-      "value": 10.45,
+      "value": 10.47,
       "pct": 0.03,
       "sector": "Consumer Discretionary",
       "location": "India"
@@ -1163,7 +1163,7 @@
     {
       "ticker": "9618",
       "name": "JD.COM CLASS A",
-      "value": 10.1,
+      "value": 10.12,
       "pct": 0.03,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -1171,7 +1171,7 @@
     {
       "ticker": "LT",
       "name": "LARSEN AND TOUBRO LTD",
-      "value": 10.1,
+      "value": 10.12,
       "pct": 0.03,
       "sector": "Industrials",
       "location": "India"
@@ -1179,7 +1179,7 @@
     {
       "ticker": "PETR3",
       "name": "PETROLEO BRASILEIRO SA PETROBRAS",
-      "value": 10.1,
+      "value": 10.12,
       "pct": 0.03,
       "sector": "Energy",
       "location": "Latin America"
@@ -1187,7 +1187,7 @@
     {
       "ticker": "2382",
       "name": "QUANTA COMPUTER",
-      "value": 10.1,
+      "value": 10.12,
       "pct": 0.03,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1195,7 +1195,7 @@
     {
       "ticker": "KOTAKBANK",
       "name": "KOTAK MAHINDRA BANK LTD",
-      "value": 9.75,
+      "value": 9.77,
       "pct": 0.03,
       "sector": "Financials",
       "location": "India"
@@ -1203,7 +1203,7 @@
     {
       "ticker": "BAJFINANCE",
       "name": "BAJAJ FINANCE",
-      "value": 9.75,
+      "value": 9.77,
       "pct": 0.03,
       "sector": "Financials",
       "location": "India"
@@ -1211,7 +1211,7 @@
     {
       "ticker": "GMEXICOB",
       "name": "GRUPO MEXICO B",
-      "value": 9.75,
+      "value": 9.77,
       "pct": 0.03,
       "sector": "Materials",
       "location": "Latin America"
@@ -1219,7 +1219,7 @@
     {
       "ticker": "2891",
       "name": "CTBC FINANCIAL HOLDING",
-      "value": 9.75,
+      "value": 9.77,
       "pct": 0.03,
       "sector": "Financials",
       "location": "Taiwan"
@@ -1227,7 +1227,7 @@
     {
       "ticker": "2383",
       "name": "ELITE MATERIAL",
-      "value": 9.75,
+      "value": 9.77,
       "pct": 0.03,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1235,7 +1235,7 @@
     {
       "ticker": "2303",
       "name": "UNITED MICRO ELECTRONICS CORP",
-      "value": 9.4,
+      "value": 9.42,
       "pct": 0.03,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1243,7 +1243,7 @@
     {
       "ticker": "KFH",
       "name": "KUWAIT FINANCE HOUSE",
-      "value": 9.4,
+      "value": 9.42,
       "pct": 0.03,
       "sector": "Financials",
       "location": "Middle East"
@@ -1251,7 +1251,7 @@
     {
       "ticker": "1180",
       "name": "THE SAUDI NATIONAL BANK",
-      "value": 9.4,
+      "value": 9.42,
       "pct": 0.03,
       "sector": "Financials",
       "location": "Middle East"
@@ -1259,7 +1259,7 @@
     {
       "ticker": "NPN",
       "name": "NASPERS LIMITED CLASS N",
-      "value": 9.4,
+      "value": 9.42,
       "pct": 0.03,
       "sector": "Consumer Discretionary",
       "location": "Africa"
@@ -1267,7 +1267,7 @@
     {
       "ticker": "857",
       "name": "PETROCHINA H",
-      "value": 9.05,
+      "value": 9.07,
       "pct": 0.03,
       "sector": "Energy",
       "location": "China"
@@ -1275,7 +1275,7 @@
     {
       "ticker": "6160",
       "name": "BEONE MEDICINES AG",
-      "value": 9.05,
+      "value": 9.07,
       "pct": 0.03,
       "sector": "Health Care",
       "location": "China"
@@ -1283,7 +1283,7 @@
     {
       "ticker": "2882",
       "name": "CATHAY FINANCIAL HOLDING",
-      "value": 9.05,
+      "value": 9.07,
       "pct": 0.03,
       "sector": "Financials",
       "location": "Taiwan"
@@ -1291,7 +1291,7 @@
     {
       "ticker": "1303",
       "name": "NAN YA PLASTICS CORP",
-      "value": 9.05,
+      "value": 9.07,
       "pct": 0.03,
       "sector": "Materials",
       "location": "Taiwan"
@@ -1299,7 +1299,7 @@
     {
       "ticker": "3968",
       "name": "CHINA MERCHANTS BANK H",
-      "value": 8.71,
+      "value": 8.72,
       "pct": 0.03,
       "sector": "Financials",
       "location": "China"
@@ -1307,7 +1307,7 @@
     {
       "ticker": "068270",
       "name": "CELLTRION",
-      "value": 8.71,
+      "value": 8.72,
       "pct": 0.03,
       "sector": "Health Care",
       "location": "Korea"
@@ -1315,7 +1315,7 @@
     {
       "ticker": "2345",
       "name": "ACCTON TECHNOLOGY",
-      "value": 8.71,
+      "value": 8.72,
       "pct": 0.03,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1323,7 +1323,7 @@
     {
       "ticker": "FAB",
       "name": "FIRST ABU DHABI BANK",
-      "value": 8.71,
+      "value": 8.72,
       "pct": 0.03,
       "sector": "Financials",
       "location": "Middle East"
@@ -1331,7 +1331,7 @@
     {
       "ticker": "055550",
       "name": "SHINHAN FINANCIAL GROUP",
-      "value": 8.71,
+      "value": 8.72,
       "pct": 0.03,
       "sector": "Financials",
       "location": "Korea"
@@ -1339,7 +1339,7 @@
     {
       "ticker": "3037",
       "name": "UNIMICRON TECHNOLOGY",
-      "value": 8.71,
+      "value": 8.72,
       "pct": 0.03,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1347,7 +1347,7 @@
     {
       "ticker": "KRW",
       "name": "KRW CASH",
-      "value": 8.36,
+      "value": 8.37,
       "pct": 0.03,
       "sector": "Cash",
       "location": "Korea"
@@ -1355,7 +1355,7 @@
     {
       "ticker": "OTP",
       "name": "OTP BANK",
-      "value": 8.36,
+      "value": 8.37,
       "pct": 0.03,
       "sector": "Financials",
       "location": "Europe"
@@ -1363,7 +1363,7 @@
     {
       "ticker": "FSR",
       "name": "FIRSTRAND",
-      "value": 8.36,
+      "value": 8.37,
       "pct": 0.03,
       "sector": "Financials",
       "location": "Africa"
@@ -1371,7 +1371,7 @@
     {
       "ticker": "1288",
       "name": "AGRICULTURAL BANK OF CHINA H",
-      "value": 8.01,
+      "value": 8.03,
       "pct": 0.02,
       "sector": "Financials",
       "location": "China"
@@ -1379,7 +1379,7 @@
     {
       "ticker": "ETISALAT",
       "name": "EMIRATES TELECOMMUNICATIONS GROUP",
-      "value": 8.01,
+      "value": 8.03,
       "pct": 0.02,
       "sector": "Communication",
       "location": "Middle East"
@@ -1387,7 +1387,7 @@
     {
       "ticker": "GFNORTEO",
       "name": "GPO FINANCE BANORTE",
-      "value": 8.01,
+      "value": 8.03,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Latin America"
@@ -1395,7 +1395,7 @@
     {
       "ticker": "3017",
       "name": "ASIA VITAL COMPONENTS",
-      "value": 8.01,
+      "value": 8.03,
       "pct": 0.02,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1403,7 +1403,7 @@
     {
       "ticker": "EMAAR",
       "name": "EMAAR PROPERTIES",
-      "value": 8.01,
+      "value": 8.03,
       "pct": 0.02,
       "sector": "Real Estate",
       "location": "Middle East"
@@ -1411,7 +1411,7 @@
     {
       "ticker": "NBK",
       "name": "NATIONAL BANK OF KUWAIT",
-      "value": 8.01,
+      "value": 8.03,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Middle East"
@@ -1419,7 +1419,7 @@
     {
       "ticker": "9961",
       "name": "TRIP.COM GROUP",
-      "value": 8.01,
+      "value": 8.03,
       "pct": 0.02,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -1427,7 +1427,7 @@
     {
       "ticker": "2269",
       "name": "WUXI BIOLOGICS CAYMAN",
-      "value": 7.66,
+      "value": 7.68,
       "pct": 0.02,
       "sector": "Health Care",
       "location": "China"
@@ -1435,7 +1435,7 @@
     {
       "ticker": "BAP",
       "name": "CREDICORP LTD",
-      "value": 7.66,
+      "value": 7.68,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Latin America"
@@ -1443,7 +1443,7 @@
     {
       "ticker": "7010",
       "name": "SAUDI TELECOM",
-      "value": 7.31,
+      "value": 7.33,
       "pct": 0.02,
       "sector": "Communication",
       "location": "Middle East"
@@ -1451,7 +1451,7 @@
     {
       "ticker": "CPI",
       "name": "CAPITEC SHS",
-      "value": 7.31,
+      "value": 7.33,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Africa"
@@ -1459,7 +1459,7 @@
     {
       "ticker": "086790",
       "name": "HANA FINANCIAL GROUP",
-      "value": 7.31,
+      "value": 7.33,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Korea"
@@ -1467,7 +1467,7 @@
     {
       "ticker": "MTN",
       "name": "MTN GROUP",
-      "value": 7.31,
+      "value": 7.33,
       "pct": 0.02,
       "sector": "Communication",
       "location": "Africa"
@@ -1475,7 +1475,7 @@
     {
       "ticker": "2628",
       "name": "CHINA LIFE INSURANCE LTD H",
-      "value": 7.31,
+      "value": 7.33,
       "pct": 0.02,
       "sector": "Financials",
       "location": "China"
@@ -1483,7 +1483,7 @@
     {
       "ticker": "QNBK",
       "name": "QATAR NATIONAL BANK",
-      "value": 7.31,
+      "value": 7.33,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Middle East"
@@ -1491,7 +1491,7 @@
     {
       "ticker": "PKO",
       "name": "POWSZECHNA KASA OSZCZEDNOSCI BANK",
-      "value": 7.31,
+      "value": 7.33,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Europe"
@@ -1499,7 +1499,7 @@
     {
       "ticker": "2887",
       "name": "TS FINANCIAL HOLDING",
-      "value": 6.96,
+      "value": 6.98,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Taiwan"
@@ -1507,7 +1507,7 @@
     {
       "ticker": "SBK",
       "name": "STANDARD BANK GROUP",
-      "value": 6.96,
+      "value": 6.98,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Africa"
@@ -1515,7 +1515,7 @@
     {
       "ticker": "SUNPHARMA",
       "name": "SUN PHARMACEUTICAL INDUSTRIES",
-      "value": 6.96,
+      "value": 6.98,
       "pct": 0.02,
       "sector": "Health Care",
       "location": "India"
@@ -1523,7 +1523,7 @@
     {
       "ticker": "ETERNAL",
       "name": "ETERNAL",
-      "value": 6.96,
+      "value": 6.98,
       "pct": 0.02,
       "sector": "Consumer Discretionary",
       "location": "India"
@@ -1531,7 +1531,7 @@
     {
       "ticker": "006400",
       "name": "SAMSUNG SDI LTD",
-      "value": 6.96,
+      "value": 6.98,
       "pct": 0.02,
       "sector": "Information Technology",
       "location": "Korea"
@@ -1539,7 +1539,7 @@
     {
       "ticker": "SBIN",
       "name": "STATE BANK OF INDIA",
-      "value": 6.96,
+      "value": 6.98,
       "pct": 0.02,
       "sector": "Financials",
       "location": "India"
@@ -1547,7 +1547,7 @@
     {
       "ticker": "TCS",
       "name": "TATA CONSULTANCY SERVICES LTD",
-      "value": 6.96,
+      "value": 6.98,
       "pct": 0.02,
       "sector": "Information Technology",
       "location": "India"
@@ -1555,7 +1555,7 @@
     {
       "ticker": "2412",
       "name": "CHUNGHWA TELECOM LTD",
-      "value": 6.62,
+      "value": 6.63,
       "pct": 0.02,
       "sector": "Communication",
       "location": "Taiwan"
@@ -1563,7 +1563,7 @@
     {
       "ticker": "FEMSAUBD",
       "name": "FOMENTO ECONOMICO MEXICANO",
-      "value": 6.62,
+      "value": 6.63,
       "pct": 0.02,
       "sector": "Consumer Staples",
       "location": "Latin America"
@@ -1571,7 +1571,7 @@
     {
       "ticker": "EMIRATESNBD",
       "name": "EMIRATES NBD",
-      "value": 6.62,
+      "value": 6.63,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Middle East"
@@ -1579,7 +1579,7 @@
     {
       "ticker": "012330",
       "name": "HYUNDAI MOBIS LTD",
-      "value": 6.62,
+      "value": 6.63,
       "pct": 0.02,
       "sector": "Consumer Discretionary",
       "location": "Korea"
@@ -1587,7 +1587,7 @@
     {
       "ticker": "034020",
       "name": "DOOSAN ENERBILITY LTD",
-      "value": 6.27,
+      "value": 6.28,
       "pct": 0.02,
       "sector": "Industrials",
       "location": "Korea"
@@ -1595,7 +1595,7 @@
     {
       "ticker": "000270",
       "name": "KIA CORPORATION",
-      "value": 6.27,
+      "value": 6.28,
       "pct": 0.02,
       "sector": "Consumer Discretionary",
       "location": "Korea"
@@ -1603,7 +1603,7 @@
     {
       "ticker": "2899",
       "name": "ZIJIN MINING GROUP LTD H",
-      "value": 6.27,
+      "value": 6.28,
       "pct": 0.02,
       "sector": "Materials",
       "location": "China"
@@ -1611,7 +1611,7 @@
     {
       "ticker": "2885",
       "name": "YUANTA FINANCIAL HOLDING",
-      "value": 6.27,
+      "value": 6.28,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Taiwan"
@@ -1619,7 +1619,7 @@
     {
       "ticker": "1088",
       "name": "CHINA SHENHUA ENERGY H",
-      "value": 6.27,
+      "value": 6.28,
       "pct": 0.02,
       "sector": "Energy",
       "location": "China"
@@ -1627,7 +1627,7 @@
     {
       "ticker": "012450",
       "name": "HANWHA AEROSPACE LTD",
-      "value": 6.27,
+      "value": 6.28,
       "pct": 0.02,
       "sector": "Industrials",
       "location": "Korea"
@@ -1635,7 +1635,7 @@
     {
       "ticker": "AMXB",
       "name": "AMERICA MOVIL B",
-      "value": 6.27,
+      "value": 6.28,
       "pct": 0.02,
       "sector": "Communication",
       "location": "Latin America"
@@ -1643,7 +1643,7 @@
     {
       "ticker": "992",
       "name": "LENOVO GROUP",
-      "value": 6.27,
+      "value": 6.28,
       "pct": 0.02,
       "sector": "Information Technology",
       "location": "China"
@@ -1651,7 +1651,7 @@
     {
       "ticker": "2020",
       "name": "ANTA SPORTS PRODUCTS",
-      "value": 6.27,
+      "value": 6.28,
       "pct": 0.02,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -1659,7 +1659,7 @@
     {
       "ticker": "DELTA.R",
       "name": "DELTA ELECTRONICS (THAILAND) NON-V",
-      "value": 5.92,
+      "value": 5.93,
       "pct": 0.02,
       "sector": "Information Technology",
       "location": "Asia"
@@ -1667,7 +1667,7 @@
     {
       "ticker": "028260",
       "name": "SAMSUNG C&T CORP",
-      "value": 5.92,
+      "value": 5.93,
       "pct": 0.02,
       "sector": "Industrials",
       "location": "Korea"
@@ -1675,7 +1675,7 @@
     {
       "ticker": "3443",
       "name": "GLOBAL UNICHIP",
-      "value": 5.92,
+      "value": 5.93,
       "pct": 0.02,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1683,7 +1683,7 @@
     {
       "ticker": "600519",
       "name": "KWEICHOW MOUTAI A",
-      "value": 5.92,
+      "value": 5.93,
       "pct": 0.02,
       "sector": "Consumer Staples",
       "location": "China"
@@ -1691,7 +1691,7 @@
     {
       "ticker": "TITAN",
       "name": "TITAN COMPANY LTD",
-      "value": 5.92,
+      "value": 5.93,
       "pct": 0.02,
       "sector": "Consumer Discretionary",
       "location": "India"
@@ -1699,7 +1699,7 @@
     {
       "ticker": "9987",
       "name": "YUM CHINA HOLDINGS INC",
-      "value": 5.92,
+      "value": 5.93,
       "pct": 0.02,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -1707,7 +1707,7 @@
     {
       "ticker": "PKN",
       "name": "ORLEN",
-      "value": 5.92,
+      "value": 5.93,
       "pct": 0.02,
       "sector": "Energy",
       "location": "Europe"
@@ -1715,7 +1715,7 @@
     {
       "ticker": "ADCB",
       "name": "ABU DHABI COMMERCIAL BANK",
-      "value": 5.57,
+      "value": 5.58,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Middle East"
@@ -1723,7 +1723,7 @@
     {
       "ticker": "ALE",
       "name": "ALLEGRO SA",
-      "value": 5.57,
+      "value": 5.58,
       "pct": 0.02,
       "sector": "Consumer Discretionary",
       "location": "Europe"
@@ -1731,7 +1731,7 @@
     {
       "ticker": "DIVISLAB",
       "name": "DIVIS LABORATORIES LTD",
-      "value": 5.57,
+      "value": 5.58,
       "pct": 0.02,
       "sector": "Health Care",
       "location": "India"
@@ -1739,7 +1739,7 @@
     {
       "ticker": "2884",
       "name": "E.SUN FINANCIAL HOLDING",
-      "value": 5.57,
+      "value": 5.58,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Taiwan"
@@ -1747,7 +1747,7 @@
     {
       "ticker": "VAL",
       "name": "VALTERRA PLATINUM LTD",
-      "value": 5.57,
+      "value": 5.58,
       "pct": 0.02,
       "sector": "Materials",
       "location": "Africa"
@@ -1755,7 +1755,7 @@
     {
       "ticker": "BBCA",
       "name": "BANK CENTRAL ASIA",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Asia"
@@ -1763,7 +1763,7 @@
     {
       "ticker": "2357",
       "name": "ASUSTEK COMPUTER INC",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1771,7 +1771,7 @@
     {
       "ticker": "MARUTI",
       "name": "MARUTI SUZUKI INDIA LTD",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Consumer Discretionary",
       "location": "India"
@@ -1779,7 +1779,7 @@
     {
       "ticker": "9888",
       "name": "BAIDU",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Communication",
       "location": "China"
@@ -1787,7 +1787,7 @@
     {
       "ticker": "6669",
       "name": "WIWYNN CORPORATION",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1795,7 +1795,7 @@
     {
       "ticker": "005490",
       "name": "POSCO",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Materials",
       "location": "Korea"
@@ -1803,7 +1803,7 @@
     {
       "ticker": "032830",
       "name": "SAMSUNG LIFE LTD",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Korea"
@@ -1811,7 +1811,7 @@
     {
       "ticker": "035420",
       "name": "NAVER",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Communication",
       "location": "Korea"
@@ -1819,7 +1819,7 @@
     {
       "ticker": "2328",
       "name": "PICC PROPERTY AND CASUALTY LTD H",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Financials",
       "location": "China"
@@ -1827,7 +1827,7 @@
     {
       "ticker": "PBBANK",
       "name": "PUBLIC BANK",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Asia"
@@ -1835,7 +1835,7 @@
     {
       "ticker": "HINDUNILVR",
       "name": "HINDUSTAN UNILEVER LTD",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Consumer Staples",
       "location": "India"
@@ -1843,7 +1843,7 @@
     {
       "ticker": "2327",
       "name": "YAGEO",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1851,7 +1851,7 @@
     {
       "ticker": "2883",
       "name": "KGI FINANCIAL HOLDING",
-      "value": 5.22,
+      "value": 5.23,
       "pct": 0.02,
       "sector": "Financials",
       "location": "Taiwan"
@@ -1859,7 +1859,7 @@
     {
       "ticker": "3653",
       "name": "JENTECH PRECISION INDUSTRIAL LTD",
-      "value": 4.87,
+      "value": 4.89,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1867,7 +1867,7 @@
     {
       "ticker": "6446",
       "name": "PHARMAESSENTIA",
-      "value": 4.87,
+      "value": 4.89,
       "pct": 0.01,
       "sector": "Health Care",
       "location": "Taiwan"
@@ -1875,7 +1875,7 @@
     {
       "ticker": "2886",
       "name": "MEGA FINANCIAL HOLDING LTD",
-      "value": 4.87,
+      "value": 4.89,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Taiwan"
@@ -1883,7 +1883,7 @@
     {
       "ticker": "1801",
       "name": "INNOVENT BIOLOGICS",
-      "value": 4.87,
+      "value": 4.89,
       "pct": 0.01,
       "sector": "Health Care",
       "location": "China"
@@ -1891,7 +1891,7 @@
     {
       "ticker": "BEL",
       "name": "BHARAT ELECTRONICS LTD",
-      "value": 4.87,
+      "value": 4.89,
       "pct": 0.01,
       "sector": "Industrials",
       "location": "India"
@@ -1899,7 +1899,7 @@
     {
       "ticker": "3231",
       "name": "WISTRON",
-      "value": 4.87,
+      "value": 4.89,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1907,7 +1907,7 @@
     {
       "ticker": "207940",
       "name": "SAMSUNG BIOLOGICS",
-      "value": 4.87,
+      "value": 4.89,
       "pct": 0.01,
       "sector": "Health Care",
       "location": "Korea"
@@ -1915,7 +1915,7 @@
     {
       "ticker": "CIMB",
       "name": "CIMB GROUP HOLDINGS",
-      "value": 4.87,
+      "value": 4.89,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Asia"
@@ -1923,7 +1923,7 @@
     {
       "ticker": "316140",
       "name": "WOORI FINANCIAL GROUP INC",
-      "value": 4.87,
+      "value": 4.89,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Korea"
@@ -1931,7 +1931,7 @@
     {
       "ticker": "CEMEXCPO",
       "name": "CEMEX CPO",
-      "value": 4.53,
+      "value": 4.54,
       "pct": 0.01,
       "sector": "Materials",
       "location": "Latin America"
@@ -1939,7 +1939,7 @@
     {
       "ticker": "ETE",
       "name": "NATIONAL BANK OF GREECE",
-      "value": 4.53,
+      "value": 4.54,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Europe"
@@ -1947,7 +1947,7 @@
     {
       "ticker": "SCCO",
       "name": "SOUTHERN COPPER CORP",
-      "value": 4.53,
+      "value": 4.54,
       "pct": 0.01,
       "sector": "Materials",
       "location": "Latin America"
@@ -1955,7 +1955,7 @@
     {
       "ticker": "EMBJ3",
       "name": "EMBRAER",
-      "value": 4.53,
+      "value": 4.54,
       "pct": 0.01,
       "sector": "Industrials",
       "location": "Latin America"
@@ -1963,7 +1963,7 @@
     {
       "ticker": "066570",
       "name": "LG ELECTRONICS INC",
-      "value": 4.53,
+      "value": 4.54,
       "pct": 0.01,
       "sector": "Consumer Discretionary",
       "location": "Korea"
@@ -1971,7 +1971,7 @@
     {
       "ticker": "2301",
       "name": "LITE ON TECHNOLOGY",
-      "value": 4.53,
+      "value": 4.54,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -1979,7 +1979,7 @@
     {
       "ticker": "ULTRACEMCO",
       "name": "ULTRATECH CEMENT LTD",
-      "value": 4.53,
+      "value": 4.54,
       "pct": 0.01,
       "sector": "Materials",
       "location": "India"
@@ -1987,7 +1987,7 @@
     {
       "ticker": "BBDC4",
       "name": "BANCO BRADESCO PREF",
-      "value": 4.53,
+      "value": 4.54,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Latin America"
@@ -1995,7 +1995,7 @@
     {
       "ticker": "034730",
       "name": "SK INC",
-      "value": 4.53,
+      "value": 4.54,
       "pct": 0.01,
       "sector": "Industrials",
       "location": "Korea"
@@ -2003,7 +2003,7 @@
     {
       "ticker": "B3SA3",
       "name": "B3 BRASIL BOLSA BALCAO SA",
-      "value": 4.53,
+      "value": 4.54,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Latin America"
@@ -2011,7 +2011,7 @@
     {
       "ticker": "NTPC",
       "name": "NTPC LTD",
-      "value": 4.53,
+      "value": 4.54,
       "pct": 0.01,
       "sector": "Utilities",
       "location": "India"
@@ -2019,7 +2019,7 @@
     {
       "ticker": "386",
       "name": "CHINA PETROLEUM AND CHEMICAL H",
-      "value": 4.53,
+      "value": 4.54,
       "pct": 0.01,
       "sector": "Energy",
       "location": "China"
@@ -2027,7 +2027,7 @@
     {
       "ticker": "EUROB",
       "name": "EUROBANK SA",
-      "value": 4.18,
+      "value": 4.19,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Europe"
@@ -2035,7 +2035,7 @@
     {
       "ticker": "SHRIRAMFIN",
       "name": "SHRIRAM FINANCE LTD",
-      "value": 4.18,
+      "value": 4.19,
       "pct": 0.01,
       "sector": "Financials",
       "location": "India"
@@ -2043,7 +2043,7 @@
     {
       "ticker": "ITSA4",
       "name": "ITAUSA INVESTIMENTOS ITAU PREF SA",
-      "value": 4.18,
+      "value": 4.19,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Latin America"
@@ -2051,7 +2051,7 @@
     {
       "ticker": "2890",
       "name": "SINOPAC FINANCIAL HOLDINGS",
-      "value": 4.18,
+      "value": 4.19,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Taiwan"
@@ -2059,7 +2059,7 @@
     {
       "ticker": "2423",
       "name": "KE HOLDINGS",
-      "value": 4.18,
+      "value": 4.19,
       "pct": 0.01,
       "sector": "Real Estate",
       "location": "China"
@@ -2067,7 +2067,7 @@
     {
       "ticker": "HCLTECH",
       "name": "HCL TECHNOLOGIES LTD",
-      "value": 4.18,
+      "value": 4.19,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "India"
@@ -2075,7 +2075,7 @@
     {
       "ticker": "WEGE3",
       "name": "WEG",
-      "value": 4.18,
+      "value": 4.19,
       "pct": 0.01,
       "sector": "Industrials",
       "location": "Latin America"
@@ -2083,7 +2083,7 @@
     {
       "ticker": "TATASTEEL",
       "name": "TATA STEEL LTD",
-      "value": 4.18,
+      "value": 4.19,
       "pct": 0.01,
       "sector": "Materials",
       "location": "India"
@@ -2091,7 +2091,7 @@
     {
       "ticker": "373220",
       "name": "LG ENERGY SOLUTION LTD",
-      "value": 4.18,
+      "value": 4.19,
       "pct": 0.01,
       "sector": "Industrials",
       "location": "Korea"
@@ -2099,7 +2099,7 @@
     {
       "ticker": "POWERGRID",
       "name": "POWER GRID CORPORATION OF INDIA",
-      "value": 4.18,
+      "value": 4.19,
       "pct": 0.01,
       "sector": "Utilities",
       "location": "India"
@@ -2107,7 +2107,7 @@
     {
       "ticker": "2379",
       "name": "REALTEK SEMICONDUCTOR",
-      "value": 4.18,
+      "value": 4.19,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -2115,7 +2115,7 @@
     {
       "ticker": "000810",
       "name": "SAMSUNG FIRE & MARINE INSURANCE LT",
-      "value": 4.18,
+      "value": 4.19,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Korea"
@@ -2123,7 +2123,7 @@
     {
       "ticker": "EICHERMOT",
       "name": "EICHER MOTORS LTD",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Consumer Discretionary",
       "location": "India"
@@ -2131,7 +2131,7 @@
     {
       "ticker": "WALMEX*",
       "name": "WALMART DE MEXICO V",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Consumer Staples",
       "location": "Latin America"
@@ -2139,7 +2139,7 @@
     {
       "ticker": "PTT.R",
       "name": "PTT NON-VOTING DR",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Energy",
       "location": "Asia"
@@ -2147,7 +2147,7 @@
     {
       "ticker": "HINDALCO",
       "name": "HINDALCO INDUSTRIES LTD",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Materials",
       "location": "India"
@@ -2155,7 +2155,7 @@
     {
       "ticker": "ADANIPORTS",
       "name": "ADANI PORTS AND SPECIAL ECONOMIC Z",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Industrials",
       "location": "India"
@@ -2163,7 +2163,7 @@
     {
       "ticker": "ABEV3",
       "name": "AMBEV SA",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Consumer Staples",
       "location": "Latin America"
@@ -2171,7 +2171,7 @@
     {
       "ticker": "SBSP3",
       "name": "COMPANHIA DE SANEAMENTO BASICO DE",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Utilities",
       "location": "Latin America"
@@ -2179,7 +2179,7 @@
     {
       "ticker": "AXIA3",
       "name": "AXIA ENERGIA SA",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Utilities",
       "location": "Latin America"
@@ -2187,7 +2187,7 @@
     {
       "ticker": "MAYBANK",
       "name": "MALAYAN BANKING",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Asia"
@@ -2195,7 +2195,7 @@
     {
       "ticker": "175",
       "name": "GEELY AUTOMOBILE HOLDINGS LTD",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -2203,7 +2203,7 @@
     {
       "ticker": "ICT",
       "name": "INTERNATIONAL CONTAINER TERMINAL S",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Industrials",
       "location": "Asia"
@@ -2211,7 +2211,7 @@
     {
       "ticker": "2395",
       "name": "ADVANTECH",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -2219,7 +2219,7 @@
     {
       "ticker": "BPAC11",
       "name": "BCO BTG PACTUAL UNT SA",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Latin America"
@@ -2227,7 +2227,7 @@
     {
       "ticker": "3008",
       "name": "LARGAN PRECISION LTD",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -2235,7 +2235,7 @@
     {
       "ticker": "2010",
       "name": "SAUDI BASIC INDUSTRIES",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Materials",
       "location": "Middle East"
@@ -2243,7 +2243,7 @@
     {
       "ticker": "2359",
       "name": "WUXI APPTEC H",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Health Care",
       "location": "China"
@@ -2251,7 +2251,7 @@
     {
       "ticker": "1216",
       "name": "UNI-PRESIDENT ENTERPRISES",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Consumer Staples",
       "location": "Taiwan"
@@ -2259,7 +2259,7 @@
     {
       "ticker": "9633",
       "name": "NONGFU SPRING LTD H",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Consumer Staples",
       "location": "China"
@@ -2267,7 +2267,7 @@
     {
       "ticker": "LTM",
       "name": "LATAM AIRLINES GROUP",
-      "value": 3.83,
+      "value": 3.84,
       "pct": 0.01,
       "sector": "Industrials",
       "location": "Latin America"
@@ -2275,7 +2275,7 @@
     {
       "ticker": "2059",
       "name": "KING SLIDE WORKS",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -2283,7 +2283,7 @@
     {
       "ticker": "PEO",
       "name": "BANK PEKAO SA",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Europe"
@@ -2291,7 +2291,7 @@
     {
       "ticker": "2360",
       "name": "CHROMA ATE",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -2299,7 +2299,7 @@
     {
       "ticker": "ABG",
       "name": "ABSA GROUP",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Africa"
@@ -2307,7 +2307,7 @@
     {
       "ticker": "2408",
       "name": "NANYA TECHNOLOGY CORP",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -2315,7 +2315,7 @@
     {
       "ticker": "TVSMOTOR",
       "name": "TVS MOTOR COMPANY",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Consumer Discretionary",
       "location": "India"
@@ -2323,7 +2323,7 @@
     {
       "ticker": "QIBK",
       "name": "QATAR ISLAMIC BANK",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Middle East"
@@ -2331,7 +2331,7 @@
     {
       "ticker": "TECHM",
       "name": "TECH MAHINDRA",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "India"
@@ -2339,7 +2339,7 @@
     {
       "ticker": "INDIGO",
       "name": "INTERGLOBE AVIATION LTD",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Industrials",
       "location": "India"
@@ -2347,7 +2347,7 @@
     {
       "ticker": "2892",
       "name": "FIRST FINANCIAL HOLDING LTD",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Taiwan"
@@ -2355,7 +2355,7 @@
     {
       "ticker": "TPEIR",
       "name": "PIRAEUS BANK",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Europe"
@@ -2363,7 +2363,7 @@
     {
       "ticker": "1010",
       "name": "RIYAD BANK",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Middle East"
@@ -2371,7 +2371,7 @@
     {
       "ticker": "033780",
       "name": "KT&G CORP",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Consumer Staples",
       "location": "Korea"
@@ -2379,7 +2379,7 @@
     {
       "ticker": "2082",
       "name": "ACWA POWER CO",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Utilities",
       "location": "Middle East"
@@ -2387,7 +2387,7 @@
     {
       "ticker": "267260",
       "name": "HD HYUNDAI ELECTRIC",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Industrials",
       "location": "Korea"
@@ -2395,7 +2395,7 @@
     {
       "ticker": "HTHT",
       "name": "H WORLD GROUP ADR",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -2403,7 +2403,7 @@
     {
       "ticker": "APOLLOHOSP",
       "name": "APOLLO HOSPITALS ENTERPRISE",
-      "value": 3.48,
+      "value": 3.49,
       "pct": 0.01,
       "sector": "Health Care",
       "location": "India"
@@ -2411,7 +2411,7 @@
     {
       "ticker": "IMP",
       "name": "IMPALA PLATINUM",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Materials",
       "location": "Africa"
@@ -2419,7 +2419,7 @@
     {
       "ticker": "2880",
       "name": "HUA NAN FINANCIAL HOLDINGS",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Taiwan"
@@ -2427,7 +2427,7 @@
     {
       "ticker": "TRENT",
       "name": "TRENT LTD",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Consumer Discretionary",
       "location": "India"
@@ -2435,7 +2435,7 @@
     {
       "ticker": "8299",
       "name": "PHISON ELECTRONICS CORP",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -2443,7 +2443,7 @@
     {
       "ticker": "LAURUSLABS",
       "name": "LAURUS LABS LTD",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Health Care",
       "location": "India"
@@ -2451,7 +2451,7 @@
     {
       "ticker": "ADIB",
       "name": "ABU DHABI ISLAMIC BANK",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Middle East"
@@ -2459,7 +2459,7 @@
     {
       "ticker": "2344",
       "name": "WINBOND ELECTRONICS",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -2467,7 +2467,7 @@
     {
       "ticker": "PZU",
       "name": "PZU SA",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Europe"
@@ -2475,7 +2475,7 @@
     {
       "ticker": "1109",
       "name": "CHINA RESOURCES LAND",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Real Estate",
       "location": "China"
@@ -2483,7 +2483,7 @@
     {
       "ticker": "051910",
       "name": "LG CHEM LTD",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Materials",
       "location": "Korea"
@@ -2491,7 +2491,7 @@
     {
       "ticker": "BID",
       "name": "BID CORPORATION",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Consumer Staples",
       "location": "Africa"
@@ -2499,7 +2499,7 @@
     {
       "ticker": "5274",
       "name": "ASPEED TECHNOLOGY",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -2507,7 +2507,7 @@
     {
       "ticker": "ITC",
       "name": "ITC LTD",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Consumer Staples",
       "location": "India"
@@ -2515,7 +2515,7 @@
     {
       "ticker": "DSY",
       "name": "DISCOVERY",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Africa"
@@ -2523,7 +2523,7 @@
     {
       "ticker": "ADVANC.R",
       "name": "ADVANCED INFO SERVICE NON-VOTING D",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Communication",
       "location": "Asia"
@@ -2531,7 +2531,7 @@
     {
       "ticker": "JSWSTEEL",
       "name": "JSW STEEL",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Materials",
       "location": "India"
@@ -2539,7 +2539,7 @@
     {
       "ticker": "ASIANPAINT",
       "name": "ASIAN PAINTS",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Materials",
       "location": "India"
@@ -2547,7 +2547,7 @@
     {
       "ticker": "BBRI",
       "name": "BANK RAKYAT INDONESIA (PERSERO)",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Asia"
@@ -2555,7 +2555,7 @@
     {
       "ticker": "DIB",
       "name": "DB ISLAMIC BANK",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Financials",
       "location": "Middle East"
@@ -2563,7 +2563,7 @@
     {
       "ticker": "3661",
       "name": "ALCHIP TECHNOLOGIES",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -2571,7 +2571,7 @@
     {
       "ticker": "ALDAR",
       "name": "ALDAR PROPERTIES",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Real Estate",
       "location": "Middle East"
@@ -2579,7 +2579,7 @@
     {
       "ticker": "SHP",
       "name": "SHOPRITE HOLDINGS LTD",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Consumer Staples",
       "location": "Africa"
@@ -2587,7 +2587,7 @@
     {
       "ticker": "9992",
       "name": "POP MART INTERNATIONAL GROUP",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -2595,7 +2595,7 @@
     {
       "ticker": "2601",
       "name": "CHINA PACIFIC INSURANCE (GROUP) H",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Financials",
       "location": "China"
@@ -2603,7 +2603,7 @@
     {
       "ticker": "HAL",
       "name": "HINDUSTAN AERONAUTICS LTD",
-      "value": 3.13,
+      "value": 3.14,
       "pct": 0.01,
       "sector": "Industrials",
       "location": "India"
@@ -2611,7 +2611,7 @@
     {
       "ticker": "USD",
       "name": "USD CASH",
-      "value": 2.83,
+      "value": 2.79,
       "pct": 0.01,
       "sector": "Cash",
       "location": "United States"
@@ -4267,7 +4267,7 @@
     {
       "ticker": "ASURB",
       "name": "GRUPO AEROPORTUARIO DEL SURESTE B",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Latin America"
@@ -4275,7 +4275,7 @@
     {
       "ticker": "UNITDSPR",
       "name": "UNITED SPIRITS",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "India"
@@ -4283,7 +4283,7 @@
     {
       "ticker": "601328",
       "name": "BANK OF COMMUNICATIONS LTD A",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "China"
@@ -4291,7 +4291,7 @@
     {
       "ticker": "HINDPETRO",
       "name": "HINDUSTAN PETROLEUM CORP LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Energy",
       "location": "India"
@@ -4299,7 +4299,7 @@
     {
       "ticker": "UGPA3",
       "name": "ULTRAPAR PARTICIPOES SA",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "Latin America"
@@ -4307,7 +4307,7 @@
     {
       "ticker": "2099",
       "name": "CHINA GOLD INTERNATIONAL RESOURCES",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Materials",
       "location": "China"
@@ -4315,7 +4315,7 @@
     {
       "ticker": "3808",
       "name": "SINOTRUK (HONG KONG) LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "China"
@@ -4323,7 +4323,7 @@
     {
       "ticker": "JINDALSTEL",
       "name": "JINDAL STEEL LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Materials",
       "location": "India"
@@ -4331,7 +4331,7 @@
     {
       "ticker": "1816",
       "name": "CGN POWER LTD H",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "China"
@@ -4339,7 +4339,7 @@
     {
       "ticker": "BDO",
       "name": "BDO UNIBANK",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Asia"
@@ -4347,7 +4347,7 @@
     {
       "ticker": "WIPRO",
       "name": "WIPRO",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "India"
@@ -4355,7 +4355,7 @@
     {
       "ticker": "MBK",
       "name": "MBANK SA",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Europe"
@@ -4363,7 +4363,7 @@
     {
       "ticker": "DEWA",
       "name": "DUBAI ELECTRICITY AND WATER AUTHOR",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "Middle East"
@@ -4371,7 +4371,7 @@
     {
       "ticker": "PIDILITIND",
       "name": "PIDILITE INDUSTRIES LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Materials",
       "location": "India"
@@ -4379,7 +4379,7 @@
     {
       "ticker": "NAUKRI",
       "name": "INFO EDGE INDIA LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Communication",
       "location": "India"
@@ -4387,7 +4387,7 @@
     {
       "ticker": "005387",
       "name": "HYUNDAI MOTOR S2 PREF",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "Korea"
@@ -4395,7 +4395,7 @@
     {
       "ticker": "ASHOKLEY",
       "name": "ASHOK LEYLAND",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "India"
@@ -4403,7 +4403,7 @@
     {
       "ticker": "006800",
       "name": "MIRAE ASSET SECURITIES CO LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Korea"
@@ -4411,7 +4411,7 @@
     {
       "ticker": "SCB.R",
       "name": "SCB X PUBLIC COMPANY LIMITED NON-V",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Asia"
@@ -4419,7 +4419,7 @@
     {
       "ticker": "601166",
       "name": "INDUSTRIAL BANK A",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "China"
@@ -4427,7 +4427,7 @@
     {
       "ticker": "064350",
       "name": "HYUNDAI-ROTEM",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Korea"
@@ -4435,7 +4435,7 @@
     {
       "ticker": "135",
       "name": "KUNLUN ENERGY",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "China"
@@ -4443,7 +4443,7 @@
     {
       "ticker": "PFC",
       "name": "POWER FINANCE CORPORATION LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -4451,7 +4451,7 @@
     {
       "ticker": "2376",
       "name": "GIGABYTE TECHNOLOGY LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -4459,7 +4459,7 @@
     {
       "ticker": "RENT3",
       "name": "LOCALIZA RENT A CAR",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Latin America"
@@ -4467,7 +4467,7 @@
     {
       "ticker": "3606",
       "name": "FUYAO GLASS INDUSTRY GROUP LTD H",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -4475,7 +4475,7 @@
     {
       "ticker": "011200",
       "name": "HMM LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Korea"
@@ -4483,7 +4483,7 @@
     {
       "ticker": "BBSE3",
       "name": "BB SEGURIDADE SA",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Latin America"
@@ -4491,7 +4491,7 @@
     {
       "ticker": "GAIL",
       "name": "GAIL INDIA LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "India"
@@ -4499,7 +4499,7 @@
     {
       "ticker": "BOSCHLTD",
       "name": "BOSCH LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "India"
@@ -4507,7 +4507,7 @@
     {
       "ticker": "259960",
       "name": "KRAFTON",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Communication",
       "location": "Korea"
@@ -4515,7 +4515,7 @@
     {
       "ticker": "6869",
       "name": "YANGTZE OPTICAL FIBRE AND CABLE JO",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "China"
@@ -4523,7 +4523,7 @@
     {
       "ticker": "ADNOCDRILL",
       "name": "ADNOC DRILLING COMPANY",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Energy",
       "location": "Middle East"
@@ -4531,7 +4531,7 @@
     {
       "ticker": "TRUE.R",
       "name": "TRUE CORPORATION NON-VOTING DR",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Communication",
       "location": "Asia"
@@ -4539,7 +4539,7 @@
     {
       "ticker": "003490",
       "name": "KOREAN AIR LINES",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Korea"
@@ -4547,7 +4547,7 @@
     {
       "ticker": "1590",
       "name": "AIRTAC INTERNATIONAL GROUP",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Taiwan"
@@ -4555,7 +4555,7 @@
     {
       "ticker": "688041",
       "name": "HYGON INFORMATION TECHNOLOGY LTD A",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "China"
@@ -4563,7 +4563,7 @@
     {
       "ticker": "603259",
       "name": "WUXI APPTEC A",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Health Care",
       "location": "China"
@@ -4571,7 +4571,7 @@
     {
       "ticker": "601899",
       "name": "ZIJIN MINING GROUP LTD A",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Materials",
       "location": "China"
@@ -4579,7 +4579,7 @@
     {
       "ticker": "272210",
       "name": "HANWHA SYSTEMS LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Korea"
@@ -4587,7 +4587,7 @@
     {
       "ticker": "003670",
       "name": "POSCO FUTURE M LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Korea"
@@ -4595,7 +4595,7 @@
     {
       "ticker": "BVT",
       "name": "BIDVEST GROUP",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Africa"
@@ -4603,7 +4603,7 @@
     {
       "ticker": "OUT",
       "name": "OUTSURANCE GROUP",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Africa"
@@ -4611,7 +4611,7 @@
     {
       "ticker": "4013",
       "name": "DR SULAIMAN AL HABIB MEDICAL GRP",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Health Care",
       "location": "Middle East"
@@ -4619,7 +4619,7 @@
     {
       "ticker": "CDR",
       "name": "CD PROJEKT RED",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Communication",
       "location": "Europe"
@@ -4627,7 +4627,7 @@
     {
       "ticker": "POLICYBZR",
       "name": "PB FINTECH",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -4635,7 +4635,7 @@
     {
       "ticker": "601088",
       "name": "CHINA SHENHUA ENERGY A",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Energy",
       "location": "China"
@@ -4643,7 +4643,7 @@
     {
       "ticker": "2268",
       "name": "WUXI XDC CAYMAN INC",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Health Care",
       "location": "China"
@@ -4651,7 +4651,7 @@
     {
       "ticker": "ADNOCLS",
       "name": "ADNOC LOGISTICS & SERVICES PLC",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Energy",
       "location": "Middle East"
@@ -4659,7 +4659,7 @@
     {
       "ticker": "7203",
       "name": "AL-ELM INFORMATION SECURITY COMPAN",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "Middle East"
@@ -4667,7 +4667,7 @@
     {
       "ticker": "CBQK",
       "name": "COMMERCIAL BANK OF QATAR",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Middle East"
@@ -4675,7 +4675,7 @@
     {
       "ticker": "1140",
       "name": "BANK ALBILAD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Middle East"
@@ -4683,7 +4683,7 @@
     {
       "ticker": "ITUB3",
       "name": "ITAU UNIBANCO HOLDING SA",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Latin America"
@@ -4691,7 +4691,7 @@
     {
       "ticker": "SIGMAFA",
       "name": "ALFA A",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "Latin America"
@@ -4699,7 +4699,7 @@
     {
       "ticker": "BBAS3",
       "name": "BANCO DO BRASIL SA",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Latin America"
@@ -4707,7 +4707,7 @@
     {
       "ticker": "DIXON",
       "name": "DIXON TECHNOLOGIES (INDIA) LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "India"
@@ -4715,7 +4715,7 @@
     {
       "ticker": "ICICIGI",
       "name": "ICICI LOMBARD GENERAL INSURANCE CO",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -4723,7 +4723,7 @@
     {
       "ticker": "KBANK.R",
       "name": "KASIKORNBANK PUBLIC NON-VOTING DR",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Asia"
@@ -4731,7 +4731,7 @@
     {
       "ticker": "KTB.R",
       "name": "KRUNG THAI BANK PUBLIC NON-VOTING",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Asia"
@@ -4739,7 +4739,7 @@
     {
       "ticker": "2207",
       "name": "HOTAI MOTOR LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "Taiwan"
@@ -4747,7 +4747,7 @@
     {
       "ticker": "IQCD",
       "name": "INDUSTRIES QATAR",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Middle East"
@@ -4755,7 +4755,7 @@
     {
       "ticker": "DNP",
       "name": "DINO POLSKA",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "Europe"
@@ -4763,7 +4763,7 @@
     {
       "ticker": "IOC",
       "name": "INDIAN OIL CORP",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Energy",
       "location": "India"
@@ -4771,7 +4771,7 @@
     {
       "ticker": "2313",
       "name": "SHENZHOU INTERNATIONAL GROUP",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -4779,7 +4779,7 @@
     {
       "ticker": "6274",
       "name": "TAIWAN UNION TECHNOLOGY",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -4787,7 +4787,7 @@
     {
       "ticker": "FALABELLA",
       "name": "FALABELLA SACI",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "Latin America"
@@ -4795,7 +4795,7 @@
     {
       "ticker": "079550",
       "name": "LIG DEFENSE&AEROSPACE LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Korea"
@@ -4803,7 +4803,7 @@
     {
       "ticker": "1336",
       "name": "NEW CHINA LIFE INSURANCE COMPANY L",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "China"
@@ -4811,7 +4811,7 @@
     {
       "ticker": "ENEV3",
       "name": "ENEVA",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "Latin America"
@@ -4819,7 +4819,7 @@
     {
       "ticker": "5347",
       "name": "VANGUARD INTERNATIONAL SEMICONDUCT",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -4827,7 +4827,7 @@
     {
       "ticker": "VIVT3",
       "name": "TELEFONICA BRASIL SA",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Communication",
       "location": "Latin America"
@@ -4835,7 +4835,7 @@
     {
       "ticker": "9866",
       "name": "NIO CLASS A",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -4843,7 +4843,7 @@
     {
       "ticker": "POLYCAB",
       "name": "POLYCAB INDIA",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "India"
@@ -4851,7 +4851,7 @@
     {
       "ticker": "011070",
       "name": "LG INNOTEK LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "Korea"
@@ -4859,7 +4859,7 @@
     {
       "ticker": "CPN.R",
       "name": "CENTRAL PATTANA NON-VOTING DR PCL",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Real Estate",
       "location": "Asia"
@@ -4867,7 +4867,7 @@
     {
       "ticker": "AMBANK",
       "name": "AMMB HOLDINGS",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Asia"
@@ -4875,7 +4875,7 @@
     {
       "ticker": "002594",
       "name": "BYD A",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -4883,7 +4883,7 @@
     {
       "ticker": "PGE",
       "name": "PGE POLSKA GRUPA ENERGETYCZNA SA",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "Europe"
@@ -4891,7 +4891,7 @@
     {
       "ticker": "POWERINDIA",
       "name": "HITACHI ENERGY INDIA LTD",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "India"
@@ -4899,7 +4899,7 @@
     {
       "ticker": "300308",
       "name": "ZHONGJI INNOLIGHT A",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "China"
@@ -4907,7 +4907,7 @@
     {
       "ticker": "000100",
       "name": "YUHAN",
-      "value": 1.39,
+      "value": 1.4,
       "pct": 0.0,
       "sector": "Health Care",
       "location": "Korea"
@@ -4915,7 +4915,7 @@
     {
       "ticker": "1138",
       "name": "COSCO SHIPPING ENERGY TRANSPORTATI",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Energy",
       "location": "China"
@@ -4923,7 +4923,7 @@
     {
       "ticker": "GMRAIRPORT",
       "name": "GMR AIRPORTS LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "India"
@@ -4931,7 +4931,7 @@
     {
       "ticker": "ZYDUSLIFE",
       "name": "ZYDUS LIFESCIENCES",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Health Care",
       "location": "India"
@@ -4939,7 +4939,7 @@
     {
       "ticker": "IDEA",
       "name": "VODAFONE IDEA LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Communication",
       "location": "India"
@@ -4947,7 +4947,7 @@
     {
       "ticker": "PETRONET",
       "name": "PETRONET LNG",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Energy",
       "location": "India"
@@ -4955,7 +4955,7 @@
     {
       "ticker": "9626",
       "name": "BILIBILI",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Communication",
       "location": "China"
@@ -4963,7 +4963,7 @@
     {
       "ticker": "2331",
       "name": "LI NING LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -4971,7 +4971,7 @@
     {
       "ticker": "1766",
       "name": "CRRC H",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "China"
@@ -4979,7 +4979,7 @@
     {
       "ticker": "352820",
       "name": "HYBE",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Communication",
       "location": "Korea"
@@ -4987,7 +4987,7 @@
     {
       "ticker": "RNI",
       "name": "REINET INVESTMENTS S.C.A.",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Africa"
@@ -4995,7 +4995,7 @@
     {
       "ticker": "ACP",
       "name": "ASSECO POLAND SA",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "Europe"
@@ -5003,7 +5003,7 @@
     {
       "ticker": "20",
       "name": "SENSETIME GROUP CLASS B INC",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "China"
@@ -5011,7 +5011,7 @@
     {
       "ticker": "ZAIN",
       "name": "MOBILE TEL",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Communication",
       "location": "Middle East"
@@ -5019,7 +5019,7 @@
     {
       "ticker": "RADL3",
       "name": "RAIA DROGASIL",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "Latin America"
@@ -5027,7 +5027,7 @@
     {
       "ticker": "BBDC3",
       "name": "BANCO BRADESCO",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Latin America"
@@ -5035,7 +5035,7 @@
     {
       "ticker": "1208",
       "name": "MMG LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Materials",
       "location": "China"
@@ -5043,7 +5043,7 @@
     {
       "ticker": "PNB",
       "name": "PUNJAB NATIONAL BANK",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -5051,7 +5051,7 @@
     {
       "ticker": "GFINBURO",
       "name": "GRUPO FINANCIERO INBURSA SRIES O",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Latin America"
@@ -5059,7 +5059,7 @@
     {
       "ticker": "MOH",
       "name": "MOTOR OIL (HELLAS) CORINTH REFINER",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Energy",
       "location": "Europe"
@@ -5067,7 +5067,7 @@
     {
       "ticker": "8046",
       "name": "NAN YA PRINTED CIRCUIT BOARD CORP",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -5075,7 +5075,7 @@
     {
       "ticker": "BOUBYAN",
       "name": "BOUBYAN BANK",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Middle East"
@@ -5083,7 +5083,7 @@
     {
       "ticker": "6990",
       "name": "SICHUAN KELUN-BIOTECH BIOPHARM LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Health Care",
       "location": "China"
@@ -5091,7 +5091,7 @@
     {
       "ticker": "THYAO.E",
       "name": "TURK HAVA YOLLARI AO A",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Europe"
@@ -5099,7 +5099,7 @@
     {
       "ticker": "MEESHO",
       "name": "MEESHO",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "India"
@@ -5107,7 +5107,7 @@
     {
       "ticker": "IDFCFIRSTB",
       "name": "IDFC FIRST BANK LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -5115,7 +5115,7 @@
     {
       "ticker": "ABB",
       "name": "ABB INDIA",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "India"
@@ -5123,7 +5123,7 @@
     {
       "ticker": "LODHA",
       "name": "LODHA DEVELOPERS LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Real Estate",
       "location": "India"
@@ -5131,7 +5131,7 @@
     {
       "ticker": "ORDS",
       "name": "OOREDOO",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Communication",
       "location": "Middle East"
@@ -5139,7 +5139,7 @@
     {
       "ticker": "000858",
       "name": "WULIANGYE YIBIN LTD A",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "China"
@@ -5147,7 +5147,7 @@
     {
       "ticker": "3998",
       "name": "BOSIDENG INTERNATIONAL",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -5155,7 +5155,7 @@
     {
       "ticker": "SUNDARMFIN",
       "name": "SUNDARAM FINANCE LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -5163,7 +5163,7 @@
     {
       "ticker": "316",
       "name": "ORIENT OVERSEAS (INTERNATIONAL) LT",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "China"
@@ -5171,7 +5171,7 @@
     {
       "ticker": "8010",
       "name": "THE COOPERATIVE INSURANCE",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Middle East"
@@ -5179,7 +5179,7 @@
     {
       "ticker": "005940",
       "name": "NH INVESTMENT & SECURITIES",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Korea"
@@ -5187,7 +5187,7 @@
     {
       "ticker": "IOICORP",
       "name": "IOI CORPORATION",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "Asia"
@@ -5195,7 +5195,7 @@
     {
       "ticker": "601225",
       "name": "SHAANXI COAL INDUSTRY LTD A",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Energy",
       "location": "China"
@@ -5203,7 +5203,7 @@
     {
       "ticker": "TAL",
       "name": "TAL EDUCATION GROUP ADR REPTG",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -5211,7 +5211,7 @@
     {
       "ticker": "010950",
       "name": "S-OIL",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Energy",
       "location": "Korea"
@@ -5219,7 +5219,7 @@
     {
       "ticker": "000333",
       "name": "MIDEA GROUP A",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -5227,7 +5227,7 @@
     {
       "ticker": "ABCAPITAL",
       "name": "ADITYA BIRLA CAPITAL",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -5235,7 +5235,7 @@
     {
       "ticker": "1888",
       "name": "KINGBOARD LAMINATES HOLDINGS LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "China"
@@ -5243,7 +5243,7 @@
     {
       "ticker": "2356",
       "name": "INVENTEC",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "Taiwan"
@@ -5251,7 +5251,7 @@
     {
       "ticker": "RECLTD",
       "name": "REC",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -5259,7 +5259,7 @@
     {
       "ticker": "BELA",
       "name": "JUMBO",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "Europe"
@@ -5267,7 +5267,7 @@
     {
       "ticker": "ADNOCDIST",
       "name": "ABU DHABI NATIONAL OIL COMPANY FOR",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "Middle East"
@@ -5275,7 +5275,7 @@
     {
       "ticker": "MARK",
       "name": "MASRAF AL RAYAN",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Middle East"
@@ -5283,7 +5283,7 @@
     {
       "ticker": "SRF",
       "name": "SRF LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Materials",
       "location": "India"
@@ -5291,7 +5291,7 @@
     {
       "ticker": "YESBANK",
       "name": "YES BANK",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -5299,7 +5299,7 @@
     {
       "ticker": "2611",
       "name": "GUOTAI HAITONG SECURITIES CO LTD H",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "China"
@@ -5307,7 +5307,7 @@
     {
       "ticker": "9660",
       "name": "HORIZON ROBOTICS",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "China"
@@ -5315,7 +5315,7 @@
     {
       "ticker": "GODREJCP",
       "name": "GODREJ CONSUMER PRODUCTS LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "India"
@@ -5323,7 +5323,7 @@
     {
       "ticker": "VEDL",
       "name": "VEDANTA LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Materials",
       "location": "India"
@@ -5331,7 +5331,7 @@
     {
       "ticker": "SUZLON",
       "name": "SUZLON ENERGY",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "India"
@@ -5339,7 +5339,7 @@
     {
       "ticker": "RHBBANK",
       "name": "RHB BANK",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Asia"
@@ -5347,7 +5347,7 @@
     {
       "ticker": "2018",
       "name": "AAC TECHNOLOGIES HOLDINGS",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "China"
@@ -5355,7 +5355,7 @@
     {
       "ticker": "6030",
       "name": "CITIC SECURITIES COMPANY H",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "China"
@@ -5363,7 +5363,7 @@
     {
       "ticker": "BAAKOMB",
       "name": "KOMERCNI BANK",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Europe"
@@ -5371,7 +5371,7 @@
     {
       "ticker": "601138",
       "name": "FOXCONN INDUSTRIAL INTERNET LTD A",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "China"
@@ -5379,7 +5379,7 @@
     {
       "ticker": "002371",
       "name": "NAURA TECHNOLOGY GROUP LTD A",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "China"
@@ -5387,7 +5387,7 @@
     {
       "ticker": "1209",
       "name": "CHINA RESOURCES MIXC LIFESTYLE SER",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Real Estate",
       "location": "China"
@@ -5395,7 +5395,7 @@
     {
       "ticker": "902",
       "name": "HUANENG POWER INTERNATIONAL INC H",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "China"
@@ -5403,7 +5403,7 @@
     {
       "ticker": "QGTS",
       "name": "QATAR GAS TRANSPORT COMPANY LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Energy",
       "location": "Middle East"
@@ -5411,7 +5411,7 @@
     {
       "ticker": "2513",
       "name": "Z AI CO H",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "China"
@@ -5419,7 +5419,7 @@
     {
       "ticker": "024110",
       "name": "INDUSTRIAL BANK OF KOREA",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Korea"
@@ -5427,7 +5427,7 @@
     {
       "ticker": "BH.R",
       "name": "BUMRUNGRAD HOSPITAL NON-VOTING DR",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Health Care",
       "location": "Asia"
@@ -5435,7 +5435,7 @@
     {
       "ticker": "1818",
       "name": "ZHAOJIN MINING INDUSTRY LTD H",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Materials",
       "location": "China"
@@ -5443,7 +5443,7 @@
     {
       "ticker": "SIEMENS",
       "name": "SIEMENS LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "India"
@@ -5451,7 +5451,7 @@
     {
       "ticker": "148",
       "name": "KINGBOARD HOLDINGS",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "China"
@@ -5459,7 +5459,7 @@
     {
       "ticker": "144",
       "name": "CHINA MERCHANTS PORT HOLDINGS LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "China"
@@ -5467,7 +5467,7 @@
     {
       "ticker": "MANKIND",
       "name": "MANKIND PHARMA LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Health Care",
       "location": "India"
@@ -5475,7 +5475,7 @@
     {
       "ticker": "2912",
       "name": "PRESIDENT CHAIN STORE CORP",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "Taiwan"
@@ -5483,7 +5483,7 @@
     {
       "ticker": "HKD",
       "name": "HKD CASH",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Cash",
       "location": "China"
@@ -5491,7 +5491,7 @@
     {
       "ticker": "6881",
       "name": "CHINA GALAXY SECURITIES LTD H",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "China"
@@ -5499,7 +5499,7 @@
     {
       "ticker": "QIIK",
       "name": "QATAR INTERNATIONAL ISLAMIC BANK",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Middle East"
@@ -5507,7 +5507,7 @@
     {
       "ticker": "090430",
       "name": "AMOREPACIFIC",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "Korea"
@@ -5515,7 +5515,7 @@
     {
       "ticker": "HTO",
       "name": "HELLENIC TELECOMMUNICATIONS ORGANI",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Communication",
       "location": "Europe"
@@ -5523,7 +5523,7 @@
     {
       "ticker": "600000",
       "name": "SHANGHAI PUDONG DEVELOPMENT BANK A",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "China"
@@ -5531,7 +5531,7 @@
     {
       "ticker": "322",
       "name": "TINGYI (CAYMAN ISLANDS) HOLDINGS",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "China"
@@ -5539,7 +5539,7 @@
     {
       "ticker": "PETGAS",
       "name": "PETRONAS GAS",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "Asia"
@@ -5547,7 +5547,7 @@
     {
       "ticker": "RAIL3",
       "name": "RUMO SA",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Latin America"
@@ -5555,7 +5555,7 @@
     {
       "ticker": "000150",
       "name": "DOOSAN CORP",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Korea"
@@ -5563,7 +5563,7 @@
     {
       "ticker": "003230",
       "name": "SAM YANG FOODS INC",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "Korea"
@@ -5571,7 +5571,7 @@
     {
       "ticker": "168",
       "name": "TSINGTAO BREWERY COMPANY LTD H",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "China"
@@ -5579,7 +5579,7 @@
     {
       "ticker": "5110",
       "name": "SAUDI ENERGY",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "Middle East"
@@ -5587,7 +5587,7 @@
     {
       "ticker": "AIRARABIA",
       "name": "AIR ARABIA",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Middle East"
@@ -5595,7 +5595,7 @@
     {
       "ticker": "MRF",
       "name": "MRF LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "India"
@@ -5603,7 +5603,7 @@
     {
       "ticker": "MUTHOOTFIN",
       "name": "MUTHOOT FINANCE LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -5611,7 +5611,7 @@
     {
       "ticker": "MOTV3",
       "name": "MOTIVA INFRAESTRUTURA DE MOBILIDAD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Latin America"
@@ -5619,7 +5619,7 @@
     {
       "ticker": "1898",
       "name": "CHINA COAL ENERGY LTD H",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Energy",
       "location": "China"
@@ -5627,7 +5627,7 @@
     {
       "ticker": "600030",
       "name": "CITIC SECURITIES A",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "China"
@@ -5635,7 +5635,7 @@
     {
       "ticker": "ADANIGREEN",
       "name": "ADANI GREEN ENERGY LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "India"
@@ -5643,7 +5643,7 @@
     {
       "ticker": "3908",
       "name": "CHINA INTERNATIONAL CAPITAL H",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "China"
@@ -5651,7 +5651,7 @@
     {
       "ticker": "BANKBARODA",
       "name": "BANK OF BARODA",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -5659,7 +5659,7 @@
     {
       "ticker": "BAJAJHLDNG",
       "name": "BAJAJ HOLDINGS AND INVESTMENT LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -5667,7 +5667,7 @@
     {
       "ticker": "GEKTERNA",
       "name": "GEK TERNA",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Europe"
@@ -5675,7 +5675,7 @@
     {
       "ticker": "ADANIENSOL",
       "name": "ADANI ENERGY SOLUTIONS LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "India"
@@ -5683,7 +5683,7 @@
     {
       "ticker": "BVN",
       "name": "BUENAVENTURA ADR REPRESENTING",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Materials",
       "location": "Latin America"
@@ -5691,7 +5691,7 @@
     {
       "ticker": "1099",
       "name": "SINOPHARM GROUP LTD H",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Health Care",
       "location": "China"
@@ -5699,7 +5699,7 @@
     {
       "ticker": "MIL",
       "name": "BANK MILLENNIUM SA",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Europe"
@@ -5707,7 +5707,7 @@
     {
       "ticker": "900948",
       "name": "INNER MONGOLIA YITAI COAL LTD B",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Energy",
       "location": "China"
@@ -5715,7 +5715,7 @@
     {
       "ticker": "2600",
       "name": "ALUMINUM CORPORATION OF CHINA LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Materials",
       "location": "China"
@@ -5723,7 +5723,7 @@
     {
       "ticker": "4300",
       "name": "DAR AL ARKAN REAL ESTATE DEVELOPME",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Real Estate",
       "location": "Middle East"
@@ -5731,7 +5731,7 @@
     {
       "ticker": "323410",
       "name": "KAKAOBANK",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Korea"
@@ -5739,7 +5739,7 @@
     {
       "ticker": "600150",
       "name": "CHINA CSSC HOLDINGS LTD A",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "China"
@@ -5747,7 +5747,7 @@
     {
       "ticker": "6862",
       "name": "HAIDILAO INTERNATIONAL HOLDING LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -5755,7 +5755,7 @@
     {
       "ticker": "MISC",
       "name": "MISC",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Energy",
       "location": "Asia"
@@ -5763,7 +5763,7 @@
     {
       "ticker": "358",
       "name": "JIANGXI COPPER LTD H",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Materials",
       "location": "China"
@@ -5771,7 +5771,7 @@
     {
       "ticker": "161390",
       "name": "HANKOOK TIRE & TECHNOLOGY LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "Korea"
@@ -5779,7 +5779,7 @@
     {
       "ticker": "AKBNK.E",
       "name": "AKBANK A",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Europe"
@@ -5787,7 +5787,7 @@
     {
       "ticker": "CMIG4",
       "name": "CIA ENERGETICA DE MINAS GERAIS PRE",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "Latin America"
@@ -5795,7 +5795,7 @@
     {
       "ticker": "966",
       "name": "CHINA TAIPING INSURANCE HLDGS LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "China"
@@ -5803,7 +5803,7 @@
     {
       "ticker": "HLBANK",
       "name": "HONG LEONG BANK",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Asia"
@@ -5811,7 +5811,7 @@
     {
       "ticker": "OMAB",
       "name": "GRUPO AEROPORTUARIO DEL CENTRO NOR",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Latin America"
@@ -5819,7 +5819,7 @@
     {
       "ticker": "ISA",
       "name": "INTERCONEXION ELECTRICA SA",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Utilities",
       "location": "Latin America"
@@ -5827,7 +5827,7 @@
     {
       "ticker": "UNIONBANK",
       "name": "UNION BANK OF INDIA",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "India"
@@ -5835,7 +5835,7 @@
     {
       "ticker": "BPI",
       "name": "BANK OF THE PHILIPPINE ISLANDS",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Asia"
@@ -5843,7 +5843,7 @@
     {
       "ticker": "MPHASIS",
       "name": "MPHASIS LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "India"
@@ -5851,7 +5851,7 @@
     {
       "ticker": "1530",
       "name": "3SBIO INC",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Health Care",
       "location": "China"
@@ -5859,7 +5859,7 @@
     {
       "ticker": "APLAPOLLO",
       "name": "APL APOLLO TUBES LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Materials",
       "location": "India"
@@ -5867,7 +5867,7 @@
     {
       "ticker": "PRESTIGE",
       "name": "PRESTIGE ESTATES PROJECTS",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Real Estate",
       "location": "India"
@@ -5875,7 +5875,7 @@
     {
       "ticker": "TIMS3",
       "name": "TIM",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Communication",
       "location": "Latin America"
@@ -5883,7 +5883,7 @@
     {
       "ticker": "SDG",
       "name": "SD GUTHRIE",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Staples",
       "location": "Asia"
@@ -5891,7 +5891,7 @@
     {
       "ticker": "ENRIN",
       "name": "SIEMENS ENERGY INDIA LTD",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "India"
@@ -5899,7 +5899,7 @@
     {
       "ticker": "8210",
       "name": "BUPA ARABIA",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Financials",
       "location": "Middle East"
@@ -5907,7 +5907,7 @@
     {
       "ticker": "VIPS",
       "name": "VIPSHOP HOLDINGS SPONSORED ADS REP",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Consumer Discretionary",
       "location": "China"
@@ -5915,7 +5915,7 @@
     {
       "ticker": "IHH",
       "name": "IHH HEALTHCARE",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Health Care",
       "location": "Asia"
@@ -5923,7 +5923,7 @@
     {
       "ticker": "SALIK",
       "name": "SALIK COMPANY P.J.S.C",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Middle East"
@@ -5931,7 +5931,7 @@
     {
       "ticker": "002475",
       "name": "LUXSHARE PRECISION INDUSTRY LTD A",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Information Technology",
       "location": "China"
@@ -5939,7 +5939,7 @@
     {
       "ticker": "PINFRA*",
       "name": "PROMOTORA Y OPERADORA DE INFRAESTR",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Industrials",
       "location": "Latin America"
@@ -5947,7 +5947,7 @@
     {
       "ticker": "601857",
       "name": "PETROCHINA A",
-      "value": 1.04,
+      "value": 1.05,
       "pct": 0.0,
       "sector": "Energy",
       "location": "China"
@@ -8313,6 +8313,6 @@
       "location": "China"
     }
   ],
-  "total_value": 32987.76,
-  "updated": "2026-12-31T09:56:56.982934"
+  "total_value": 32937.1,
+  "updated": "2027-01-01T10:27:23.321960"
 }
